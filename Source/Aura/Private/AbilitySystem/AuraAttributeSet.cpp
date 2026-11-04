@@ -170,13 +170,6 @@ void UAuraAttributeSet::PostGameplayEffectExecute(const FGameplayEffectModCallba
 
 		SetResonantBarrier(FMath::Clamp(GetResonantBarrier(),0.f, GetMaxResonantBarrier()));
 	}
-	UE_LOG(
-	LogTemp,
-	Warning,
-	TEXT("%s | ResonantBarrier: %.2f / %.2f"),
-	*GetNameSafe(GetOwningActor()),
-	GetResonantBarrier(),
-	GetMaxResonantBarrier());
 	
 	if (Data.EvaluatedData.Attribute == GetIncomingDamageAttribute())
 	{
@@ -694,8 +687,6 @@ void UAuraAttributeSet::HandleReaction(const FEffectProperties& Props)
 	{
 		--ReactionCallDepth;
 	};
-
-	UE_LOG(LogTemp, Warning, TEXT("HandleReaction entered. Depth: %d"), ReactionCallDepth);
 
 	if (ReactionCallDepth >= 8)
 	{

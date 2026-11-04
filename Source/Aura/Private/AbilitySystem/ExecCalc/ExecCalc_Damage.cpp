@@ -501,12 +501,10 @@ void UExecCalc_Damage::Execute_Implementation(const FGameplayEffectCustomExecuti
 
 	float SourceCriticalHitChance = 0.f;
 	ExecutionParams.AttemptCalculateCapturedAttributeMagnitude(DamageStatics().CriticalHitChanceDef, EvaluationParameters, SourceCriticalHitChance);
-	SourceCriticalHitChance = FMath::Max<float>(SourceCriticalHitChance, 0.f);
-	const bool bCriticalHit = FMath::RandRange(1, 100) < SourceCriticalHitChance;
 
-	float TargetCriticalHitResistance = 0.f;
-	ExecutionParams.AttemptCalculateCapturedAttributeMagnitude(DamageStatics().CriticalHitResistanceDef, EvaluationParameters, TargetCriticalHitResistance);
-	TargetCriticalHitResistance = FMath::Max<float>(TargetCriticalHitResistance, 0.f);
+	const float CritChance = FMath::Clamp(SourceCriticalHitChance, 0.f, 100.f);
+	const bool bCriticalHit = CritChance >= 100.f || (CritChance > 0.f && FMath::FRand() < CritChance / 100.f);
+    UE_LOG(LogTemp, Warning, TEXT("CritChance %f.  --- bCriticalHit %s"), CritChance, (bCriticalHit ? TEXT("true") : TEXT("false")));
 
 	float SourceCriticalHitDamage = 0.f;
 	if (Damage > 0)
