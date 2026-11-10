@@ -58,6 +58,9 @@ protected:
 	UPROPERTY(EditDefaultsOnly, Category = "Damage")
 	FScalableFloat Damage;
 	
+	UPROPERTY(EditDefaultsOnly, BlueprintReadOnly, Category = "Damage", meta = (ClampMin = "0.0", ClampMax = "1.0"))
+	float CriticalDamageEffectiveness = 1.f;
+	
 	UPROPERTY(EditDefaultsOnly, BlueprintReadOnly, Category = "Damage")
 	bool bCanApplySchoolDebuff = true;
 	
@@ -116,6 +119,7 @@ protected:
 	float GetDebuffFrequencyAtLevel() const;
 	float GetReactiveStatusChanceAtLevel() const;
 	float GetReactiveStatusDamageAtLevel() const;
+	float GetReactiveStatusCriticalDamageEffectivenessAtLevel() const;
 	float GetReactiveStatusDurationAtLevel() const;
 	float GetReactiveStatusFrequencyAtLevel() const;
 	float GetKnockBackChanceAtLevel() const;

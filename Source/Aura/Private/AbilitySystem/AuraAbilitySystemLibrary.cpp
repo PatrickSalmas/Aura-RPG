@@ -750,6 +750,8 @@ FGameplayEffectContextHandle UAuraAbilitySystemLibrary::ApplyDamageEffect(const 
 	}
 
 	UAbilitySystemBlueprintLibrary::AssignTagSetByCallerMagnitude(SpecHandle, DamageEffectParams.DamageType, DamageEffectParams.BaseDamage);
+	const float CriticalDamageEffectiveness = FMath::Clamp(DamageEffectParams.CriticalDamageEffectiveness, 0.f, 1.f);
+	SpecHandle.Data->SetSetByCallerMagnitude(GameplayTags.Damage_CriticalDamageEffectiveness, CriticalDamageEffectiveness);
 	UAbilitySystemBlueprintLibrary::AssignTagSetByCallerMagnitude(SpecHandle, GameplayTags.Debuff_Chance, DamageEffectParams.DebuffChance);
 	UAbilitySystemBlueprintLibrary::AssignTagSetByCallerMagnitude(SpecHandle, GameplayTags.Debuff_Damage, DamageEffectParams.DebuffDamage);
 	UAbilitySystemBlueprintLibrary::AssignTagSetByCallerMagnitude(SpecHandle, GameplayTags.Debuff_Duration, DamageEffectParams.DebuffDuration);
@@ -757,6 +759,8 @@ FGameplayEffectContextHandle UAuraAbilitySystemLibrary::ApplyDamageEffect(const 
 	
 	UAbilitySystemBlueprintLibrary::AssignTagSetByCallerMagnitude(SpecHandle, GameplayTags.ReactiveStatus_Chance, DamageEffectParams.ReactiveStatusChance);
 	UAbilitySystemBlueprintLibrary::AssignTagSetByCallerMagnitude(SpecHandle, GameplayTags.ReactiveStatus_Damage, DamageEffectParams.ReactiveStatusDamage);
+	const float StatusCritEffectiveness = FMath::Clamp(DamageEffectParams.ReactiveStatusCriticalDamageEffectiveness, 0.f, 1.f);
+	SpecHandle.Data->SetSetByCallerMagnitude(GameplayTags.ReactiveStatus_CriticalDamageEffectiveness, StatusCritEffectiveness);
 	UAbilitySystemBlueprintLibrary::AssignTagSetByCallerMagnitude(SpecHandle, GameplayTags.ReactiveStatus_Duration, DamageEffectParams.ReactiveStatusDuration);
 	UAbilitySystemBlueprintLibrary::AssignTagSetByCallerMagnitude(SpecHandle, GameplayTags.ReactiveStatus_Frequency, DamageEffectParams.ReactiveStatusFrequency);
 

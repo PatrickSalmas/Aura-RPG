@@ -63,6 +63,7 @@ public:
 	FGameplayTag Damage_ArcaneSlow50;
 	FGameplayTag Damage_ArcaneSlow75;
 	FGameplayTag Damage_Physical;
+	FGameplayTag Damage_CriticalDamageEffectiveness;
 
 	FGameplayTag Attributes_Resistance_Fire;
 	FGameplayTag Attributes_Resistance_Lightning;
@@ -94,6 +95,7 @@ public:
 	FGameplayTag ReactiveStatus_Damage;
 	FGameplayTag ReactiveStatus_Duration;
 	FGameplayTag ReactiveStatus_Frequency;
+	FGameplayTag ReactiveStatus_CriticalDamageEffectiveness;
 	
 	FGameplayTag ReactiveStatus_Burning;
 	FGameplayTag ReactiveStatus_Unstable;

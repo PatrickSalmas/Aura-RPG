@@ -26,6 +26,9 @@ struct FDamageEffectParams
 
 	UPROPERTY(BlueprintReadWrite)
 	float BaseDamage = 0.0f;
+	
+	UPROPERTY(BlueprintReadWrite)
+	float CriticalDamageEffectiveness = 1.f;
 
 	UPROPERTY(BlueprintReadWrite)
 	float AbilityLevel = 1.0f;
@@ -63,6 +66,9 @@ struct FDamageEffectParams
 	
 	UPROPERTY(BlueprintReadWrite)
 	float ReactiveStatusFrequency = 0.f;
+	
+	UPROPERTY(BlueprintReadWrite)
+	float ReactiveStatusCriticalDamageEffectiveness = 0.5f;
 
 	/* Knockback Properties */
 	UPROPERTY(BlueprintReadWrite)

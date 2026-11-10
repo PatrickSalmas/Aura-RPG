@@ -145,6 +145,9 @@ void UAuraAttributeSet::PostGameplayEffectExecute(const FGameplayEffectModCallba
 
 	FEffectProperties Props;
 	SetEffectProperties(Data, Props);
+	
+	const FGameplayTag StatusCritTag = FAuraGameplayTags::Get().ReactiveStatus_CriticalDamageEffectiveness;
+	Props.ReactiveStatusCriticalDamageEffectiveness = FMath::Clamp(Data.EffectSpec.GetSetByCallerMagnitude(StatusCritTag, false, 0.5f), 0.f, 1.f);
 
 	if (Props.TargetCharacter->Implements<UCombatInterface>() && ICombatInterface::Execute_IsDead(Props.TargetCharacter))
 	{
@@ -511,6 +514,8 @@ void UAuraAttributeSet::ApplyReactiveStatus(
     UAbilitySystemBlueprintLibrary::AssignTagSetByCallerMagnitude(SpecHandle, GameplayTags.ReactiveStatus_Duration, StatusDuration);
 	
 	UAbilitySystemBlueprintLibrary::AssignTagSetByCallerMagnitude(SpecHandle, GameplayTags.ReactiveStatus_Frequency, StatusFrequency);
+	
+	SpecHandle.Data->SetSetByCallerMagnitude(GameplayTags.Damage_CriticalDamageEffectiveness, Props.ReactiveStatusCriticalDamageEffectiveness);
 	
 	SpecHandle.Data->SetDuration(StatusDuration, true);
 	SpecHandle.Data->Period = StatusFrequency;

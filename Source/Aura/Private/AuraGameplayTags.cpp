@@ -69,6 +69,8 @@ void FAuraGameplayTags::InitializeNativeGameplayTags()
 	GameplayTags.Damage_ArcaneSlow50 = UGameplayTagsManager::Get().AddNativeGameplayTag(FName("Damage.ArcaneSlow50"), FString("Arcane Slow Damage Type for applying 50% speed debuff"));
 	GameplayTags.Damage_ArcaneSlow75 = UGameplayTagsManager::Get().AddNativeGameplayTag(FName("Damage.ArcaneSlow75"), FString("Arcane Slow Damage Type for applying 75% speed debuff"));
 	GameplayTags.Damage_Physical = UGameplayTagsManager::Get().AddNativeGameplayTag(FName("Damage.Physical"), FString("Physical Damage Type"));
+	GameplayTags.Damage_CriticalDamageEffectiveness = UGameplayTagsManager::Get().AddNativeGameplayTag(FName("Damage.CriticalDamageEffectiveness"), FString("Scales the additional damage awarded by a critical hit"));
+	
 	// GameplayTags.DamageTypes.Add(GameplayTags.Damage_Fire);
 
 	/*
@@ -103,6 +105,7 @@ void FAuraGameplayTags::InitializeNativeGameplayTags()
 	GameplayTags.ReactiveStatus_Damage = UGameplayTagsManager::Get().AddNativeGameplayTag(FName("ReactiveStatus.Damage"), FString("ReactiveStatus Damage"));
 	GameplayTags.ReactiveStatus_Duration = UGameplayTagsManager::Get().AddNativeGameplayTag(FName("ReactiveStatus.Duration"), FString("ReactiveStatus Duration"));
 	GameplayTags.ReactiveStatus_Frequency = UGameplayTagsManager::Get().AddNativeGameplayTag(FName("ReactiveStatus.Frequency"), FString("ReactiveStatus Frequency"));
+	GameplayTags.ReactiveStatus_CriticalDamageEffectiveness = UGameplayTagsManager::Get().AddNativeGameplayTag(FName("ReactiveStatus.CriticalDamageEffectiveness"), FString("Critical damage effectiveness of the applied reactive status"));
 	
 	GameplayTags.ReactiveStatus_Burning = UGameplayTagsManager::Get().AddNativeGameplayTag(FName("ReactiveStatus.Burning"), FString("ReactiveStatus Burning"));
 	GameplayTags.ReactiveStatus_Charged = UGameplayTagsManager::Get().AddNativeGameplayTag(FName("ReactiveStatus.Charged"), FString("ReactiveStatus Charged"));

@@ -5,6 +5,7 @@
 
 #include "AbilitySystemBlueprintLibrary.h"
 #include "AbilitySystemComponent.h"
+#include "AuraGameplayTags.h"
 #include "LandscapeHeightfieldCollisionComponent.h"
 #include "NavigationSystem.h"
 #include "Character/AuraCharacter.h"
@@ -18,7 +19,12 @@ void UAuraDamageGameplayAbility::CauseDamage(AActor* TargetActor)
 {
 	FGameplayEffectSpecHandle DamageSpecHandle = MakeOutgoingGameplayEffectSpec(DamageEffectClass, 1.f);
 	const float ScaledDamage = GetDamageAtLevel();
+
 	UAbilitySystemBlueprintLibrary::AssignTagSetByCallerMagnitude(DamageSpecHandle, DamageType, ScaledDamage);
+
+	const FGameplayTag EffectivenessTag = FAuraGameplayTags::Get().Damage_CriticalDamageEffectiveness;
+	DamageSpecHandle.Data->SetSetByCallerMagnitude(EffectivenessTag, FMath::Clamp(CriticalDamageEffectiveness, 0.f, 1.f));
+
 	GetAbilitySystemComponentFromActorInfo()->ApplyGameplayEffectSpecToTarget(
 		*DamageSpecHandle.Data.Get(), UAbilitySystemBlueprintLibrary::GetAbilitySystemComponent(TargetActor));
 }
@@ -33,6 +39,7 @@ FDamageEffectParams UAuraDamageGameplayAbility::MakeDamageEffectParamsFromClassD
 	DamageEffectParams.SourceAbilitySystemComponent = GetAbilitySystemComponentFromActorInfo();
 	DamageEffectParams.TargetAbilitySystemComponent = UAbilitySystemBlueprintLibrary::GetAbilitySystemComponent(TargetActor);
 	DamageEffectParams.BaseDamage = GetDamageAtLevel();
+	DamageEffectParams.CriticalDamageEffectiveness = FMath::Clamp(CriticalDamageEffectiveness, 0.f, 1.f);
 	DamageEffectParams.AbilityLevel = GetAbilityLevel();
 	DamageEffectParams.DamageType = DamageType;
 	DamageEffectParams.DebuffChance = GetDebuffChanceAtLevel();
@@ -41,6 +48,7 @@ FDamageEffectParams UAuraDamageGameplayAbility::MakeDamageEffectParamsFromClassD
 	DamageEffectParams.DebuffFrequency = GetDebuffFrequencyAtLevel();
 	DamageEffectParams.ReactiveStatusChance = GetReactiveStatusChanceAtLevel();
 	DamageEffectParams.ReactiveStatusDamage = GetReactiveStatusDamageAtLevel();
+	DamageEffectParams.ReactiveStatusCriticalDamageEffectiveness = GetReactiveStatusCriticalDamageEffectivenessAtLevel();
 	DamageEffectParams.ReactiveStatusDuration = GetReactiveStatusDurationAtLevel();
 	DamageEffectParams.ReactiveStatusFrequency = GetReactiveStatusFrequencyAtLevel();
 	DamageEffectParams.bCanApplyReactionStatus = bCanApplyReactionStatus;
@@ -466,6 +474,19 @@ float UAuraDamageGameplayAbility::GetReactiveStatusDamageAtLevel() const
 		if (const FAbilityTuningRow* TuningRow = GetAbilityTuningRow())
 		{
 			return TuningRow->ReactiveStatusDamage.GetValueAtLevel(GetAbilityLevel());
+		}
+	}
+	
+	return 0;
+}
+
+float UAuraDamageGameplayAbility::GetReactiveStatusCriticalDamageEffectivenessAtLevel() const
+{
+	if (!AbilityTuningRow.IsNull())
+	{
+		if (const FAbilityTuningRow* TuningRow = GetAbilityTuningRow())
+		{
+			return TuningRow->ReactiveStatusCriticalDamageEffectiveness.GetValueAtLevel(GetAbilityLevel());
 		}
 	}
 	

@@ -514,8 +514,13 @@ void UExecCalc_Damage::Execute_Implementation(const FGameplayEffectCustomExecuti
 
 	UAuraAbilitySystemLibrary::SetIsCriticalHit(EffectContextHandle, bCriticalHit);
 
-	// Double damage plus a bonus if critical hit
-	Damage = bCriticalHit ? 2.f * Damage + SourceCriticalHitDamage : Damage;
+	const FGameplayTag EffectivenessTag = FAuraGameplayTags::Get().Damage_CriticalDamageEffectiveness;
+	const float CriticalDamageEffectiveness = FMath::Clamp(Spec.GetSetByCallerMagnitude(EffectivenessTag, false, 1.f), 0.f, 1.f);
+
+	if (bCriticalHit)
+	{
+		Damage += CriticalDamageEffectiveness * (Damage + SourceCriticalHitDamage);
+	}
 	
 	const FGameplayModifierEvaluatedData EvaluatedData(UAuraAttributeSet::GetIncomingDamageAttribute(), EGameplayModOp::Additive, Damage);
 	OutExecutionOutput.AddOutputModifier(EvaluatedData);

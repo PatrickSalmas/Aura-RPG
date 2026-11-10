@@ -42,6 +42,9 @@ struct FAbilityTuningRow : public FTableRowBase
 	
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Reactive Status")
 	FScalableFloat ReactiveStatusFrequency;
+	
+	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Reactive Status")
+	FScalableFloat ReactiveStatusCriticalDamageEffectiveness = FScalableFloat(0.5f);
 
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Procs")
 	FScalableFloat KnockbackChance;

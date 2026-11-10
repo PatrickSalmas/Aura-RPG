@@ -44,6 +44,9 @@ struct FEffectProperties
 	ACharacter* TargetCharacter = nullptr;
 	
 	bool bIsResonantReflection = false;
+	
+	UPROPERTY()
+	float ReactiveStatusCriticalDamageEffectiveness = 0.5f;
 };
 
 // typedef to specific to the FGameplayAttribute() signature, but TStaticFuncPtr is generic to any signature chosen

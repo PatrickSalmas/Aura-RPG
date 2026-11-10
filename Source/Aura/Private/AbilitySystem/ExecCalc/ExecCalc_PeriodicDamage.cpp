@@ -66,7 +66,8 @@ void UExecCalc_PeriodicDamage::Execute_Implementation(const FGameplayEffectCusto
         SourceCriticalHitDamage = FMath::Max(SourceCriticalHitDamage, 0.f);
 
         // Provisional alpha value. Scales the additional damage awarded by a crit.
-        constexpr float CriticalDamageEffectiveness = 0.5f;
+        const FGameplayTag EffectivenessTag = FAuraGameplayTags::Get().Damage_CriticalDamageEffectiveness;
+        const float CriticalDamageEffectiveness = FMath::Clamp(Spec.GetSetByCallerMagnitude(EffectivenessTag, false, 0.5f), 0.f, 1.f);
         Damage += CriticalDamageEffectiveness * (BaseDamage + SourceCriticalHitDamage);
     }
 
