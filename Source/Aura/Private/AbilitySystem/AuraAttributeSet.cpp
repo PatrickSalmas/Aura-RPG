@@ -831,7 +831,7 @@ void UAuraAttributeSet::ApplyResonantReflection(
 
 void UAuraAttributeSet::ShowFloatingText(const FEffectProperties& Props, float Damage, bool bBlockedHit, bool bCriticalHit) const
 {
-	if (Props.SourceCharacter != Props.TargetCharacter && Damage > 1.f)
+	if (Props.SourceCharacter != Props.TargetCharacter && Damage > 0.f)
 	{
 		if (Props.SourceCharacter != nullptr)
 		{

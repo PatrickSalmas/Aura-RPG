@@ -875,6 +875,14 @@ bool UAuraAbilitySystemLibrary::GetGroundLocationUnderActor(const AActor* Target
 	return true;
 }
 
+bool UAuraAbilitySystemLibrary::RollCriticalHit(float SourceCriticalHitChance)
+{
+	const float CritChance = FMath::Clamp(SourceCriticalHitChance, 0.f, 100.f);
+	const bool bCriticalHit = CritChance >= 100.f || (CritChance > 0.f && FMath::FRand() < CritChance / 100.f);
+	// UE_LOG(LogTemp, Warning, TEXT("CritChance %f.  --- bCriticalHit %s"), CritChance, (bCriticalHit ? TEXT("true") : TEXT("false")));
+	return bCriticalHit;
+}
+
 void UAuraAbilitySystemLibrary::SetIsRadialDamageEffectParam(FDamageEffectParams& DamageEffectParams, bool bIsRadial,
                                                              float InnerRadius, float OuterRadius, FVector Origin)
 {

@@ -252,6 +252,8 @@ public:
 	UFUNCTION(BlueprintCallable, Category = "Aura|Ground")
 	static bool GetGroundLocationUnderActor(const AActor* TargetActor, FVector& OutGroundLocation, FHitResult& OutHitResult, float TraceStartHeight = 100.f,
 		float TraceDepth = 1000.f, float GroundOffset = 5.f);
+	
+	static bool RollCriticalHit(float SourceCriticalHitChance);
 
 	/*
 	 * Damage Effect Params
