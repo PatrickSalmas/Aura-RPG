@@ -266,10 +266,12 @@ void UAuraAttributeSet::HandleIncomingDamage(const FEffectProperties& Props)
 
     HandleReaction(Props);
 
-    if (UAuraAbilitySystemLibrary::IsSuccessfulReactiveStatus(Props.EffectContextHandle))
-    {
-        ApplyReactiveStatus(Props);
-    }
+	// Only surviving targets can receive a new reactive status.
+	// An existing mark's death payoff will be handled separately.
+	if (!bFatal && UAuraAbilitySystemLibrary::IsSuccessfulReactiveStatus(Props.EffectContextHandle))
+	{
+		ApplyReactiveStatus(Props);
+	}
 }
 
 void UAuraAttributeSet::Debuff(const FEffectProperties& Props)

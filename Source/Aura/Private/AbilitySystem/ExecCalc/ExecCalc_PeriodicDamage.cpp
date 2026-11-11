@@ -52,7 +52,7 @@ void UExecCalc_PeriodicDamage::Execute_Implementation(const FGameplayEffectCusto
     ExecutionParams.AttemptCalculateCapturedAttributeMagnitude(
         PeriodicDamageStatics().CriticalHitChanceDef, EvaluationParameters, SourceCriticalHitChance);
 
-    const bool bCriticalHit = UAuraAbilitySystemLibrary::RollCriticalHit(100.f);
+    const bool bCriticalHit = UAuraAbilitySystemLibrary::RollCriticalHit(SourceCriticalHitChance);
     UAuraAbilitySystemLibrary::SetIsCriticalHit(EffectContextHandle, bCriticalHit);
 
     float Damage = BaseDamage;
