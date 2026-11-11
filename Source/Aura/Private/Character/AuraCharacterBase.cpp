@@ -259,35 +259,18 @@ void AAuraCharacterBase::ImmobilizedTagChanged(const FGameplayTag CallbackTag, i
 
 void AAuraCharacterBase::SlowedTag50Changed(const FGameplayTag CallbackTag, int32 NewCount)
 {
-	bIsSlowed = NewCount > 0;
-	if (bIsSlowed)
-	{
-		CurrentWalkSpeed = CurrentWalkSpeed / 2;
-		// UE_LOG(LogTemp, Warning, TEXT("Slowed %s %f"), bIsSlowed ? TEXT("true") : TEXT("false"), CurrentWalkSpeed);
-	}
-	else
-	{
-		CurrentWalkSpeed = CurrentWalkSpeed * 2; 
-		// UE_LOG(LogTemp, Warning, TEXT("Slowed %s %f"), bIsSlowed ? TEXT("true") : TEXT("false"), BaseWalkSpeed);
-	}
+	bHasSlow50 = NewCount > 0;
+	bIsSlowed = bHasSlow50 || bHasSlow75;
+
 	GetCharacterMovement()->MaxWalkSpeed = GetClampedCurrentWalkSpeed();
 }
 
 void AAuraCharacterBase::SlowedTag75Changed(const FGameplayTag CallbackTag, int32 NewCount)
 {
-	bIsSlowed = NewCount > 0;
-	if (bIsSlowed)
-	{
-		CurrentWalkSpeed = CurrentWalkSpeed * .25f;
-		// UE_LOG(LogTemp, Warning, TEXT("Slowed %s %f"), bIsSlowed ? TEXT("true") : TEXT("false"), CurrentWalkSpeed);
-	}
-	else
-	{
-		CurrentWalkSpeed = CurrentWalkSpeed / .25f;
-		// UE_LOG(LogTemp, Warning, TEXT("Slowed %s %f"), bIsSlowed ? TEXT("true") : TEXT("false"), BaseWalkSpeed);
-	}
+	bHasSlow75 = NewCount > 0;
+	bIsSlowed = bHasSlow50 || bHasSlow75;
+
 	GetCharacterMovement()->MaxWalkSpeed = GetClampedCurrentWalkSpeed();
-	
 }
 
 void AAuraCharacterBase::OnRep_Stunned()
@@ -509,7 +492,24 @@ void AAuraCharacterBase::Dissolve()
 
 float AAuraCharacterBase::GetClampedCurrentWalkSpeed()
 {
-	return FMath::Clamp(CurrentWalkSpeed, MinWalkSpeed, MaxWalkSpeed);
+	if (bIsStunned || bIsImmobilized || bDead)
+	{
+		return 0.f;
+	}
+
+	float SlowMultiplier = 1.f;
+
+	if (bHasSlow75)
+	{
+		SlowMultiplier = 0.25f;
+	}
+	else if (bHasSlow50)
+	{
+		SlowMultiplier = 0.50f;
+	}
+
+	const float UnslowedSpeed = FMath::Clamp(CurrentWalkSpeed, MinWalkSpeed, MaxWalkSpeed);
+	return FMath::Clamp(UnslowedSpeed * SlowMultiplier, MinWalkSpeed, MaxWalkSpeed);
 }
 
 

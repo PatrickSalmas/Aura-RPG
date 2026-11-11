@@ -343,4 +343,6 @@ private:
 	UPROPERTY(VisibleAnywhere)
 	TObjectPtr<USceneComponent> EffectAttachComponent;
 	
+	bool bHasSlow50 = false;
+	bool bHasSlow75 = false;
 };
