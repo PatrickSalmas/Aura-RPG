@@ -18,6 +18,17 @@ DECLARE_MULTICAST_DELEGATE_TwoParams(FActivatePassiveEffect, const FGameplayTag&
 DECLARE_DYNAMIC_MULTICAST_DELEGATE_ThreeParams(FProgressionSelectionResolved, FGameplayTag, SelectionTag, FGameplayTag, RewardTag, bool, bSuccess);
 DECLARE_DYNAMIC_MULTICAST_DELEGATE_TwoParams(FDerivedReactionRewardResolved, FGameplayTag, ReactionUnlockTag, bool, bSuccess);
 
+
+struct FGameplayEffectRemovalInfo;
+
+enum class ETemporalFractureEndReason : uint8
+{
+	Expired,
+	Death,
+	Reaction,
+	Removed
+};
+
 /**
  * 
  */
@@ -111,6 +122,9 @@ public:
 	UFUNCTION(BlueprintCallable, BlueprintAuthorityOnly, Category="Progression")
 	void GrantDerivedReactionReward();
 	
+	void ResolveTemporalFractureOnDeath();
+	int32 ConsumeTemporalFractureForReaction();
+	
 protected:
 
 	virtual void OnRep_ActivateAbilities() override;
@@ -151,4 +165,13 @@ private:
 	bool ResolveDerivedReactionReward(FGameplayTag& OutReactionUnlockTag, FGameplayTag& OutMasteryTag);
 	
 	bool CommitDerivedReactionReward(FGameplayTag& OutReactionUnlockTag);
+	
+	void TemporalFractureEffectApplied(UAbilitySystemComponent* SourceASC, const FGameplayEffectSpec& EffectSpec, FActiveGameplayEffectHandle EffectHandle);
+	void TemporalFractureEffectRemoved(const FGameplayEffectRemovalInfo& RemovalInfo, FActiveGameplayEffectHandle EffectHandle);
+
+	FDelegateHandle TemporalFractureAppliedDelegateHandle;
+	TSet<FActiveGameplayEffectHandle> TrackedTemporalFractureHandles;
+	
+	void ResolveTemporalFracture(FActiveGameplayEffectHandle EffectHandle, ETemporalFractureEndReason EndReason);
+	ETemporalFractureEndReason TemporalFractureRemovalReason = ETemporalFractureEndReason::Removed;
 };

@@ -11,6 +11,7 @@
 #include "GameFramework/Character.h"
 #include "AuraGameplayTags.h"
 #include "AbilitySystem/AuraAbilitySystemLibrary.h"
+#include "AbilitySystem/AuraAbilitySystemComponent.h"
 #include "Character/AuraCharacterBase.h"
 #include "GameFramework/CharacterMovementComponent.h"
 #include "GameFramework/PawnMovementComponent.h"
@@ -233,6 +234,11 @@ void UAuraAttributeSet::HandleIncomingDamage(const FEffectProperties& Props)
 
     if (bFatal)
     {
+    	if (UAuraAbilitySystemComponent* TargetAuraASC = Cast<UAuraAbilitySystemComponent>(Props.TargetASC))
+    	{
+    		TargetAuraASC->ResolveTemporalFractureOnDeath();
+    	}
+    	
         ICombatInterface* CombatInterface = Cast<ICombatInterface>(Props.TargetAvatarActor);
 
         if (CombatInterface)
@@ -496,11 +502,11 @@ void UAuraAttributeSet::ApplyReactiveStatus(
         return;
     }
 
-    const float StatusDamage = UAuraAbilitySystemLibrary::GetReactiveStatusDamage(Props.EffectContextHandle);
-
-    const float StatusDuration = UAuraAbilitySystemLibrary::GetReactiveStatusDuration(Props.EffectContextHandle);
+	const bool bIsTemporalFracture = *ReactiveStatusTag == GameplayTags.ReactiveStatus_Unstable;
 	
-	const float StatusFrequency = UAuraAbilitySystemLibrary::GetReactiveStatusFrequency(Props.EffectContextHandle);
+	const float StatusDamage = bIsTemporalFracture ? 0.f : UAuraAbilitySystemLibrary::GetReactiveStatusDamage(Props.EffectContextHandle);
+    const float StatusDuration = UAuraAbilitySystemLibrary::GetReactiveStatusDuration(Props.EffectContextHandle);
+	const float StatusFrequency = bIsTemporalFracture ? 0.f : UAuraAbilitySystemLibrary::GetReactiveStatusFrequency(Props.EffectContextHandle);
 	
 	TArray<FActiveGameplayEffectHandle> EffectsToReplace;
 
@@ -730,7 +736,23 @@ void UAuraAttributeSet::HandleReaction(const FEffectProperties& Props)
 	FGameplayTagContainer TagsToRemove;
 	TagsToRemove.AddTag(StatusToConsume);
 
-	const int32 NumRemoved = Props.TargetASC->RemoveActiveEffectsWithGrantedTags(TagsToRemove);
+	int32 NumRemoved = 0;
+
+	if (StatusToConsume == GameplayTags.ReactiveStatus_Unstable)
+	{
+		UAuraAbilitySystemComponent* TargetAuraASC = Cast<UAuraAbilitySystemComponent>(Props.TargetASC);
+
+		if (!ensureMsgf(TargetAuraASC, TEXT("Temporal Fracture requires UAuraAbilitySystemComponent.")))
+		{
+			return;
+		}
+
+		NumRemoved = TargetAuraASC->ConsumeTemporalFractureForReaction();
+	}
+	else
+	{
+		NumRemoved = Props.TargetASC->RemoveActiveEffectsWithGrantedTags(TagsToRemove);
+	}
 
 	const int32 RemainingTagCount = Props.TargetASC->GetGameplayTagCount(StatusToConsume);
 

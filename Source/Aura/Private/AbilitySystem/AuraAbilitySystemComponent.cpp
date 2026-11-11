@@ -17,6 +17,9 @@
 void UAuraAbilitySystemComponent::AbilityActorInfoSet()
 {
 	OnGameplayEffectAppliedDelegateToSelf.AddUObject(this, &UAuraAbilitySystemComponent::ClientEffectApplied);
+
+	OnGameplayEffectAppliedDelegateToSelf.Remove(TemporalFractureAppliedDelegateHandle);
+	TemporalFractureAppliedDelegateHandle = OnGameplayEffectAppliedDelegateToSelf.AddUObject(this, &UAuraAbilitySystemComponent::TemporalFractureEffectApplied);
 }
 
 void UAuraAbilitySystemComponent::AddCharacterAbilities(const TArray<TSubclassOf<UGameplayAbility>>& StartupAbilities)
@@ -545,6 +548,42 @@ void UAuraAbilitySystemComponent::GrantDerivedReactionReward()
 	ClientDerivedReactionRewardResolved(ReactionUnlockTag, bSuccess);
 }
 
+void UAuraAbilitySystemComponent::ResolveTemporalFractureOnDeath()
+{
+	AActor* Avatar = GetAvatarActor();
+
+	if (!Avatar || !Avatar->HasAuthority())
+	{
+		return;
+	}
+
+	// Copy because resolving a mark modifies the tracked set.
+	const TArray<FActiveGameplayEffectHandle> Handles = TrackedTemporalFractureHandles.Array();
+
+	for (const FActiveGameplayEffectHandle& Handle : Handles)
+	{
+		ResolveTemporalFracture(Handle, ETemporalFractureEndReason::Death);
+	}
+}
+
+int32 UAuraAbilitySystemComponent::ConsumeTemporalFractureForReaction()
+{
+	AActor* Avatar = GetAvatarActor();
+
+	if (!Avatar || !Avatar->HasAuthority())
+	{
+		return 0;
+	}
+
+	FGameplayTagContainer TagsToRemove;
+	TagsToRemove.AddTag(FAuraGameplayTags::Get().ReactiveStatus_Unstable);
+
+	// Removal callbacks run during this operation. Restore the previous reason afterward.
+	TGuardValue<ETemporalFractureEndReason> ReasonGuard(TemporalFractureRemovalReason, ETemporalFractureEndReason::Reaction);
+
+	return RemoveActiveEffectsWithGrantedTags(TagsToRemove);
+}
+
 void UAuraAbilitySystemComponent::OnRep_ActivateAbilities()
 {
 	Super::OnRep_ActivateAbilities();
@@ -1038,4 +1077,85 @@ bool UAuraAbilitySystemComponent::CommitDerivedReactionReward(FGameplayTag& OutR
 
 	UE_LOG(LogTemp, Log, TEXT("Granted derived reaction unlock [%s] from mastery [%s]."), *OutReactionUnlockTag.ToString(), *MasteryTag.ToString());
 	return true;
+}
+
+void UAuraAbilitySystemComponent::TemporalFractureEffectApplied(UAbilitySystemComponent* SourceASC, const FGameplayEffectSpec& EffectSpec, FActiveGameplayEffectHandle EffectHandle)
+{
+	AActor* Avatar = GetAvatarActor();
+
+	if (!Avatar || !Avatar->HasAuthority() || !EffectHandle.IsValid())
+	{
+		return;
+	}
+
+	FGameplayTagContainer GrantedTags;
+	EffectSpec.GetAllGrantedTags(GrantedTags);
+
+	if (!GrantedTags.HasTagExact(FAuraGameplayTags::Get().ReactiveStatus_Unstable))
+	{
+		return;
+	}
+
+	// Refreshing an existing mark must not bind another removal callback.
+	if (TrackedTemporalFractureHandles.Contains(EffectHandle))
+	{
+		return;
+	}
+
+	FActiveGameplayEffectEvents* EffectEvents = GetActiveEffectEventSet(EffectHandle);
+
+	if (!EffectEvents)
+	{
+		return;
+	}
+
+	TrackedTemporalFractureHandles.Add(EffectHandle);
+	EffectEvents->OnEffectRemoved.AddUObject(this, &UAuraAbilitySystemComponent::TemporalFractureEffectRemoved, EffectHandle);
+
+	UE_LOG(LogTemp, Warning, TEXT("Temporal Fracture: Tracking mark on %s."), *GetNameSafe(Avatar));
+}
+
+void UAuraAbilitySystemComponent::TemporalFractureEffectRemoved(const FGameplayEffectRemovalInfo& RemovalInfo, FActiveGameplayEffectHandle EffectHandle)
+{
+	const ETemporalFractureEndReason EndReason = RemovalInfo.bPrematureRemoval ? TemporalFractureRemovalReason : ETemporalFractureEndReason::Expired;
+
+	ResolveTemporalFracture(EffectHandle, EndReason);
+}
+
+void UAuraAbilitySystemComponent::ResolveTemporalFracture(FActiveGameplayEffectHandle EffectHandle, ETemporalFractureEndReason EndReason)
+{
+	AActor* Avatar = GetAvatarActor();
+
+	if (!Avatar || !Avatar->HasAuthority())
+	{
+		return;
+	}
+
+	// Claim this mark's resolution before any future payoff can cause another callback.
+	if (TrackedTemporalFractureHandles.Remove(EffectHandle) == 0)
+	{
+		return;
+	}
+
+	const TCHAR* ReasonText = TEXT("Removed");
+
+	switch (EndReason)
+	{
+	case ETemporalFractureEndReason::Expired:
+		ReasonText = TEXT("Expired");
+		break;
+
+	case ETemporalFractureEndReason::Death:
+		ReasonText = TEXT("Death");
+		break;
+
+	case ETemporalFractureEndReason::Reaction:
+		ReasonText = TEXT("Reaction");
+		break;
+
+	default:
+		break;
+	}
+
+	UE_LOG(LogTemp, Warning, TEXT("Temporal Fracture: %s on %s at %s."), ReasonText, *GetNameSafe(Avatar), *Avatar->GetActorLocation().ToString());
 }
