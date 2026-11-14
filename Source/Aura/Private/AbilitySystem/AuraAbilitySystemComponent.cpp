@@ -558,6 +558,8 @@ void UAuraAbilitySystemComponent::ResolveTemporalFractureOnDeath()
 	{
 		return;
 	}
+	
+	ResetForesightStacks();
 
 	// Copy because resolving a mark modifies the tracked set.
 	const TArray<FActiveGameplayEffectHandle> Handles = TrackedTemporalFractureHandles.Array();
@@ -1112,6 +1114,7 @@ void UAuraAbilitySystemComponent::TemporalFractureEffectApplied(UAbilitySystemCo
 	}
 
 	TrackedTemporalFractureHandles.Add(EffectHandle);
+	TemporalFractureSources.Add(EffectHandle, TWeakObjectPtr<UAuraAbilitySystemComponent>(Cast<UAuraAbilitySystemComponent>(SourceASC)));
 	EffectEvents->OnEffectRemoved.AddUObject(this, &UAuraAbilitySystemComponent::TemporalFractureEffectRemoved, EffectHandle);
 
 	UE_LOG(LogTemp, Warning, TEXT("Temporal Fracture: Tracking mark on %s."), *GetNameSafe(Avatar));
@@ -1138,6 +1141,9 @@ void UAuraAbilitySystemComponent::ResolveTemporalFracture(FActiveGameplayEffectH
 	{
 		return;
 	}
+	
+	TWeakObjectPtr<UAuraAbilitySystemComponent> MarkSource;
+	TemporalFractureSources.RemoveAndCopyValue(EffectHandle, MarkSource);
 
 	const TCHAR* ReasonText = TEXT("Removed");
 
@@ -1165,6 +1171,14 @@ void UAuraAbilitySystemComponent::ResolveTemporalFracture(FActiveGameplayEffectH
 	{
 		return;
 	}
+	
+	if (EndReason == ETemporalFractureEndReason::Death || EndReason == ETemporalFractureEndReason::Reaction)
+	{
+		if (UAuraAbilitySystemComponent* SourceAuraASC = MarkSource.Get())
+		{
+			SourceAuraASC->AddForesightStack();
+		}
+	}
 
 	FActorSpawnParameters SpawnParams;
 	SpawnParams.Owner = Avatar;
@@ -1173,4 +1187,44 @@ void UAuraAbilitySystemComponent::ResolveTemporalFracture(FActiveGameplayEffectH
 	ATemporalFractureField* Field = GetWorld()->SpawnActor<ATemporalFractureField>(Avatar->GetActorLocation(), FRotator::ZeroRotator, SpawnParams);
 
 	ensureMsgf(Field, TEXT("Failed to spawn Temporal Fracture field."));
+}
+
+void UAuraAbilitySystemComponent::AddForesightStack()
+{
+	AActor* Avatar = GetAvatarActor();
+
+	if (!Avatar || !Avatar->HasAuthority())
+	{
+		return;
+	}
+
+	// Marks resolving after the player's death must not replenish their stacks.
+	if (Avatar->Implements<UCombatInterface>() && ICombatInterface::Execute_IsDead(Avatar))
+	{
+		return;
+	}
+
+	const int32 PreviousStacks = ForesightStacks;
+	ForesightStacks = FMath::Clamp(ForesightStacks + 1, 0, MaxForesightStacks);
+
+	UE_LOG(LogTemp, Warning, TEXT("Foresight on %s: %d -> %d (cap %d)."), *GetNameSafe(Avatar), PreviousStacks, ForesightStacks, MaxForesightStacks);
+}
+
+void UAuraAbilitySystemComponent::ResetForesightStacks()
+{
+	AActor* Avatar = GetAvatarActor();
+
+	if (!Avatar || !Avatar->HasAuthority())
+	{
+		return;
+	}
+
+	if (ForesightStacks == 0)
+	{
+		return;
+	}
+
+	ForesightStacks = 0;
+
+	UE_LOG(LogTemp, Warning, TEXT("Foresight on %s: Reset to 0."), *GetNameSafe(Avatar));
 }

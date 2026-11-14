@@ -125,6 +125,11 @@ public:
 	void ResolveTemporalFractureOnDeath();
 	int32 ConsumeTemporalFractureForReaction();
 	
+	UFUNCTION(BlueprintPure, Category = "Arcane Mastery")
+	int32 GetForesightStacks() const { return ForesightStacks; }
+
+	void ResetForesightStacks();
+	
 protected:
 
 	virtual void OnRep_ActivateAbilities() override;
@@ -174,4 +179,14 @@ private:
 	
 	void ResolveTemporalFracture(FActiveGameplayEffectHandle EffectHandle, ETemporalFractureEndReason EndReason);
 	ETemporalFractureEndReason TemporalFractureRemovalReason = ETemporalFractureEndReason::Removed;
+	
+	void AddForesightStack();
+
+	UPROPERTY(VisibleAnywhere, Category = "Arcane Mastery")
+	int32 ForesightStacks = 0;
+
+	UPROPERTY(EditDefaultsOnly, Category = "Arcane Mastery", meta = (ClampMin = "1"))
+	int32 MaxForesightStacks = 5;
+
+	TMap<FActiveGameplayEffectHandle, TWeakObjectPtr<UAuraAbilitySystemComponent>> TemporalFractureSources;
 };
