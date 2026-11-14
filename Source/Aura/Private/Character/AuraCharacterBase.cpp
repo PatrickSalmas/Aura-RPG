@@ -260,17 +260,13 @@ void AAuraCharacterBase::ImmobilizedTagChanged(const FGameplayTag CallbackTag, i
 void AAuraCharacterBase::SlowedTag50Changed(const FGameplayTag CallbackTag, int32 NewCount)
 {
 	bHasSlow50 = NewCount > 0;
-	bIsSlowed = bHasSlow50 || bHasSlow75;
-
-	GetCharacterMovement()->MaxWalkSpeed = GetClampedCurrentWalkSpeed();
+	RefreshSlowMovement();
 }
 
 void AAuraCharacterBase::SlowedTag75Changed(const FGameplayTag CallbackTag, int32 NewCount)
 {
 	bHasSlow75 = NewCount > 0;
-	bIsSlowed = bHasSlow50 || bHasSlow75;
-
-	GetCharacterMovement()->MaxWalkSpeed = GetClampedCurrentWalkSpeed();
+	RefreshSlowMovement();
 }
 
 void AAuraCharacterBase::OnRep_Stunned()
@@ -289,6 +285,59 @@ void AAuraCharacterBase::OnRep_Burned()
 void AAuraCharacterBase::AddToAttachActors(AActor* AttachActor)
 {
 	AttachedActors.Add(AttachActor);
+}
+
+float AAuraCharacterBase::GetStrongestSlowMultiplier() const
+{
+	float Multiplier = 1.f;
+
+	if (bHasSlow50)
+	{
+		Multiplier = 0.50f;
+	}
+
+	if (bHasSlow75)
+	{
+		Multiplier = 0.25f;
+	}
+
+	for (const auto& Entry : TemporalFractureSlows)
+	{
+		if (Entry.Key.IsValid())
+		{
+			Multiplier = FMath::Min(Multiplier, 1.f - Entry.Value);
+		}
+	}
+
+	return Multiplier;
+}
+
+void AAuraCharacterBase::RefreshSlowMovement()
+{
+	bIsSlowed = GetStrongestSlowMultiplier() < 1.f;
+	GetCharacterMovement()->MaxWalkSpeed = GetClampedCurrentWalkSpeed();
+}
+
+void AAuraCharacterBase::SetTemporalFractureSlow(AActor* FieldSource, float SlowFraction)
+{
+	if (!HasAuthority() || !IsValid(FieldSource))
+	{
+		return;
+	}
+
+	TemporalFractureSlows.Add(TWeakObjectPtr<AActor>(FieldSource), FMath::Clamp(SlowFraction, 0.f, 1.f));
+	RefreshSlowMovement();
+}
+
+void AAuraCharacterBase::RemoveTemporalFractureSlow(AActor* FieldSource)
+{
+	if (!HasAuthority() || !FieldSource)
+	{
+		return;
+	}
+
+	TemporalFractureSlows.Remove(TWeakObjectPtr<AActor>(FieldSource));
+	RefreshSlowMovement();
 }
 
 // Called when the game starts or when spawned
@@ -497,19 +546,8 @@ float AAuraCharacterBase::GetClampedCurrentWalkSpeed()
 		return 0.f;
 	}
 
-	float SlowMultiplier = 1.f;
-
-	if (bHasSlow75)
-	{
-		SlowMultiplier = 0.25f;
-	}
-	else if (bHasSlow50)
-	{
-		SlowMultiplier = 0.50f;
-	}
-
+	const float SlowMultiplier = GetStrongestSlowMultiplier();
 	const float UnslowedSpeed = FMath::Clamp(CurrentWalkSpeed, MinWalkSpeed, MaxWalkSpeed);
 	return FMath::Clamp(UnslowedSpeed * SlowMultiplier, MinWalkSpeed, MaxWalkSpeed);
 }
-
 

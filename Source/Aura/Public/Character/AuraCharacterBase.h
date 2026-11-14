@@ -147,6 +147,9 @@ public:
 	UFUNCTION(BlueprintImplementableEvent, Category = "Combat|Resonant")
 	void OnResonantBarrierImpact(float ImpactStrength, float AbsorbedDamage, AActor* DamageSource);
 	
+	void SetTemporalFractureSlow(AActor* FieldSource, float SlowFraction);
+	void RemoveTemporalFractureSlow(AActor* FieldSource);
+	
 protected:
 	// Called when the game starts or when spawned
 	virtual void BeginPlay() override;
@@ -345,4 +348,9 @@ private:
 	
 	bool bHasSlow50 = false;
 	bool bHasSlow75 = false;
+	
+	float GetStrongestSlowMultiplier() const;
+	void RefreshSlowMovement();
+
+	TMap<TWeakObjectPtr<AActor>, float> TemporalFractureSlows;
 };

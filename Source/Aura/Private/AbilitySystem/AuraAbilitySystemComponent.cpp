@@ -13,6 +13,8 @@
 #include "Interaction/PlayerInterface.h"
 #include "AbilitySystem/AuraAbilitySystemLibrary.h"
 #include "AbilitySystem/Data/ProgressionSelectionData.h"
+#include "Actor/TemporalFractureField.h"
+#include "Engine/World.h"
 
 void UAuraAbilitySystemComponent::AbilityActorInfoSet()
 {
@@ -1158,4 +1160,17 @@ void UAuraAbilitySystemComponent::ResolveTemporalFracture(FActiveGameplayEffectH
 	}
 
 	UE_LOG(LogTemp, Warning, TEXT("Temporal Fracture: %s on %s at %s."), ReasonText, *GetNameSafe(Avatar), *Avatar->GetActorLocation().ToString());
+	
+	if (EndReason == ETemporalFractureEndReason::Removed)
+	{
+		return;
+	}
+
+	FActorSpawnParameters SpawnParams;
+	SpawnParams.Owner = Avatar;
+	SpawnParams.SpawnCollisionHandlingOverride = ESpawnActorCollisionHandlingMethod::AlwaysSpawn;
+
+	ATemporalFractureField* Field = GetWorld()->SpawnActor<ATemporalFractureField>(Avatar->GetActorLocation(), FRotator::ZeroRotator, SpawnParams);
+
+	ensureMsgf(Field, TEXT("Failed to spawn Temporal Fracture field."));
 }
