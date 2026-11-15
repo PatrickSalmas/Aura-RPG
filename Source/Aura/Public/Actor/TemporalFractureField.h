@@ -20,7 +20,7 @@ protected:
 	virtual void BeginPlay() override;
 
 	UPROPERTY(EditDefaultsOnly, Category = "Temporal Fracture")
-	float FieldRadius = 250.f;
+	float FieldRadius = 350.f;
 
 	UPROPERTY(EditDefaultsOnly, Category = "Temporal Fracture")
 	float FieldDuration = 10.f;
