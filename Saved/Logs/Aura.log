@@ -1655,3 +1655,1357 @@ FPackageName: Unable to identify a valid mount point associated with skipped pac
 [2026.11.15-20.52.21:104][ 48]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=2
 [2026.11.15-20.52.21:112][ 48]LogUObjectHash: Compacting FUObjectHashTables data took   0.88ms
 [2026.11.15-20.52.21:151][ 49]LogPlayLevel: Display: Destroying online subsystem :Context_8
+[2026.11.15-20.54.08:550][450]LogStreaming: Display: FlushAsyncLoading(457): 1 QueuedPackages, 0 AsyncPackages
+[2026.11.15-20.56.05:911][909]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.11.15-20.56.05:922][909]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.11.15-20.56.05:922][909]LogPlayLevel: Creating play world package: /Game/Maps/UEDPIE_0_L_Graybox_Run
+[2026.11.15-20.56.05:932][909]LogPlayLevel: PIE: StaticDuplicateObject took: (0.009512s)
+[2026.11.15-20.56.05:932][909]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Maps/L_Graybox_Run.L_Graybox_Run to /Game/Maps/UEDPIE_0_L_Graybox_Run.L_Graybox_Run (0.009654s)
+[2026.11.15-20.56.05:948][909]LogUObjectHash: Compacting FUObjectHashTables data took   1.06ms
+[2026.11.15-20.56.05:951][909]LogChaosDD: Creating Chaos Debug Draw Scene for world L_Graybox_Run
+[2026.11.15-20.56.05:952][909]LogPlayLevel: PIE: World Init took: (0.001207s)
+[2026.11.15-20.56.05:953][909]LogAudio: Display: Creating Audio Device:                 Id: 3, Scope: Unique, Realtime: True
+[2026.11.15-20.56.05:953][909]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.11.15-20.56.05:953][909]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.11.15-20.56.05:953][909]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.11.15-20.56.05:953][909]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.11.15-20.56.05:953][909]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.11.15-20.56.05:953][909]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.11.15-20.56.05:953][909]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.11.15-20.56.05:953][909]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.11.15-20.56.05:953][909]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.11.15-20.56.05:953][909]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.11.15-20.56.05:953][909]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.11.15-20.56.05:955][909]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.11.15-20.56.05:970][909]LogAudioMixer: Display: Using Audio Hardware Device Speakers (USB PnP Audio Device)
+[2026.11.15-20.56.05:971][909]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.11.15-20.56.05:971][909]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.11.15-20.56.05:971][909]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.11.15-20.56.05:971][909]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=3
+[2026.11.15-20.56.05:971][909]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=3
+[2026.11.15-20.56.05:973][909]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=3
+[2026.11.15-20.56.05:973][909]LogInit: FAudioDevice initialized with ID 3.
+[2026.11.15-20.56.05:973][909]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=3
+[2026.11.15-20.56.05:973][909]LogAudio: Display: Audio Device (ID: 3) registered with world 'L_Graybox_Run'.
+[2026.11.15-20.56.05:973][909]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 3
+[2026.11.15-20.56.05:975][909]LogLoad: Game class is 'BP_AuraGameMode_C'
+[2026.11.15-20.56.05:978][909]LogWorld: Bringing World /Game/Maps/UEDPIE_0_L_Graybox_Run.L_Graybox_Run up for play (max tick rate 0) at 2026.11.15-12.56.05
+[2026.11.15-20.56.05:978][909]LogWorld: Bringing up level for play took: 0.002348
+[2026.11.15-20.56.05:980][909]LogOnline: OSS: Created online subsystem instance for: :Context_9
+[2026.11.15-20.56.05:981][909]AnimBlueprintLog: Warning: SLOTNODE: 'DefaultSlot' in animation instance class ABP_BattleMage_C already exists. Remove duplicates from the animation graph for this class.
+[2026.11.15-20.56.05:986][909]LogTemp: Warning: BP_BattleMage_C_0 | ResonantBarrier: 0.00 | MaxResonantBarrier: 100.00
+[2026.11.15-20.56.05:987][909]LogBlueprintUserMessages: [BP_AuraGameMode_C_0] Starting game
+[2026.11.15-20.56.05:987][909]LogScript: Warning: Script Msg: No world was found for object (/Game/Blueprints/AbilitySystem/Data/ProgressionSelection/DA_ProgressionSelections.DA_ProgressionSelections) passed in to UEngine::GetWorldFromContextObject().
+[2026.11.15-20.56.05:987][909]LogScript: Warning: Script Msg called by: BP_AuraGameMode_C /Game/Maps/UEDPIE_0_L_Graybox_Run.L_Graybox_Run:PersistentLevel.BP_AuraGameMode_C_0
+[2026.11.15-20.56.05:987][909]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.11.15-20.56.05:987][909]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently_IncludingInitialMouseDown -> CaptureDuringMouseDown
+[2026.11.15-20.56.05:988][909]PIE: Server logged in
+[2026.11.15-20.56.05:988][909]PIE: Play in editor total start time 0.069 seconds.
+[2026.11.15-20.56.05:991][909]LogViewport: Display: Viewport MouseCaptureMode Changed, CaptureDuringMouseDown -> NoCapture
+[2026.11.15-20.56.05:991][909]LogTemp: Completed selection [Progression.Selection.StartingSpell] with reward [Abilities.Fire.FireBolt].
+[2026.11.15-20.56.05:991][909]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CaptureDuringMouseDown
+[2026.11.15-20.56.05:996][909]LogViewport: Display: Viewport MouseCaptureMode Changed, CaptureDuringMouseDown -> NoCapture
+[2026.11.15-20.56.07:009][ 27]LogTemp: Completed selection [Progression.Selection.AOESpell] with reward [Abilities.Fire.FlameFlurry].
+[2026.11.15-20.56.07:009][ 27]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CaptureDuringMouseDown
+[2026.11.15-20.56.10:871][480]LogBlueprintUserMessages: [BP_EncounterController_C_2] Encounter Activated
+[2026.11.15-20.56.12:341][654]LogTemp: Warning: GA_FireBolt_C_0 | Level: 1 | Damage: 5.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 0.00 | Knockback Chance: 100.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.56.12:849][715]LogTemp: Warning: GA_FireBolt_C_1 | Level: 1 | Damage: 5.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 0.00 | Knockback Chance: 100.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.56.12:925][724]LogMetaSound: Display: Auto-Updating '/Game/Assets/Sounds/Slingshot/sfx_Slingshot_Fire.sfx_Slingshot_Fire' node class 'UE.Wave Player.Stereo (v1.0)': Interface change detected.
+[2026.11.15-20.56.13:374][777]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.56.13:882][838]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.56.14:082][862]LogTemp: Warning: GA_FireBolt_C_2 | Level: 1 | Damage: 5.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 0.00 | Knockback Chance: 100.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.56.14:366][896]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.56.14:551][918]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.56.14:877][957]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.56.15:060][979]LogTemp: Warning: GA_FireBolt_C_3 | Level: 1 | Damage: 5.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 0.00 | Knockback Chance: 100.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.56.15:523][ 31]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.56.15:548][ 34]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.56.15:807][ 65]LogBlueprintUserMessages: [GA_ChargeAttack_C_0] Activating Charge Attack
+[2026.11.15-20.56.16:040][ 93]LogTemp: Warning: GA_FireBolt_C_4 | Level: 1 | Damage: 5.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 0.00 | Knockback Chance: 100.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.56.16:132][104]LogGameplayEffects: Warning: GetGameplayEffectMagnitude called with invalid Handle: 113
+[2026.11.15-20.56.16:132][104]LogGameplayEffects: Warning: GetGameplayEffectMagnitude called with invalid Handle: 131
+[2026.11.15-20.56.21:080][105]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.56.21:080][105]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.56.21:782][111]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.56.22:331][138]LogTemp: Warning: Foresight crit: Source=BP_Goblin_Slingshot_C_1 Eligible=false Natural=7.0 Bonus=0.0 Final=7.0 Critical=false
+[2026.11.15-20.56.22:918][207]LogTemp: Warning: GA_FireBolt_C_5 | Level: 1 | Damage: 5.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 0.00 | Knockback Chance: 100.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.56.23:068][225]LogTemp: Warning: Foresight crit: Source=BP_UndeadGoblin_C_1 Eligible=false Natural=7.0 Bonus=0.0 Final=7.0 Critical=false
+[2026.11.15-20.56.23:068][225]LogGameplayEffects: Warning: GetGameplayEffectMagnitude called with invalid Handle: 113
+[2026.11.15-20.56.23:068][225]LogGameplayEffects: Warning: GetGameplayEffectMagnitude called with invalid Handle: 131
+[2026.11.15-20.56.23:119][231]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.56.23:327][256]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.56.24:060][344]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.56.24:110][350]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.56.24:203][360]LogTemp: Warning: Expanding AOE hit: BP_UndeadGoblin_C_0
+[2026.11.15-20.56.24:203][360]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=false Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.56.24:278][369]LogTemp: Warning: Expanding AOE hit: BP_UndeadGoblin_C_1
+[2026.11.15-20.56.24:278][369]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=false Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.56.24:313][373]LogBlueprintUserMessages: [GA_ChargeAttack_C_0] Activating Charge Attack
+[2026.11.15-20.56.24:320][374]LogTemp: Warning: Expanding AOE hit: BP_Goblin_Spear1_C_0
+[2026.11.15-20.56.24:320][374]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=false Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.56.24:636][412]LogGameplayEffects: Warning: GetGameplayEffectMagnitude called with invalid Handle: 110
+[2026.11.15-20.56.24:636][412]LogGameplayEffects: Warning: GetGameplayEffectMagnitude called with invalid Handle: 145
+[2026.11.15-20.56.25:195][479]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.56.25:270][488]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.56.25:312][493]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.56.26:086][586]LogTemp: Warning: Foresight crit: Source=BP_UndeadGoblin_C_0 Eligible=false Natural=7.0 Bonus=0.0 Final=7.0 Critical=false
+[2026.11.15-20.56.26:087][586]LogGameplayEffects: Warning: GetGameplayEffectMagnitude called with invalid Handle: 110
+[2026.11.15-20.56.26:087][586]LogGameplayEffects: Warning: GetGameplayEffectMagnitude called with invalid Handle: 145
+[2026.11.15-20.56.26:436][628]LogTemp: Warning: GA_FireBolt_C_6 | Level: 1 | Damage: 5.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 0.00 | Knockback Chance: 100.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.56.26:886][682]LogTemp: Warning: Foresight crit: Source=BP_UndeadGoblin_C_0 Eligible=false Natural=7.0 Bonus=0.0 Final=7.0 Critical=false
+[2026.11.15-20.56.27:082][705]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.56.27:398][743]LogTemp: Warning: GA_FireBolt_C_7 | Level: 1 | Damage: 5.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 0.00 | Knockback Chance: 100.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.56.27:782][789]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.56.27:882][801]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.56.28:774][908]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.56.30:440][108]LogTemp: Warning: Expanding AOE hit: BP_Goblin_Spear1_C_1
+[2026.11.15-20.56.30:440][108]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=false Natural=5.5 Bonus=0.0 Final=5.5 Critical=true
+[2026.11.15-20.56.30:598][127]LogTemp: Warning: Expanding AOE hit: BP_Goblin_Spear1_C_2
+[2026.11.15-20.56.30:598][127]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=false Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.56.31:199][199]LogTemp: Warning: Foresight crit: Source=BP_Goblin_Slingshot_C_1 Eligible=false Natural=7.0 Bonus=0.0 Final=7.0 Critical=false
+[2026.11.15-20.56.31:432][227]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.56.31:590][246]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.56.32:190][318]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.56.32:289][330]LogTemp: Warning: GA_FireBolt_C_8 | Level: 1 | Damage: 5.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 0.00 | Knockback Chance: 100.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.56.33:323][454]LogTemp: Warning: GA_FireBolt_C_9 | Level: 1 | Damage: 5.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 0.00 | Knockback Chance: 100.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.56.33:532][479]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.56.34:348][577]LogTemp: Warning: GA_FireBolt_C_10 | Level: 1 | Damage: 5.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 0.00 | Knockback Chance: 100.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.56.34:524][598]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.56.34:698][619]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.56.34:790][630]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.56.35:691][738]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.56.35:782][749]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.56.35:832][755]LogTemp: Warning: GA_FireBolt_C_11 | Level: 1 | Damage: 5.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 0.00 | Knockback Chance: 100.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.56.37:049][901]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.56.38:041][ 20]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.56.39:666][215]LogTemp: Warning: Expanding AOE hit: BP_Goblin_Slingshot_C_0
+[2026.11.15-20.56.39:666][215]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=false Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.56.39:682][217]LogTemp: Warning: Expanding AOE hit: BP_Goblin_Slingshot_C_1
+[2026.11.15-20.56.39:682][217]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=false Natural=5.5 Bonus=0.0 Final=5.5 Critical=true
+[2026.11.15-20.56.39:838][235]LogTemp: Warning: Expanding AOE hit: BP_Goblin_Slingshot_C_2
+[2026.11.15-20.56.39:838][235]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=false Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.56.40:663][334]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.56.40:680][336]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.56.40:829][354]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.56.41:313][412]LogTemp: Warning: GA_FireBolt_C_12 | Level: 1 | Damage: 5.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 0.00 | Knockback Chance: 100.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.56.41:904][483]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.56.42:305][531]LogTemp: Warning: GA_FireBolt_C_13 | Level: 1 | Damage: 5.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 0.00 | Knockback Chance: 100.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.56.42:897][602]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.56.43:138][631]LogTemp: Warning: Foresight crit: Source=BP_Goblin_Slingshot_C_0 Eligible=false Natural=7.0 Bonus=0.0 Final=7.0 Critical=false
+[2026.11.15-20.56.43:646][692]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.56.44:130][750]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.56.44:238][763]LogTemp: Warning: GA_FireBolt_C_14 | Level: 1 | Damage: 5.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 0.00 | Knockback Chance: 100.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.56.44:639][811]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.56.45:313][892]LogTemp: Warning: GA_FireBolt_C_15 | Level: 1 | Damage: 5.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 0.00 | Knockback Chance: 100.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.56.45:380][900]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.56.45:929][966]LogTemp: Warning: GA_FireBolt_C_16 | Level: 1 | Damage: 5.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 0.00 | Knockback Chance: 100.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.56.46:272][  7]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.56.46:373][ 18]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.56.47:197][117]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.56.47:264][125]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.56.48:189][236]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.56.48:962][325]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.15-20.56.48:963][325]LogWorld: BeginTearingDown for /Game/Maps/UEDPIE_0_L_Graybox_Run
+[2026.11.15-20.56.48:963][325]LogWorld: UWorld::CleanupWorld for L_Graybox_Run, bSessionEnded=true, bCleanupResources=true
+[2026.11.15-20.56.48:964][325]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.15-20.56.48:970][325]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.11.15-20.56.48:971][325]LogNiagaraEditor: onPieEnd
+[2026.11.15-20.56.48:971][325]LogNiagaraEditor: onPieEnd
+[2026.11.15-20.56.48:971][325]LogNiagaraEditor: onPieEnd
+[2026.11.15-20.56.48:971][325]LogNiagaraEditor: onPieEnd
+[2026.11.15-20.56.48:971][325]LogNiagaraEditor: onPieEnd
+[2026.11.15-20.56.48:971][325]LogNiagaraEditor: onPieEnd
+[2026.11.15-20.56.48:971][325]LogNiagaraEditor: onPieEnd
+[2026.11.15-20.56.48:971][325]LogNiagaraEditor: onPieEnd
+[2026.11.15-20.56.48:971][325]LogNiagaraEditor: onPieEnd
+[2026.11.15-20.56.48:971][325]LogNiagaraEditor: onPieEnd
+[2026.11.15-20.56.48:971][325]LogNiagaraEditor: onPieEnd
+[2026.11.15-20.56.48:971][325]LogNiagaraEditor: onPieEnd
+[2026.11.15-20.56.48:971][325]LogNiagaraEditor: onPieEnd
+[2026.11.15-20.56.48:971][325]LogNiagaraEditor: onPieEnd
+[2026.11.15-20.56.48:971][325]LogNiagaraEditor: onPieEnd
+[2026.11.15-20.56.48:971][325]LogNiagaraEditor: onPieEnd
+[2026.11.15-20.56.48:971][325]LogNiagaraEditor: onPieEnd
+[2026.11.15-20.56.48:972][325]LogNiagaraEditor: onPieEnd
+[2026.11.15-20.56.48:972][325]LogNiagaraEditor: onPieEnd
+[2026.11.15-20.56.48:979][325]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.15-20.56.48:993][325]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.15-20.56.48:994][325]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 3
+[2026.11.15-20.56.48:994][325]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=3
+[2026.11.15-20.56.48:995][325]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=3
+[2026.11.15-20.56.49:006][325]LogUObjectHash: Compacting FUObjectHashTables data took   0.81ms
+[2026.11.15-20.56.49:043][326]LogPlayLevel: Display: Destroying online subsystem :Context_9
+[2026.11.15-20.57.06:696][756]LogAssetEditorSubsystem: Opening Asset editor for CurveTable /Game/Blueprints/AbilitySystem/Data/CT_AbilityScaling.CT_AbilityScaling
+[2026.11.15-20.57.10:640][209]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 666.767578
+[2026.11.15-20.57.10:772][225]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.11.15-20.57.10:772][225]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 666.892029, Update Interval: 357.130646
+[2026.11.15-20.57.28:680][369]LogUObjectHash: Compacting FUObjectHashTables data took   0.77ms
+[2026.11.15-20.57.28:684][369]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.11.15-20.57.28:729][369]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Maps/L_Graybox_Run" FILE="../../../../../../Users/psalm/UnrealProjects/Aura_Copy_test/Content/Maps/L_Graybox_Run.umap" SILENT=true AUTOSAVING=false KEEPDIRTY=false
+[2026.11.15-20.57.28:777][369]LogUObjectHash: Compacting FUObjectHashTables data took   0.43ms
+[2026.11.15-20.57.28:834][369]LogSavePackage: Moving output files for package: /Game/Maps/L_Graybox_Run
+[2026.11.15-20.57.28:834][369]LogSavePackage: Moving '../../../../../../Users/psalm/UnrealProjects/Aura_Copy_test/Saved/L_Graybox_RunEB63CF3D4284227030DA71950149A434.tmp' to '../../../../../../Users/psalm/UnrealProjects/Aura_Copy_test/Content/Maps/L_Graybox_Run.umap'
+[2026.11.15-20.57.28:850][369]LogFileHelpers: Saving map 'L_Graybox_Run' took 0.121
+[2026.11.15-20.57.28:851][369]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Blueprints/AbilitySystem/Data/CT_AbilityScaling] ([1] browsable assets)...
+[2026.11.15-20.57.28:851][369]OBJ SavePackage: Finished generating thumbnails for package [/Game/Blueprints/AbilitySystem/Data/CT_AbilityScaling]
+[2026.11.15-20.57.28:852][369]LogSavePackage: Moving output files for package: /Game/Blueprints/AbilitySystem/Data/CT_AbilityScaling
+[2026.11.15-20.57.28:852][369]LogSavePackage: Moving '../../../../../../Users/psalm/UnrealProjects/Aura_Copy_test/Saved/CT_AbilityScaling2A64D71D45DFEB9D76B4F0AEDBF0F762.tmp' to '../../../../../../Users/psalm/UnrealProjects/Aura_Copy_test/Content/Blueprints/AbilitySystem/Data/CT_AbilityScaling.uasset'
+[2026.11.15-20.57.28:859][369]LogFileHelpers: InternalPromptForCheckoutAndSave took 175.298 ms (total: 418.386 ms)
+[2026.11.15-20.57.28:912][369]LogContentValidation: Display: Starting to validate 2 assets
+[2026.11.15-20.57.28:912][369]LogContentValidation: Enabled validators:
+[2026.11.15-20.57.28:912][369]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.11.15-20.57.28:912][369]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.11.15-20.57.28:912][369]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.11.15-20.57.28:912][369]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.11.15-20.57.28:912][369]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.11.15-20.57.28:912][369]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.11.15-20.57.28:912][369]AssetCheck: /Game/Maps/L_Graybox_Run Validating asset
+[2026.11.15-20.57.28:912][369]AssetCheck: /Game/Blueprints/AbilitySystem/Data/CT_AbilityScaling Validating asset
+[2026.11.15-20.57.31:021][614]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.11.15-20.57.31:033][614]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.11.15-20.57.31:033][614]LogPlayLevel: Creating play world package: /Game/Maps/UEDPIE_0_L_Graybox_Run
+[2026.11.15-20.57.31:042][614]LogPlayLevel: PIE: StaticDuplicateObject took: (0.009277s)
+[2026.11.15-20.57.31:042][614]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Maps/L_Graybox_Run.L_Graybox_Run to /Game/Maps/UEDPIE_0_L_Graybox_Run.L_Graybox_Run (0.009423s)
+[2026.11.15-20.57.31:059][614]LogUObjectHash: Compacting FUObjectHashTables data took   0.76ms
+[2026.11.15-20.57.31:060][614]LogChaosDD: Creating Chaos Debug Draw Scene for world L_Graybox_Run
+[2026.11.15-20.57.31:061][614]LogPlayLevel: PIE: World Init took: (0.001197s)
+[2026.11.15-20.57.31:062][614]LogAudio: Display: Creating Audio Device:                 Id: 4, Scope: Unique, Realtime: True
+[2026.11.15-20.57.31:062][614]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.11.15-20.57.31:062][614]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.11.15-20.57.31:062][614]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.11.15-20.57.31:062][614]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.11.15-20.57.31:062][614]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.11.15-20.57.31:062][614]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.11.15-20.57.31:062][614]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.11.15-20.57.31:062][614]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.11.15-20.57.31:062][614]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.11.15-20.57.31:062][614]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.11.15-20.57.31:062][614]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.11.15-20.57.31:064][614]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.11.15-20.57.31:079][614]LogAudioMixer: Display: Using Audio Hardware Device Speakers (USB PnP Audio Device)
+[2026.11.15-20.57.31:080][614]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.11.15-20.57.31:080][614]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.11.15-20.57.31:080][614]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.11.15-20.57.31:080][614]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=4
+[2026.11.15-20.57.31:080][614]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=4
+[2026.11.15-20.57.31:082][614]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=4
+[2026.11.15-20.57.31:082][614]LogInit: FAudioDevice initialized with ID 4.
+[2026.11.15-20.57.31:082][614]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=4
+[2026.11.15-20.57.31:082][614]LogAudio: Display: Audio Device (ID: 4) registered with world 'L_Graybox_Run'.
+[2026.11.15-20.57.31:082][614]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 4
+[2026.11.15-20.57.31:084][614]LogLoad: Game class is 'BP_AuraGameMode_C'
+[2026.11.15-20.57.31:086][614]LogWorld: Bringing World /Game/Maps/UEDPIE_0_L_Graybox_Run.L_Graybox_Run up for play (max tick rate 0) at 2026.11.15-12.57.31
+[2026.11.15-20.57.31:086][614]LogWorld: Bringing up level for play took: 0.002212
+[2026.11.15-20.57.31:088][614]LogOnline: OSS: Created online subsystem instance for: :Context_10
+[2026.11.15-20.57.31:089][614]AnimBlueprintLog: Warning: SLOTNODE: 'DefaultSlot' in animation instance class ABP_BattleMage_C already exists. Remove duplicates from the animation graph for this class.
+[2026.11.15-20.57.31:094][614]LogTemp: Warning: BP_BattleMage_C_0 | ResonantBarrier: 0.00 | MaxResonantBarrier: 100.00
+[2026.11.15-20.57.31:096][614]LogBlueprintUserMessages: [BP_AuraGameMode_C_0] Starting game
+[2026.11.15-20.57.31:096][614]LogScript: Warning: Script Msg: No world was found for object (/Game/Blueprints/AbilitySystem/Data/ProgressionSelection/DA_ProgressionSelections.DA_ProgressionSelections) passed in to UEngine::GetWorldFromContextObject().
+[2026.11.15-20.57.31:096][614]LogScript: Warning: Script Msg called by: BP_AuraGameMode_C /Game/Maps/UEDPIE_0_L_Graybox_Run.L_Graybox_Run:PersistentLevel.BP_AuraGameMode_C_0
+[2026.11.15-20.57.31:096][614]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.11.15-20.57.31:096][614]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently_IncludingInitialMouseDown -> CaptureDuringMouseDown
+[2026.11.15-20.57.31:096][614]PIE: Server logged in
+[2026.11.15-20.57.31:097][614]PIE: Play in editor total start time 0.067 seconds.
+[2026.11.15-20.57.31:099][614]LogViewport: Display: Viewport MouseCaptureMode Changed, CaptureDuringMouseDown -> NoCapture
+[2026.11.15-20.57.31:100][614]LogTemp: Completed selection [Progression.Selection.StartingSpell] with reward [Abilities.Fire.FireBolt].
+[2026.11.15-20.57.31:100][614]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CaptureDuringMouseDown
+[2026.11.15-20.57.31:104][614]LogViewport: Display: Viewport MouseCaptureMode Changed, CaptureDuringMouseDown -> NoCapture
+[2026.11.15-20.57.32:162][738]LogTemp: Completed selection [Progression.Selection.AOESpell] with reward [Abilities.Fire.FlameFlurry].
+[2026.11.15-20.57.32:162][738]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CaptureDuringMouseDown
+[2026.11.15-20.57.34:470][ 15]LogBlueprintUserMessages: [BP_EncounterController_C_2] Encounter Activated
+[2026.11.15-20.57.36:747][287]LogTemp: Warning: GA_FireBolt_C_0 | Level: 1 | Damage: 5.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 0.00 | Knockback Chance: 100.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.57.37:498][377]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.57.37:797][413]LogTemp: Warning: GA_FireBolt_C_1 | Level: 1 | Damage: 5.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 0.00 | Knockback Chance: 100.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.57.38:227][464]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.57.38:493][496]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.57.38:651][515]LogTemp: Warning: GA_FireBolt_C_2 | Level: 1 | Damage: 5.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 0.00 | Knockback Chance: 100.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.57.39:051][563]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.57.39:218][583]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.57.39:692][640]LogTemp: Warning: GA_FireBolt_C_3 | Level: 1 | Damage: 5.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 0.00 | Knockback Chance: 100.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.57.39:919][667]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.57.40:042][682]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.57.40:911][786]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.57.41:094][808]LogTemp: Warning: Expanding AOE hit: BP_UndeadGoblin_C_1
+[2026.11.15-20.57.41:094][808]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=false Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.57.41:118][811]LogTemp: Warning: Expanding AOE hit: BP_UndeadGoblin_C_0
+[2026.11.15-20.57.41:119][811]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=false Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.57.41:277][830]LogTemp: Warning: Expanding AOE hit: BP_Goblin_Spear1_C_0
+[2026.11.15-20.57.41:277][830]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=false Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.57.41:918][907]LogTemp: Warning: GA_FireBolt_C_4 | Level: 1 | Damage: 5.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 0.00 | Knockback Chance: 100.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.57.42:086][927]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.57.42:110][930]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.57.42:269][949]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.57.42:609][990]LogTemp: Warning: GA_FireBolt_C_5 | Level: 1 | Damage: 5.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 0.00 | Knockback Chance: 100.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.57.42:826][ 16]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.57.42:909][ 26]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.57.43:777][130]LogBlueprintUserMessages: [GA_ChargeAttack_C_0] Activating Charge Attack
+[2026.11.15-20.57.43:819][135]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.57.43:903][145]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.57.43:976][154]LogTemp: Warning: GA_FireBolt_C_6 | Level: 1 | Damage: 5.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 0.00 | Knockback Chance: 100.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.57.44:102][169]LogGameplayEffects: Warning: GetGameplayEffectMagnitude called with invalid Handle: 194
+[2026.11.15-20.57.44:102][169]LogGameplayEffects: Warning: GetGameplayEffectMagnitude called with invalid Handle: 225
+[2026.11.15-20.57.44:303][193]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.57.45:251][307]LogTemp: Warning: GA_FireBolt_C_7 | Level: 1 | Damage: 5.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 0.00 | Knockback Chance: 100.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.57.45:294][312]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.57.45:494][336]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.57.45:710][362]LogTemp: Warning: Foresight crit: Source=BP_UndeadGoblin_C_1 Eligible=false Natural=7.0 Bonus=0.0 Final=7.0 Critical=false
+[2026.11.15-20.57.45:711][362]LogGameplayEffects: Warning: GetGameplayEffectMagnitude called with invalid Handle: 194
+[2026.11.15-20.57.45:711][362]LogGameplayEffects: Warning: GetGameplayEffectMagnitude called with invalid Handle: 225
+[2026.11.15-20.57.46:485][455]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.57.46:493][456]LogTemp: Warning: GA_FireBolt_C_8 | Level: 1 | Damage: 5.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 0.00 | Knockback Chance: 100.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.57.46:685][479]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.57.46:702][481]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.57.47:677][598]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.57.47:894][624]LogTemp: Warning: Expanding AOE hit: BP_UndeadGoblin_C_1
+[2026.11.15-20.57.47:894][624]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=false Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.57.47:895][624]LogTemp: Warning: Expanding AOE hit: BP_UndeadGoblin_C_0
+[2026.11.15-20.57.47:895][624]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=false Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.57.47:935][629]LogTemp: Warning: Expanding AOE hit: BP_Goblin_Spear1_C_1
+[2026.11.15-20.57.47:935][629]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=false Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.57.47:944][630]LogTemp: Warning: Expanding AOE hit: BP_Goblin_Spear1_C_2
+[2026.11.15-20.57.47:944][630]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=false Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.57.48:742][726]LogTemp: Warning: GA_FireBolt_C_9 | Level: 1 | Damage: 5.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 0.00 | Knockback Chance: 100.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.57.48:811][734]LogBlueprintUserMessages: [GA_ChargeAttack_C_0] Activating Charge Attack
+[2026.11.15-20.57.48:885][743]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.57.48:885][743]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.57.48:926][748]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.57.48:935][749]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.57.49:135][773]LogGameplayEffects: Warning: GetGameplayEffectMagnitude called with invalid Handle: 191
+[2026.11.15-20.57.49:135][773]LogGameplayEffects: Warning: GetGameplayEffectMagnitude called with invalid Handle: 245
+[2026.11.15-20.57.49:235][785]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.57.49:710][842]LogTemp: Warning: GA_FireBolt_C_10 | Level: 1 | Damage: 5.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 0.00 | Knockback Chance: 100.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.57.50:186][899]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.57.50:227][904]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.57.50:693][960]LogTemp: Warning: GA_FireBolt_C_11 | Level: 1 | Damage: 5.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 0.00 | Knockback Chance: 100.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.57.51:159][ 16]LogTemp: Warning: Foresight crit: Source=BP_UndeadGoblin_C_0 Eligible=false Natural=7.0 Bonus=0.0 Final=7.0 Critical=false
+[2026.11.15-20.57.51:160][ 16]LogGameplayEffects: Warning: GetGameplayEffectMagnitude called with invalid Handle: 191
+[2026.11.15-20.57.51:160][ 16]LogGameplayEffects: Warning: GetGameplayEffectMagnitude called with invalid Handle: 245
+[2026.11.15-20.57.51:177][ 18]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.57.51:203][ 21]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.57.51:277][ 30]LogTemp: Warning: Foresight crit: Source=BP_Goblin_Slingshot_C_2 Eligible=false Natural=7.0 Bonus=0.0 Final=7.0 Critical=false
+[2026.11.15-20.57.52:152][135]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.57.52:195][140]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.57.52:268][149]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.57.52:284][151]LogTemp: Warning: GA_FireBolt_C_12 | Level: 1 | Damage: 5.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 0.00 | Knockback Chance: 100.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.57.52:486][175]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.57.53:482][293]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.57.54:224][382]LogTemp: Warning: GA_FireBolt_C_13 | Level: 1 | Damage: 5.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 0.00 | Knockback Chance: 100.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.57.55:415][525]LogTemp: Warning: GA_FireBolt_C_14 | Level: 1 | Damage: 5.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 0.00 | Knockback Chance: 100.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.57.55:817][573]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.57.56:682][677]LogTemp: Warning: GA_FireBolt_C_15 | Level: 1 | Damage: 5.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 0.00 | Knockback Chance: 100.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.57.56:808][692]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.57.57:807][812]LogTemp: Warning: GA_FireBolt_C_16 | Level: 1 | Damage: 5.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 0.00 | Knockback Chance: 100.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.57.58:150][853]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.57.59:007][956]LogTemp: Warning: GA_FireBolt_C_17 | Level: 1 | Damage: 5.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 0.00 | Knockback Chance: 100.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.57.59:141][972]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.57.59:367][999]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.58.00:358][118]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.58.00:416][125]LogTemp: Warning: GA_FireBolt_C_18 | Level: 1 | Damage: 5.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 0.00 | Knockback Chance: 100.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.58.00:892][182]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.58.01:889][300]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.58.02:016][311]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.15-20.58.02:016][311]LogWorld: BeginTearingDown for /Game/Maps/UEDPIE_0_L_Graybox_Run
+[2026.11.15-20.58.02:017][311]LogWorld: UWorld::CleanupWorld for L_Graybox_Run, bSessionEnded=true, bCleanupResources=true
+[2026.11.15-20.58.02:018][311]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.15-20.58.02:022][311]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.11.15-20.58.02:022][311]LogNiagaraEditor: onPieEnd
+[2026.11.15-20.58.02:022][311]LogNiagaraEditor: onPieEnd
+[2026.11.15-20.58.02:022][311]LogNiagaraEditor: onPieEnd
+[2026.11.15-20.58.02:022][311]LogNiagaraEditor: onPieEnd
+[2026.11.15-20.58.02:022][311]LogNiagaraEditor: onPieEnd
+[2026.11.15-20.58.02:023][311]LogNiagaraEditor: onPieEnd
+[2026.11.15-20.58.02:023][311]LogNiagaraEditor: onPieEnd
+[2026.11.15-20.58.02:023][311]LogNiagaraEditor: onPieEnd
+[2026.11.15-20.58.02:023][311]LogNiagaraEditor: onPieEnd
+[2026.11.15-20.58.02:023][311]LogNiagaraEditor: onPieEnd
+[2026.11.15-20.58.02:023][311]LogNiagaraEditor: onPieEnd
+[2026.11.15-20.58.02:023][311]LogNiagaraEditor: onPieEnd
+[2026.11.15-20.58.02:023][311]LogNiagaraEditor: onPieEnd
+[2026.11.15-20.58.02:023][311]LogNiagaraEditor: onPieEnd
+[2026.11.15-20.58.02:023][311]LogNiagaraEditor: onPieEnd
+[2026.11.15-20.58.02:023][311]LogNiagaraEditor: onPieEnd
+[2026.11.15-20.58.02:023][311]LogNiagaraEditor: onPieEnd
+[2026.11.15-20.58.02:023][311]LogNiagaraEditor: onPieEnd
+[2026.11.15-20.58.02:023][311]LogNiagaraEditor: onPieEnd
+[2026.11.15-20.58.02:031][311]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.15-20.58.02:047][311]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.15-20.58.02:047][311]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 4
+[2026.11.15-20.58.02:047][311]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=4
+[2026.11.15-20.58.02:049][311]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=4
+[2026.11.15-20.58.02:059][311]LogUObjectHash: Compacting FUObjectHashTables data took   0.83ms
+[2026.11.15-20.58.02:100][312]LogPlayLevel: Display: Destroying online subsystem :Context_10
+[2026.11.15-20.58.02:573][365]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_7
+[2026.11.15-20.58.02:577][365]AnimBlueprintLog: Warning: SLOTNODE: 'DefaultSlot' in animation instance class ABP_BattleMage_C already exists. Remove duplicates from the animation graph for this class.
+[2026.11.15-20.58.16:889][ 79]LogUObjectHash: Compacting FUObjectHashTables data took   0.76ms
+[2026.11.15-20.58.16:893][ 79]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.11.15-20.58.16:950][ 79]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Blueprints/AbilitySystem/Data/CT_AbilityScaling] ([1] browsable assets)...
+[2026.11.15-20.58.16:950][ 79]OBJ SavePackage: Finished generating thumbnails for package [/Game/Blueprints/AbilitySystem/Data/CT_AbilityScaling]
+[2026.11.15-20.58.16:951][ 79]LogSavePackage: Moving output files for package: /Game/Blueprints/AbilitySystem/Data/CT_AbilityScaling
+[2026.11.15-20.58.16:951][ 79]LogSavePackage: Moving '../../../../../../Users/psalm/UnrealProjects/Aura_Copy_test/Saved/CT_AbilityScaling2B99AE694223C65CD3AEBFA8A45178DB.tmp' to '../../../../../../Users/psalm/UnrealProjects/Aura_Copy_test/Content/Blueprints/AbilitySystem/Data/CT_AbilityScaling.uasset'
+[2026.11.15-20.58.16:957][ 79]LogFileHelpers: InternalPromptForCheckoutAndSave took 64.595 ms (total: 482.982 ms)
+[2026.11.15-20.58.16:996][ 79]LogContentValidation: Display: Starting to validate 1 assets
+[2026.11.15-20.58.16:996][ 79]LogContentValidation: Enabled validators:
+[2026.11.15-20.58.16:996][ 79]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.11.15-20.58.16:996][ 79]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.11.15-20.58.16:996][ 79]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.11.15-20.58.16:996][ 79]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.11.15-20.58.16:997][ 79]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.11.15-20.58.16:997][ 79]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.11.15-20.58.16:997][ 79]AssetCheck: /Game/Blueprints/AbilitySystem/Data/CT_AbilityScaling Validating asset
+[2026.11.15-20.58.18:472][244]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.11.15-20.58.18:485][244]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.11.15-20.58.18:485][244]LogPlayLevel: Creating play world package: /Game/Maps/UEDPIE_0_L_Graybox_Run
+[2026.11.15-20.58.18:494][244]LogPlayLevel: PIE: StaticDuplicateObject took: (0.009542s)
+[2026.11.15-20.58.18:494][244]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Maps/L_Graybox_Run.L_Graybox_Run to /Game/Maps/UEDPIE_0_L_Graybox_Run.L_Graybox_Run (0.009696s)
+[2026.11.15-20.58.18:511][244]LogUObjectHash: Compacting FUObjectHashTables data took   0.76ms
+[2026.11.15-20.58.18:513][244]LogChaosDD: Creating Chaos Debug Draw Scene for world L_Graybox_Run
+[2026.11.15-20.58.18:514][244]LogPlayLevel: PIE: World Init took: (0.001167s)
+[2026.11.15-20.58.18:514][244]LogAudio: Display: Creating Audio Device:                 Id: 5, Scope: Unique, Realtime: True
+[2026.11.15-20.58.18:515][244]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.11.15-20.58.18:515][244]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.11.15-20.58.18:515][244]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.11.15-20.58.18:515][244]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.11.15-20.58.18:515][244]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.11.15-20.58.18:515][244]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.11.15-20.58.18:515][244]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.11.15-20.58.18:515][244]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.11.15-20.58.18:515][244]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.11.15-20.58.18:515][244]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.11.15-20.58.18:515][244]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.11.15-20.58.18:517][244]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.11.15-20.58.18:532][244]LogAudioMixer: Display: Using Audio Hardware Device Speakers (USB PnP Audio Device)
+[2026.11.15-20.58.18:532][244]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.11.15-20.58.18:532][244]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.11.15-20.58.18:532][244]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.11.15-20.58.18:532][244]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=5
+[2026.11.15-20.58.18:532][244]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=5
+[2026.11.15-20.58.18:534][244]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=5
+[2026.11.15-20.58.18:534][244]LogInit: FAudioDevice initialized with ID 5.
+[2026.11.15-20.58.18:534][244]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=5
+[2026.11.15-20.58.18:534][244]LogAudio: Display: Audio Device (ID: 5) registered with world 'L_Graybox_Run'.
+[2026.11.15-20.58.18:534][244]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 5
+[2026.11.15-20.58.18:536][244]LogLoad: Game class is 'BP_AuraGameMode_C'
+[2026.11.15-20.58.18:538][244]LogWorld: Bringing World /Game/Maps/UEDPIE_0_L_Graybox_Run.L_Graybox_Run up for play (max tick rate 0) at 2026.11.15-12.58.18
+[2026.11.15-20.58.18:538][244]LogWorld: Bringing up level for play took: 0.002058
+[2026.11.15-20.58.18:540][244]LogOnline: OSS: Created online subsystem instance for: :Context_12
+[2026.11.15-20.58.18:541][244]AnimBlueprintLog: Warning: SLOTNODE: 'DefaultSlot' in animation instance class ABP_BattleMage_C already exists. Remove duplicates from the animation graph for this class.
+[2026.11.15-20.58.18:546][244]LogTemp: Warning: BP_BattleMage_C_0 | ResonantBarrier: 0.00 | MaxResonantBarrier: 100.00
+[2026.11.15-20.58.18:547][244]LogBlueprintUserMessages: [BP_AuraGameMode_C_0] Starting game
+[2026.11.15-20.58.18:547][244]LogScript: Warning: Script Msg: No world was found for object (/Game/Blueprints/AbilitySystem/Data/ProgressionSelection/DA_ProgressionSelections.DA_ProgressionSelections) passed in to UEngine::GetWorldFromContextObject().
+[2026.11.15-20.58.18:547][244]LogScript: Warning: Script Msg called by: BP_AuraGameMode_C /Game/Maps/UEDPIE_0_L_Graybox_Run.L_Graybox_Run:PersistentLevel.BP_AuraGameMode_C_0
+[2026.11.15-20.58.18:547][244]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.11.15-20.58.18:547][244]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently_IncludingInitialMouseDown -> CaptureDuringMouseDown
+[2026.11.15-20.58.18:548][244]PIE: Server logged in
+[2026.11.15-20.58.18:549][244]PIE: Play in editor total start time 0.067 seconds.
+[2026.11.15-20.58.18:550][244]LogViewport: Display: Viewport MouseCaptureMode Changed, CaptureDuringMouseDown -> NoCapture
+[2026.11.15-20.58.18:551][244]LogTemp: Completed selection [Progression.Selection.StartingSpell] with reward [Abilities.Fire.FireBolt].
+[2026.11.15-20.58.18:551][244]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CaptureDuringMouseDown
+[2026.11.15-20.58.18:555][244]LogViewport: Display: Viewport MouseCaptureMode Changed, CaptureDuringMouseDown -> NoCapture
+[2026.11.15-20.58.19:452][349]LogTemp: Completed selection [Progression.Selection.AOESpell] with reward [Abilities.Fire.FlameFlurry].
+[2026.11.15-20.58.19:452][349]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CaptureDuringMouseDown
+[2026.11.15-20.58.21:928][646]LogBlueprintUserMessages: [BP_EncounterController_C_2] Encounter Activated
+[2026.11.15-20.58.22:895][761]LogTemp: Warning: GA_FireBolt_C_0 | Level: 1 | Damage: 8.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 0.00 | Knockback Chance: 100.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.58.23:744][863]LogTemp: Warning: GA_FireBolt_C_1 | Level: 1 | Damage: 8.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 0.00 | Knockback Chance: 100.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.58.23:962][889]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.58.24:870][998]LogTemp: Warning: GA_FireBolt_C_2 | Level: 1 | Damage: 8.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 0.00 | Knockback Chance: 100.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.58.24:954][  8]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.58.25:220][ 40]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=true
+[2026.11.15-20.58.25:698][ 97]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.58.25:924][124]LogTemp: Warning: GA_FireBolt_C_3 | Level: 1 | Damage: 8.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 0.00 | Knockback Chance: 100.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.58.26:092][144]LogBlueprintUserMessages: [GA_ChargeAttack_C_0] Activating Charge Attack
+[2026.11.15-20.58.26:216][159]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.58.26:248][163]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.58.26:415][183]LogGameplayEffects: Warning: GetGameplayEffectMagnitude called with invalid Handle: 272
+[2026.11.15-20.58.26:415][183]LogGameplayEffects: Warning: GetGameplayEffectMagnitude called with invalid Handle: 291
+[2026.11.15-20.58.26:691][216]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.58.26:816][231]LogTemp: Warning: GA_FireBolt_C_4 | Level: 1 | Damage: 8.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 0.00 | Knockback Chance: 100.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.58.27:008][254]LogBlueprintUserMessages: [GA_ChargeAttack_C_0] Activating Charge Attack
+[2026.11.15-20.58.27:241][282]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.58.27:333][293]LogGameplayEffects: Warning: GetGameplayEffectMagnitude called with invalid Handle: 275
+[2026.11.15-20.58.27:333][293]LogGameplayEffects: Warning: GetGameplayEffectMagnitude called with invalid Handle: 294
+[2026.11.15-20.58.27:491][312]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.58.27:882][359]LogTemp: Warning: GA_FireBolt_C_5 | Level: 1 | Damage: 8.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 0.00 | Knockback Chance: 100.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.58.28:173][394]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.58.28:483][431]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.58.29:166][513]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.58.29:174][514]LogTemp: Warning: GA_FireBolt_C_6 | Level: 1 | Damage: 8.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 0.00 | Knockback Chance: 100.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.58.29:399][541]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.58.30:216][639]LogTemp: Warning: Expanding AOE hit: BP_UndeadGoblin_C_0
+[2026.11.15-20.58.30:217][639]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=false Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.58.30:218][639]LogGameplayEffects: Warning: GetGameplayEffectMagnitude called with invalid Handle: 272
+[2026.11.15-20.58.30:218][639]LogGameplayEffects: Warning: GetGameplayEffectMagnitude called with invalid Handle: 291
+[2026.11.15-20.58.30:391][660]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.58.30:416][663]LogTemp: Warning: Expanding AOE hit: BP_Goblin_Spear1_C_0
+[2026.11.15-20.58.30:416][663]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=false Natural=5.5 Bonus=0.0 Final=5.5 Critical=true
+[2026.11.15-20.58.31:208][758]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.58.31:257][764]LogTemp: Warning: GA_FireBolt_C_7 | Level: 1 | Damage: 8.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 0.00 | Knockback Chance: 100.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.58.31:408][782]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.58.31:425][784]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.58.32:133][869]LogTemp: Warning: GA_FireBolt_C_8 | Level: 1 | Damage: 8.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 0.00 | Knockback Chance: 100.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.58.32:416][903]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.58.32:474][910]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.58.33:467][ 29]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.58.33:516][ 35]LogTemp: Warning: GA_FireBolt_C_9 | Level: 1 | Damage: 8.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 0.00 | Knockback Chance: 100.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.58.33:741][ 62]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.58.34:733][181]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.58.35:041][218]LogTemp: Warning: GA_FireBolt_C_10 | Level: 1 | Damage: 8.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 0.00 | Knockback Chance: 100.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.58.35:433][265]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.58.36:041][338]LogTemp: Warning: GA_FireBolt_C_11 | Level: 1 | Damage: 8.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 0.00 | Knockback Chance: 100.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.58.36:366][377]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.58.36:424][384]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.58.37:041][458]LogTemp: Warning: GA_FireBolt_C_12 | Level: 1 | Damage: 8.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 0.00 | Knockback Chance: 100.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.58.37:358][496]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.58.37:491][512]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.58.37:741][542]LogTemp: Warning: GA_FireBolt_C_13 | Level: 1 | Damage: 8.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 0.00 | Knockback Chance: 100.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.58.38:483][631]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.58.38:716][659]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.58.39:208][718]LogTemp: Warning: GA_FireBolt_C_14 | Level: 1 | Damage: 8.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 0.00 | Knockback Chance: 100.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.58.39:708][778]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.58.40:016][815]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.58.40:516][875]LogTemp: Warning: GA_FireBolt_C_15 | Level: 1 | Damage: 8.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 0.00 | Knockback Chance: 100.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.58.41:008][934]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.58.41:166][953]LogTemp: Warning: Foresight crit: Source=BP_Goblin_Slingshot_C_2 Eligible=false Natural=7.0 Bonus=0.0 Final=7.0 Critical=false
+[2026.11.15-20.58.41:783][ 27]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=true
+[2026.11.15-20.58.42:033][ 57]LogTemp: Warning: GA_FireBolt_C_16 | Level: 1 | Damage: 8.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 0.00 | Knockback Chance: 100.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.58.42:158][ 72]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.58.42:775][146]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.58.43:083][183]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.58.43:708][258]LogTemp: Warning: GA_FireBolt_C_17 | Level: 1 | Damage: 8.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 0.00 | Knockback Chance: 100.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.58.44:075][302]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.58.44:950][407]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.58.45:942][526]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.58.49:953][  7]LogViewport: Display: Viewport MouseCaptureMode Changed, CaptureDuringMouseDown -> NoCapture
+[2026.11.15-20.58.51:538][193]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.15-20.58.51:538][193]LogWorld: BeginTearingDown for /Game/Maps/UEDPIE_0_L_Graybox_Run
+[2026.11.15-20.58.51:539][193]LogWorld: UWorld::CleanupWorld for L_Graybox_Run, bSessionEnded=true, bCleanupResources=true
+[2026.11.15-20.58.51:540][193]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.15-20.58.51:542][193]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.11.15-20.58.51:543][193]LogNiagaraEditor: onPieEnd
+[2026.11.15-20.58.51:543][193]LogNiagaraEditor: onPieEnd
+[2026.11.15-20.58.51:543][193]LogNiagaraEditor: onPieEnd
+[2026.11.15-20.58.51:543][193]LogNiagaraEditor: onPieEnd
+[2026.11.15-20.58.51:543][193]LogNiagaraEditor: onPieEnd
+[2026.11.15-20.58.51:543][193]LogNiagaraEditor: onPieEnd
+[2026.11.15-20.58.51:543][193]LogNiagaraEditor: onPieEnd
+[2026.11.15-20.58.51:543][193]LogNiagaraEditor: onPieEnd
+[2026.11.15-20.58.51:543][193]LogNiagaraEditor: onPieEnd
+[2026.11.15-20.58.51:543][193]LogNiagaraEditor: onPieEnd
+[2026.11.15-20.58.51:543][193]LogNiagaraEditor: onPieEnd
+[2026.11.15-20.58.51:543][193]LogNiagaraEditor: onPieEnd
+[2026.11.15-20.58.51:543][193]LogNiagaraEditor: onPieEnd
+[2026.11.15-20.58.51:543][193]LogNiagaraEditor: onPieEnd
+[2026.11.15-20.58.51:543][193]LogNiagaraEditor: onPieEnd
+[2026.11.15-20.58.51:543][193]LogNiagaraEditor: onPieEnd
+[2026.11.15-20.58.51:544][193]LogNiagaraEditor: onPieEnd
+[2026.11.15-20.58.51:544][193]LogNiagaraEditor: onPieEnd
+[2026.11.15-20.58.51:544][193]LogNiagaraEditor: onPieEnd
+[2026.11.15-20.58.51:550][193]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.15-20.58.51:564][193]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.15-20.58.51:564][193]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 5
+[2026.11.15-20.58.51:564][193]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=5
+[2026.11.15-20.58.51:566][193]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=5
+[2026.11.15-20.58.51:575][193]LogUObjectHash: Compacting FUObjectHashTables data took   1.06ms
+[2026.11.15-20.58.51:614][194]LogPlayLevel: Display: Destroying online subsystem :Context_12
+[2026.11.15-20.59.13:616][974]LogUObjectHash: Compacting FUObjectHashTables data took   0.76ms
+[2026.11.15-20.59.13:620][974]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.11.15-20.59.13:681][974]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Blueprints/AbilitySystem/Data/DT_AbilityTuning] ([1] browsable assets)...
+[2026.11.15-20.59.13:682][974]OBJ SavePackage: Finished generating thumbnails for package [/Game/Blueprints/AbilitySystem/Data/DT_AbilityTuning]
+[2026.11.15-20.59.13:687][974]LogSavePackage: Moving output files for package: /Game/Blueprints/AbilitySystem/Data/DT_AbilityTuning
+[2026.11.15-20.59.13:689][974]LogSavePackage: Moving '../../../../../../Users/psalm/UnrealProjects/Aura_Copy_test/Saved/DT_AbilityTuningBCC045FE4D3C7993C13878BBE7B7DD53.tmp' to '../../../../../../Users/psalm/UnrealProjects/Aura_Copy_test/Content/Blueprints/AbilitySystem/Data/DT_AbilityTuning.uasset'
+[2026.11.15-20.59.13:695][974]LogFileHelpers: InternalPromptForCheckoutAndSave took 74.146 ms (total: 557.129 ms)
+[2026.11.15-20.59.13:745][974]LogContentValidation: Display: Starting to validate 1 assets
+[2026.11.15-20.59.13:745][974]LogContentValidation: Enabled validators:
+[2026.11.15-20.59.13:746][974]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.11.15-20.59.13:746][974]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.11.15-20.59.13:746][974]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.11.15-20.59.13:746][974]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.11.15-20.59.13:746][974]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.11.15-20.59.13:746][974]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.11.15-20.59.13:746][974]AssetCheck: /Game/Blueprints/AbilitySystem/Data/DT_AbilityTuning Validating asset
+[2026.11.15-20.59.22:588][  1]LogUObjectHash: Compacting FUObjectHashTables data took   0.76ms
+[2026.11.15-20.59.22:591][  1]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.11.15-20.59.22:650][  1]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Maps/L_Graybox_Run" FILE="../../../../../../Users/psalm/UnrealProjects/Aura_Copy_test/Content/Maps/L_Graybox_Run.umap" SILENT=true AUTOSAVING=false KEEPDIRTY=false
+[2026.11.15-20.59.22:696][  1]LogUObjectHash: Compacting FUObjectHashTables data took   0.43ms
+[2026.11.15-20.59.22:755][  1]LogSavePackage: Moving output files for package: /Game/Maps/L_Graybox_Run
+[2026.11.15-20.59.22:756][  1]LogSavePackage: Moving '../../../../../../Users/psalm/UnrealProjects/Aura_Copy_test/Saved/L_Graybox_Run2766586C4FF7FBAE232D2CA68E7B2EFF.tmp' to '../../../../../../Users/psalm/UnrealProjects/Aura_Copy_test/Content/Maps/L_Graybox_Run.umap'
+[2026.11.15-20.59.22:772][  1]LogFileHelpers: Saving map 'L_Graybox_Run' took 0.123
+[2026.11.15-20.59.22:778][  1]LogFileHelpers: InternalPromptForCheckoutAndSave took 187.565 ms (total: 744.694 ms)
+[2026.11.15-20.59.22:830][  1]LogContentValidation: Display: Starting to validate 1 assets
+[2026.11.15-20.59.22:830][  1]LogContentValidation: Enabled validators:
+[2026.11.15-20.59.22:830][  1]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.11.15-20.59.22:830][  1]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.11.15-20.59.22:830][  1]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.11.15-20.59.22:830][  1]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.11.15-20.59.22:830][  1]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.11.15-20.59.22:830][  1]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.11.15-20.59.22:830][  1]AssetCheck: /Game/Maps/L_Graybox_Run Validating asset
+[2026.11.15-20.59.23:256][ 51]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.11.15-20.59.23:269][ 51]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.11.15-20.59.23:269][ 51]LogPlayLevel: Creating play world package: /Game/Maps/UEDPIE_0_L_Graybox_Run
+[2026.11.15-20.59.23:277][ 51]LogPlayLevel: PIE: StaticDuplicateObject took: (0.008957s)
+[2026.11.15-20.59.23:277][ 51]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Maps/L_Graybox_Run.L_Graybox_Run to /Game/Maps/UEDPIE_0_L_Graybox_Run.L_Graybox_Run (0.009129s)
+[2026.11.15-20.59.23:294][ 51]LogUObjectHash: Compacting FUObjectHashTables data took   0.75ms
+[2026.11.15-20.59.23:296][ 51]LogChaosDD: Creating Chaos Debug Draw Scene for world L_Graybox_Run
+[2026.11.15-20.59.23:297][ 51]LogPlayLevel: PIE: World Init took: (0.001151s)
+[2026.11.15-20.59.23:297][ 51]LogAudio: Display: Creating Audio Device:                 Id: 6, Scope: Unique, Realtime: True
+[2026.11.15-20.59.23:297][ 51]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.11.15-20.59.23:297][ 51]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.11.15-20.59.23:298][ 51]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.11.15-20.59.23:298][ 51]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.11.15-20.59.23:298][ 51]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.11.15-20.59.23:298][ 51]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.11.15-20.59.23:298][ 51]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.11.15-20.59.23:298][ 51]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.11.15-20.59.23:298][ 51]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.11.15-20.59.23:298][ 51]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.11.15-20.59.23:298][ 51]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.11.15-20.59.23:300][ 51]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.11.15-20.59.23:314][ 51]LogAudioMixer: Display: Using Audio Hardware Device Speakers (USB PnP Audio Device)
+[2026.11.15-20.59.23:314][ 51]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.11.15-20.59.23:314][ 51]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.11.15-20.59.23:314][ 51]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.11.15-20.59.23:315][ 51]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=6
+[2026.11.15-20.59.23:315][ 51]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=6
+[2026.11.15-20.59.23:316][ 51]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=6
+[2026.11.15-20.59.23:316][ 51]LogInit: FAudioDevice initialized with ID 6.
+[2026.11.15-20.59.23:316][ 51]LogAudio: Display: Audio Device (ID: 6) registered with world 'L_Graybox_Run'.
+[2026.11.15-20.59.23:316][ 51]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=6
+[2026.11.15-20.59.23:318][ 51]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 6
+[2026.11.15-20.59.23:319][ 51]LogLoad: Game class is 'BP_AuraGameMode_C'
+[2026.11.15-20.59.23:322][ 51]LogWorld: Bringing World /Game/Maps/UEDPIE_0_L_Graybox_Run.L_Graybox_Run up for play (max tick rate 0) at 2026.11.15-12.59.23
+[2026.11.15-20.59.23:322][ 51]LogWorld: Bringing up level for play took: 0.002098
+[2026.11.15-20.59.23:323][ 51]LogOnline: OSS: Created online subsystem instance for: :Context_13
+[2026.11.15-20.59.23:325][ 51]AnimBlueprintLog: Warning: SLOTNODE: 'DefaultSlot' in animation instance class ABP_BattleMage_C already exists. Remove duplicates from the animation graph for this class.
+[2026.11.15-20.59.23:329][ 51]LogTemp: Warning: BP_BattleMage_C_0 | ResonantBarrier: 0.00 | MaxResonantBarrier: 100.00
+[2026.11.15-20.59.23:330][ 51]LogBlueprintUserMessages: [BP_AuraGameMode_C_0] Starting game
+[2026.11.15-20.59.23:330][ 51]LogScript: Warning: Script Msg: No world was found for object (/Game/Blueprints/AbilitySystem/Data/ProgressionSelection/DA_ProgressionSelections.DA_ProgressionSelections) passed in to UEngine::GetWorldFromContextObject().
+[2026.11.15-20.59.23:330][ 51]LogScript: Warning: Script Msg called by: BP_AuraGameMode_C /Game/Maps/UEDPIE_0_L_Graybox_Run.L_Graybox_Run:PersistentLevel.BP_AuraGameMode_C_0
+[2026.11.15-20.59.23:330][ 51]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.11.15-20.59.23:330][ 51]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently_IncludingInitialMouseDown -> CaptureDuringMouseDown
+[2026.11.15-20.59.23:331][ 51]PIE: Server logged in
+[2026.11.15-20.59.23:331][ 51]PIE: Play in editor total start time 0.067 seconds.
+[2026.11.15-20.59.23:333][ 51]LogViewport: Display: Viewport MouseCaptureMode Changed, CaptureDuringMouseDown -> NoCapture
+[2026.11.15-20.59.24:200][152]LogTemp: Completed selection [Progression.Selection.StartingSpell] with reward [Abilities.Fire.FireBolt].
+[2026.11.15-20.59.24:200][152]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CaptureDuringMouseDown
+[2026.11.15-20.59.32:882][177]LogTexture: Display: Building textures: /Game/Niagara/NiagaraSkills/EnergyStrike/T_Scorch_Lightning_01.T_Scorch_Lightning_01 (TFO_AutoDXT, 1024x1024 x1x1x1) (Required Memory Estimate: 125.083323 MB), EncodeSpeed: Final
+[2026.11.15-20.59.32:904][177]LogTexture: Display: Building textures: /Game/Niagara/NiagaraSkills/EnergyStrike/T_Lightning_Bolt_01.T_Lightning_Bolt_01 (TFO_AutoDXT, 1024x1024 x1x1x1) (Required Memory Estimate: 125.083323 MB), EncodeSpeed: Final
+[2026.11.15-20.59.37:206][688]LogBlueprintUserMessages: [BP_EncounterController_C_1] Encounter Activated
+[2026.11.15-20.59.39:063][910]LogTemp: Warning: GA_FireBolt_C_0 | Level: 1 | Damage: 8.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 100.00 | Knockback Chance: 0.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.59.40:221][ 49]LogTemp: Warning: GA_FireBolt_C_1 | Level: 1 | Damage: 8.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 100.00 | Knockback Chance: 0.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.59.40:920][133]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.59.41:688][225]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.59.41:913][252]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.59.42:446][316]LogTemp: Warning: GA_FireBolt_C_2 | Level: 1 | Damage: 8.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 100.00 | Knockback Chance: 0.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.59.42:679][344]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.59.43:213][408]LogTemp: Warning: GA_FireBolt_C_3 | Level: 1 | Damage: 8.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 100.00 | Knockback Chance: 0.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.59.43:793][476]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.59.44:151][519]LogTemp: Warning: GA_FireBolt_C_4 | Level: 1 | Damage: 8.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 100.00 | Knockback Chance: 0.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.59.44:344][542]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.59.44:785][595]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.59.44:801][597]LogTemp: Warning: GA_FireBolt_C_5 | Level: 1 | Damage: 8.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 100.00 | Knockback Chance: 0.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.59.45:335][661]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.59.45:569][689]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.59.45:963][736]LogTemp: Warning: GA_FireBolt_C_6 | Level: 1 | Damage: 8.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 100.00 | Knockback Chance: 0.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.59.46:272][773]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.59.46:563][808]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.59.46:771][833]LogTemp: Warning: GA_FireBolt_C_7 | Level: 1 | Damage: 8.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 100.00 | Knockback Chance: 0.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.59.47:147][878]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.59.47:263][892]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.59.47:606][933]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.59.48:121][995]LogTemp: Warning: GA_FireBolt_C_8 | Level: 1 | Damage: 8.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 100.00 | Knockback Chance: 0.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.59.48:139][997]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.59.48:596][ 52]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.59.48:654][ 59]LogTemp: Warning: GA_FireBolt_C_9 | Level: 1 | Damage: 8.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 100.00 | Knockback Chance: 0.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.59.49:172][121]LogTemp: Warning: GA_FireBolt_C_10 | Level: 1 | Damage: 8.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 100.00 | Knockback Chance: 0.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.59.49:546][166]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.59.50:197][244]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.59.50:414][270]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.59.50:538][285]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.59.50:721][307]LogTemp: Warning: GA_FireBolt_C_11 | Level: 1 | Damage: 8.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 100.00 | Knockback Chance: 0.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.59.51:188][363]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.59.51:405][389]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.59.51:455][395]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.59.52:213][486]LogTemp: Warning: GA_FireBolt_C_12 | Level: 1 | Damage: 8.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 100.00 | Knockback Chance: 0.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.59.52:447][514]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.59.53:505][641]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.59.53:621][655]LogTemp: Warning: GA_FireBolt_C_13 | Level: 1 | Damage: 8.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 100.00 | Knockback Chance: 0.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.59.54:297][736]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.59.54:497][760]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.59.55:288][855]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.59.55:597][892]LogTemp: Warning: GA_FireBolt_C_14 | Level: 1 | Damage: 8.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 100.00 | Knockback Chance: 0.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.59.56:322][979]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.59.56:463][996]LogTemp: Warning: GA_FireBolt_C_15 | Level: 1 | Damage: 8.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 100.00 | Knockback Chance: 0.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.59.57:313][ 98]LogTemp: Warning: GA_FireBolt_C_16 | Level: 1 | Damage: 8.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 100.00 | Knockback Chance: 0.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.59.57:314][ 98]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.59.57:779][154]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.59.58:771][273]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-20.59.59:054][307]LogTemp: Warning: GA_FireBolt_C_17 | Level: 1 | Damage: 8.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 100.00 | Knockback Chance: 0.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-20.59.59:872][405]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-20.59.59:963][416]LogTemp: Warning: GA_FireBolt_C_18 | Level: 1 | Damage: 8.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 100.00 | Knockback Chance: 0.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-21.00.00:447][474]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-21.00.00:863][524]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-21.00.01:438][593]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-21.00.04:572][962]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.15-21.00.04:572][962]LogWorld: BeginTearingDown for /Game/Maps/UEDPIE_0_L_Graybox_Run
+[2026.11.15-21.00.04:573][962]LogWorld: UWorld::CleanupWorld for L_Graybox_Run, bSessionEnded=true, bCleanupResources=true
+[2026.11.15-21.00.04:574][962]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.15-21.00.04:578][962]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.11.15-21.00.04:579][962]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.00.04:579][962]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.00.04:579][962]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.00.04:579][962]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.00.04:579][962]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.00.04:579][962]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.00.04:579][962]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.00.04:579][962]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.00.04:579][962]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.00.04:579][962]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.00.04:579][962]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.00.04:579][962]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.00.04:579][962]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.00.04:579][962]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.00.04:579][962]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.00.04:579][962]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.00.04:579][962]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.00.04:579][962]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.00.04:579][962]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.00.04:587][962]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.15-21.00.04:602][962]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.15-21.00.04:602][962]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 6
+[2026.11.15-21.00.04:603][962]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=6
+[2026.11.15-21.00.04:604][962]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=6
+[2026.11.15-21.00.04:612][962]LogUObjectHash: Compacting FUObjectHashTables data took   0.94ms
+[2026.11.15-21.00.04:653][963]LogPlayLevel: Display: Destroying online subsystem :Context_13
+[2026.11.15-21.00.14:425][ 30]LogUObjectHash: Compacting FUObjectHashTables data took   0.76ms
+[2026.11.15-21.00.14:429][ 30]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.11.15-21.00.14:485][ 30]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Blueprints/AbilitySystem/Data/DT_AbilityTuning] ([1] browsable assets)...
+[2026.11.15-21.00.14:485][ 30]OBJ SavePackage: Finished generating thumbnails for package [/Game/Blueprints/AbilitySystem/Data/DT_AbilityTuning]
+[2026.11.15-21.00.14:490][ 30]LogSavePackage: Moving output files for package: /Game/Blueprints/AbilitySystem/Data/DT_AbilityTuning
+[2026.11.15-21.00.14:490][ 30]LogSavePackage: Moving '../../../../../../Users/psalm/UnrealProjects/Aura_Copy_test/Saved/DT_AbilityTuningBD1902B645A82B7B3D779DA41918ADAB.tmp' to '../../../../../../Users/psalm/UnrealProjects/Aura_Copy_test/Content/Blueprints/AbilitySystem/Data/DT_AbilityTuning.uasset'
+[2026.11.15-21.00.14:496][ 30]LogFileHelpers: InternalPromptForCheckoutAndSave took 67.380 ms (total: 812.075 ms)
+[2026.11.15-21.00.14:532][ 30]LogContentValidation: Display: Starting to validate 1 assets
+[2026.11.15-21.00.14:532][ 30]LogContentValidation: Enabled validators:
+[2026.11.15-21.00.14:532][ 30]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.11.15-21.00.14:532][ 30]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.11.15-21.00.14:532][ 30]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.11.15-21.00.14:532][ 30]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.11.15-21.00.14:532][ 30]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.11.15-21.00.14:532][ 30]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.11.15-21.00.14:532][ 30]AssetCheck: /Game/Blueprints/AbilitySystem/Data/DT_AbilityTuning Validating asset
+[2026.11.15-21.00.17:841][412]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.11.15-21.00.17:854][412]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.11.15-21.00.17:854][412]LogPlayLevel: Creating play world package: /Game/Maps/UEDPIE_0_L_Graybox_Run
+[2026.11.15-21.00.17:864][412]LogPlayLevel: PIE: StaticDuplicateObject took: (0.009337s)
+[2026.11.15-21.00.17:864][412]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Maps/L_Graybox_Run.L_Graybox_Run to /Game/Maps/UEDPIE_0_L_Graybox_Run.L_Graybox_Run (0.009478s)
+[2026.11.15-21.00.17:880][412]LogUObjectHash: Compacting FUObjectHashTables data took   0.76ms
+[2026.11.15-21.00.17:882][412]LogChaosDD: Creating Chaos Debug Draw Scene for world L_Graybox_Run
+[2026.11.15-21.00.17:883][412]LogPlayLevel: PIE: World Init took: (0.001260s)
+[2026.11.15-21.00.17:884][412]LogAudio: Display: Creating Audio Device:                 Id: 7, Scope: Unique, Realtime: True
+[2026.11.15-21.00.17:884][412]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.11.15-21.00.17:884][412]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.11.15-21.00.17:884][412]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.11.15-21.00.17:884][412]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.11.15-21.00.17:884][412]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.11.15-21.00.17:884][412]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.11.15-21.00.17:884][412]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.11.15-21.00.17:884][412]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.11.15-21.00.17:884][412]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.11.15-21.00.17:884][412]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.11.15-21.00.17:885][412]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.11.15-21.00.17:887][412]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.11.15-21.00.17:902][412]LogAudioMixer: Display: Using Audio Hardware Device Speakers (USB PnP Audio Device)
+[2026.11.15-21.00.17:902][412]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.11.15-21.00.17:902][412]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.11.15-21.00.17:902][412]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.11.15-21.00.17:903][412]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=7
+[2026.11.15-21.00.17:903][412]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=7
+[2026.11.15-21.00.17:905][412]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=7
+[2026.11.15-21.00.17:905][412]LogInit: FAudioDevice initialized with ID 7.
+[2026.11.15-21.00.17:905][412]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=7
+[2026.11.15-21.00.17:905][412]LogAudio: Display: Audio Device (ID: 7) registered with world 'L_Graybox_Run'.
+[2026.11.15-21.00.17:905][412]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 7
+[2026.11.15-21.00.17:907][412]LogLoad: Game class is 'BP_AuraGameMode_C'
+[2026.11.15-21.00.17:909][412]LogWorld: Bringing World /Game/Maps/UEDPIE_0_L_Graybox_Run.L_Graybox_Run up for play (max tick rate 0) at 2026.11.15-13.00.17
+[2026.11.15-21.00.17:909][412]LogWorld: Bringing up level for play took: 0.002147
+[2026.11.15-21.00.17:910][412]LogOnline: OSS: Created online subsystem instance for: :Context_14
+[2026.11.15-21.00.17:911][412]AnimBlueprintLog: Warning: SLOTNODE: 'DefaultSlot' in animation instance class ABP_BattleMage_C already exists. Remove duplicates from the animation graph for this class.
+[2026.11.15-21.00.17:916][412]LogTemp: Warning: BP_BattleMage_C_0 | ResonantBarrier: 0.00 | MaxResonantBarrier: 100.00
+[2026.11.15-21.00.17:917][412]LogBlueprintUserMessages: [BP_AuraGameMode_C_0] Starting game
+[2026.11.15-21.00.17:917][412]LogScript: Warning: Script Msg: No world was found for object (/Game/Blueprints/AbilitySystem/Data/ProgressionSelection/DA_ProgressionSelections.DA_ProgressionSelections) passed in to UEngine::GetWorldFromContextObject().
+[2026.11.15-21.00.17:917][412]LogScript: Warning: Script Msg called by: BP_AuraGameMode_C /Game/Maps/UEDPIE_0_L_Graybox_Run.L_Graybox_Run:PersistentLevel.BP_AuraGameMode_C_0
+[2026.11.15-21.00.17:917][412]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.11.15-21.00.17:917][412]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently_IncludingInitialMouseDown -> CaptureDuringMouseDown
+[2026.11.15-21.00.17:918][412]PIE: Server logged in
+[2026.11.15-21.00.17:919][412]PIE: Play in editor total start time 0.068 seconds.
+[2026.11.15-21.00.17:921][412]LogViewport: Display: Viewport MouseCaptureMode Changed, CaptureDuringMouseDown -> NoCapture
+[2026.11.15-21.00.18:639][495]LogTemp: Completed selection [Progression.Selection.StartingSpell] with reward [Abilities.Fire.FireBolt].
+[2026.11.15-21.00.18:639][495]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CaptureDuringMouseDown
+[2026.11.15-21.00.25:706][343]LogBlueprintUserMessages: [BP_EncounterController_C_1] Encounter Activated
+[2026.11.15-21.00.27:347][539]LogTemp: Warning: GA_FireBolt_C_0 | Level: 1 | Damage: 8.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 33.00 | Knockback Chance: 0.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-21.00.28:437][670]LogTemp: Warning: GA_FireBolt_C_1 | Level: 1 | Damage: 8.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 33.00 | Knockback Chance: 0.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-21.00.28:897][725]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-21.00.29:713][823]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-21.00.29:889][844]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-21.00.30:322][896]LogTemp: Warning: GA_FireBolt_C_2 | Level: 1 | Damage: 8.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 33.00 | Knockback Chance: 0.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-21.00.30:706][942]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-21.00.30:889][964]LogTemp: Warning: GA_FireBolt_C_3 | Level: 1 | Damage: 8.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 33.00 | Knockback Chance: 0.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-21.00.31:064][985]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-21.00.32:055][104]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-21.00.32:205][122]LogTemp: Warning: GA_FireBolt_C_4 | Level: 1 | Damage: 8.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 33.00 | Knockback Chance: 0.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-21.00.32:263][129]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-21.00.32:931][209]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-21.00.33:247][247]LogTemp: Warning: GA_FireBolt_C_5 | Level: 1 | Damage: 8.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 33.00 | Knockback Chance: 0.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-21.00.33:255][248]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-21.00.33:797][313]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-21.00.33:822][316]LogTemp: Warning: GA_FireBolt_C_6 | Level: 1 | Damage: 8.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 33.00 | Knockback Chance: 0.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-21.00.33:922][328]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-21.00.34:409][386]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-21.00.34:432][389]LogTemp: Warning: GA_FireBolt_C_7 | Level: 1 | Damage: 8.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 33.00 | Knockback Chance: 0.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-21.00.34:791][432]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-21.00.34:942][450]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=true
+[2026.11.15-21.00.35:399][505]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-21.00.35:691][540]LogTemp: Warning: GA_FireBolt_C_8 | Level: 1 | Damage: 8.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 33.00 | Knockback Chance: 0.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-21.00.35:933][569]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-21.00.36:184][599]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-21.00.36:558][644]LogTemp: Warning: GA_FireBolt_C_9 | Level: 1 | Damage: 8.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 33.00 | Knockback Chance: 0.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-21.00.37:175][718]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-21.00.37:259][728]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=true
+[2026.11.15-21.00.37:725][784]LogTemp: Warning: GA_FireBolt_C_10 | Level: 1 | Damage: 8.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 33.00 | Knockback Chance: 0.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-21.00.37:933][809]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-21.00.38:250][847]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-21.00.38:926][928]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-21.00.39:266][969]LogTemp: Warning: GA_FireBolt_C_11 | Level: 1 | Damage: 8.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 33.00 | Knockback Chance: 0.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-21.00.40:049][ 63]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-21.00.40:075][ 66]LogTemp: Warning: GA_FireBolt_C_12 | Level: 1 | Damage: 8.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 33.00 | Knockback Chance: 0.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-21.00.40:667][137]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-21.00.41:041][182]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-21.00.41:566][245]LogTemp: Warning: GA_FireBolt_C_13 | Level: 1 | Damage: 8.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 33.00 | Knockback Chance: 0.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-21.00.41:658][256]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-21.00.42:233][325]LogTemp: Warning: GA_FireBolt_C_14 | Level: 1 | Damage: 8.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 33.00 | Knockback Chance: 0.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-21.00.42:234][325]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-21.00.42:900][405]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-21.00.43:175][438]LogTemp: Warning: GA_FireBolt_C_15 | Level: 1 | Damage: 8.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 33.00 | Knockback Chance: 0.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-21.00.43:224][444]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-21.00.43:700][501]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-21.00.43:891][524]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-21.00.44:224][564]LogTemp: Warning: GA_FireBolt_C_16 | Level: 1 | Damage: 8.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 33.00 | Knockback Chance: 0.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-21.00.44:691][620]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-21.00.44:891][644]LogTemp: Warning: GA_FireBolt_C_17 | Level: 1 | Damage: 8.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 33.00 | Knockback Chance: 0.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-21.00.45:316][695]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-21.00.45:316][695]LogAbilitySystem: Warning: UAbilityTask_PlayMontageAndWait called in Ability GA_HitReact_C_0 failed to play montage None; Task Instance Name None.
+[2026.11.15-21.00.45:942][770]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-21.00.45:942][770]LogAbilitySystem: Warning: UAbilityTask_PlayMontageAndWait called in Ability GA_HitReact_C_1 failed to play montage None; Task Instance Name None.
+[2026.11.15-21.00.46:308][814]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-21.00.46:566][845]LogTemp: Warning: GA_FireBolt_C_18 | Level: 1 | Damage: 8.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 33.00 | Knockback Chance: 0.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-21.00.46:933][889]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-21.00.47:216][923]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-21.00.48:000][ 17]LogTemp: Warning: GA_FireBolt_C_19 | Level: 1 | Damage: 8.00 | Mana Cost: 2.00 | Cooldown: 0.50 | Debuff Chance: 33.00 | Knockback Chance: 0.00 | Stun Chance: 0.00 | Slow Chance: 0.00
+[2026.11.15-21.00.48:208][ 42]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-21.00.49:016][139]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-21.00.50:009][258]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-21.00.53:423][665]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.15-21.00.53:423][665]LogWorld: BeginTearingDown for /Game/Maps/UEDPIE_0_L_Graybox_Run
+[2026.11.15-21.00.53:424][665]LogWorld: UWorld::CleanupWorld for L_Graybox_Run, bSessionEnded=true, bCleanupResources=true
+[2026.11.15-21.00.53:425][665]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.15-21.00.53:429][665]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.11.15-21.00.53:429][665]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.00.53:429][665]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.00.53:429][665]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.00.53:429][665]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.00.53:429][665]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.00.53:429][665]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.00.53:429][665]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.00.53:429][665]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.00.53:429][665]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.00.53:429][665]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.00.53:429][665]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.00.53:429][665]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.00.53:429][665]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.00.53:429][665]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.00.53:429][665]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.00.53:429][665]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.00.53:429][665]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.00.53:429][665]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.00.53:429][665]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.00.53:438][665]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.15-21.00.53:451][665]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.15-21.00.53:452][665]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 7
+[2026.11.15-21.00.53:452][665]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=7
+[2026.11.15-21.00.53:454][665]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=7
+[2026.11.15-21.00.53:464][665]LogUObjectHash: Compacting FUObjectHashTables data took   0.82ms
+[2026.11.15-21.00.53:502][666]LogPlayLevel: Display: Destroying online subsystem :Context_14
+[2026.11.15-21.01.10:737][722]LogShaderCompilers: Display: ================================================
+[2026.11.15-21.01.10:737][722]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2026.11.15-21.01.10:737][722]LogShaderCompilers: Display: Total job queries 415, among them cache hits 114 (27.47%), DDC hits 288 (69.40%), Duplicates 7 (1.69%)
+[2026.11.15-21.01.10:737][722]LogShaderCompilers: Display: Tracking 294 distinct input hashes that result in 230 distinct outputs (78.23%)
+[2026.11.15-21.01.10:746][722]LogShaderCompilers: Display: RAM used: 150.04 KiB of 3.20 GiB budget. Usage: 0.00%
+[2026.11.15-21.01.10:746][722]LogShaderCompilers: Display: === Shader Compilation stats ===
+[2026.11.15-21.01.10:746][722]LogShaderCompilers: Display: Shaders Compiled: 6
+[2026.11.15-21.01.10:746][722]LogShaderCompilers: Display: Jobs assigned 6, completed 6 (100%)
+[2026.11.15-21.01.10:746][722]LogShaderCompilers: Display: Time job spent in pending queue: average 0.07 s, longest 0.11 s
+[2026.11.15-21.01.10:746][722]LogShaderCompilers: Display: Job execution time: average 0.58 s, max 0.65 s
+[2026.11.15-21.01.10:746][722]LogShaderCompilers: Display: Job life time (pending + execution): average 0.66 s, max 0.74
+[2026.11.15-21.01.10:746][722]LogShaderCompilers: Display: Shader code size: average 9.5 KiB, min 3.02 KiB, max 15.68 KiB
+[2026.11.15-21.01.10:746][722]LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 0.75 s
+[2026.11.15-21.01.10:747][722]LogShaderCompilers: Display: Mutex wait stall in FShaderJobCache::SubmitJobs:  0.02%
+[2026.11.15-21.01.10:747][722]LogShaderCompilers: Display: Jobs were issued in 6 batches (only local compilation was used), average 1.00 jobs/batch
+[2026.11.15-21.01.10:747][722]LogShaderCompilers: Display: Average processing rate: 8.02 jobs/sec
+[2026.11.15-21.01.10:747][722]LogShaderCompilers: Display: Total thread time: 1.58 s
+[2026.11.15-21.01.10:747][722]LogShaderCompilers: Display: Total thread preprocess time: 3.785 s
+[2026.11.15-21.01.10:747][722]LogShaderCompilers: Display: Percentage time preprocessing: 239.59%
+[2026.11.15-21.01.10:747][722]LogShaderCompilers: Display: Effective parallelization: 2.11 (times faster than compiling all shaders on one thread). Compare with number of workers: 8
+[2026.11.15-21.01.10:747][722]LogShaderCompilers: Display: Top 5 most expensive shader types by average time:
+[2026.11.15-21.01.10:747][722]LogShaderCompilers: Display:                                 TBasePassPSFNoLightMapPolicy (compiled    2 times, average 0.29 sec, max 0.34 sec, min 0.25 sec)
+[2026.11.15-21.01.10:747][722]LogShaderCompilers: Display:                                 TBasePassVSFNoLightMapPolicy (compiled    2 times, average 0.29 sec, max 0.34 sec, min 0.24 sec)
+[2026.11.15-21.01.10:747][722]LogShaderCompilers: Display:                                                  FHitProxyPS (compiled    1 times, average 0.22 sec, max 0.22 sec, min 0.22 sec)
+[2026.11.15-21.01.10:747][722]LogShaderCompilers: Display:                                                  FHitProxyVS (compiled    1 times, average 0.19 sec, max 0.19 sec, min 0.19 sec)
+[2026.11.15-21.01.10:747][722]LogShaderCompilers: Display:                    TVoxelizeVolumeVS<VMode_Primitive_Sphere> (compiled    0 times, average 0.00 sec, max 0.00 sec, min 0.00 sec)
+[2026.11.15-21.01.10:747][722]LogShaderCompilers: Display: Top 5 shader types by total compile time:
+[2026.11.15-21.01.10:747][722]LogShaderCompilers: Display:                                 TBasePassPSFNoLightMapPolicy - 36.97% of total time (compiled    2 times, average 0.29 sec, max 0.34 sec, min 0.25 sec)
+[2026.11.15-21.01.10:747][722]LogShaderCompilers: Display:                                 TBasePassVSFNoLightMapPolicy - 36.77% of total time (compiled    2 times, average 0.29 sec, max 0.34 sec, min 0.24 sec)
+[2026.11.15-21.01.10:747][722]LogShaderCompilers: Display:                                                  FHitProxyPS - 13.98% of total time (compiled    1 times, average 0.22 sec, max 0.22 sec, min 0.22 sec)
+[2026.11.15-21.01.10:747][722]LogShaderCompilers: Display:                                                  FHitProxyVS - 12.28% of total time (compiled    1 times, average 0.19 sec, max 0.19 sec, min 0.19 sec)
+[2026.11.15-21.01.10:747][722]LogShaderCompilers: Display:                                        FCloudRenderViewPS001 - 0.00% of total time (compiled    0 times, average 0.00 sec, max 0.00 sec, min 0.00 sec)
+[2026.11.15-21.01.10:747][722]LogShaderCompilers: Display: === Material stats ===
+[2026.11.15-21.01.10:747][722]LogShaderCompilers: Display: Materials Cooked:        0
+[2026.11.15-21.01.10:747][722]LogShaderCompilers: Display: Materials Translated:    240
+[2026.11.15-21.01.10:748][722]LogShaderCompilers: Display: Material Total Translate Time: 0.16 s
+[2026.11.15-21.01.10:748][722]LogShaderCompilers: Display: Material Translation Only: 0.05 s (30%)
+[2026.11.15-21.01.10:748][722]LogShaderCompilers: Display: Material DDC Serialization Only: 0.00 s (2%)
+[2026.11.15-21.01.10:748][722]LogShaderCompilers: Display: Material Cache Hits: 97 (40%)
+[2026.11.15-21.01.10:748][722]LogShaderCompilers: Display: ================================================
+[2026.11.15-21.01.16:829][444]LogUObjectHash: Compacting FUObjectHashTables data took   0.79ms
+[2026.11.15-21.01.16:833][444]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.11.15-21.01.16:885][444]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Blueprints/AbilitySystem/Data/DT_AbilityTuning] ([1] browsable assets)...
+[2026.11.15-21.01.16:885][444]OBJ SavePackage: Finished generating thumbnails for package [/Game/Blueprints/AbilitySystem/Data/DT_AbilityTuning]
+[2026.11.15-21.01.16:891][444]LogSavePackage: Moving output files for package: /Game/Blueprints/AbilitySystem/Data/DT_AbilityTuning
+[2026.11.15-21.01.16:892][444]LogSavePackage: Moving '../../../../../../Users/psalm/UnrealProjects/Aura_Copy_test/Saved/DT_AbilityTuning5878E61048BD195D7B4862A1F214C3AA.tmp' to '../../../../../../Users/psalm/UnrealProjects/Aura_Copy_test/Content/Blueprints/AbilitySystem/Data/DT_AbilityTuning.uasset'
+[2026.11.15-21.01.16:899][444]LogFileHelpers: InternalPromptForCheckoutAndSave took 65.420 ms (total: 877.495 ms)
+[2026.11.15-21.01.16:950][444]LogContentValidation: Display: Starting to validate 1 assets
+[2026.11.15-21.01.16:950][444]LogContentValidation: Enabled validators:
+[2026.11.15-21.01.16:950][444]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.11.15-21.01.16:951][444]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.11.15-21.01.16:951][444]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.11.15-21.01.16:951][444]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.11.15-21.01.16:951][444]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.11.15-21.01.16:951][444]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.11.15-21.01.16:951][444]AssetCheck: /Game/Blueprints/AbilitySystem/Data/DT_AbilityTuning Validating asset
+[2026.11.15-21.01.18:359][597]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.11.15-21.01.18:371][597]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.11.15-21.01.18:371][597]LogPlayLevel: Creating play world package: /Game/Maps/UEDPIE_0_L_Graybox_Run
+[2026.11.15-21.01.18:382][597]LogPlayLevel: PIE: StaticDuplicateObject took: (0.009565s)
+[2026.11.15-21.01.18:382][597]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Maps/L_Graybox_Run.L_Graybox_Run to /Game/Maps/UEDPIE_0_L_Graybox_Run.L_Graybox_Run (0.009707s)
+[2026.11.15-21.01.18:399][597]LogUObjectHash: Compacting FUObjectHashTables data took   0.90ms
+[2026.11.15-21.01.18:401][597]LogChaosDD: Creating Chaos Debug Draw Scene for world L_Graybox_Run
+[2026.11.15-21.01.18:402][597]LogPlayLevel: PIE: World Init took: (0.001244s)
+[2026.11.15-21.01.18:402][597]LogAudio: Display: Creating Audio Device:                 Id: 8, Scope: Unique, Realtime: True
+[2026.11.15-21.01.18:403][597]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.11.15-21.01.18:403][597]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.11.15-21.01.18:403][597]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.11.15-21.01.18:403][597]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.11.15-21.01.18:403][597]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.11.15-21.01.18:403][597]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.11.15-21.01.18:403][597]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.11.15-21.01.18:403][597]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.11.15-21.01.18:403][597]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.11.15-21.01.18:403][597]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.11.15-21.01.18:403][597]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.11.15-21.01.18:405][597]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.11.15-21.01.18:421][597]LogAudioMixer: Display: Using Audio Hardware Device Speakers (USB PnP Audio Device)
+[2026.11.15-21.01.18:421][597]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.11.15-21.01.18:421][597]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.11.15-21.01.18:421][597]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.11.15-21.01.18:421][597]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=8
+[2026.11.15-21.01.18:421][597]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=8
+[2026.11.15-21.01.18:423][597]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=8
+[2026.11.15-21.01.18:423][597]LogInit: FAudioDevice initialized with ID 8.
+[2026.11.15-21.01.18:423][597]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=8
+[2026.11.15-21.01.18:423][597]LogAudio: Display: Audio Device (ID: 8) registered with world 'L_Graybox_Run'.
+[2026.11.15-21.01.18:423][597]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 8
+[2026.11.15-21.01.18:425][597]LogLoad: Game class is 'BP_AuraGameMode_C'
+[2026.11.15-21.01.18:428][597]LogWorld: Bringing World /Game/Maps/UEDPIE_0_L_Graybox_Run.L_Graybox_Run up for play (max tick rate 0) at 2026.11.15-13.01.18
+[2026.11.15-21.01.18:428][597]LogWorld: Bringing up level for play took: 0.002352
+[2026.11.15-21.01.18:430][597]LogOnline: OSS: Created online subsystem instance for: :Context_15
+[2026.11.15-21.01.18:431][597]AnimBlueprintLog: Warning: SLOTNODE: 'DefaultSlot' in animation instance class ABP_BattleMage_C already exists. Remove duplicates from the animation graph for this class.
+[2026.11.15-21.01.18:436][597]LogTemp: Warning: BP_BattleMage_C_0 | ResonantBarrier: 0.00 | MaxResonantBarrier: 100.00
+[2026.11.15-21.01.18:437][597]LogBlueprintUserMessages: [BP_AuraGameMode_C_0] Starting game
+[2026.11.15-21.01.18:437][597]LogScript: Warning: Script Msg: No world was found for object (/Game/Blueprints/AbilitySystem/Data/ProgressionSelection/DA_ProgressionSelections.DA_ProgressionSelections) passed in to UEngine::GetWorldFromContextObject().
+[2026.11.15-21.01.18:438][597]LogScript: Warning: Script Msg called by: BP_AuraGameMode_C /Game/Maps/UEDPIE_0_L_Graybox_Run.L_Graybox_Run:PersistentLevel.BP_AuraGameMode_C_0
+[2026.11.15-21.01.18:438][597]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.11.15-21.01.18:438][597]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently_IncludingInitialMouseDown -> CaptureDuringMouseDown
+[2026.11.15-21.01.18:438][597]PIE: Server logged in
+[2026.11.15-21.01.18:439][597]PIE: Play in editor total start time 0.07 seconds.
+[2026.11.15-21.01.18:441][597]LogViewport: Display: Viewport MouseCaptureMode Changed, CaptureDuringMouseDown -> NoCapture
+[2026.11.15-21.01.18:661][620]LogTemp: Completed selection [Progression.Selection.StartingSpell] with reward [Abilities.Fire.FireBolt].
+[2026.11.15-21.01.18:661][620]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CaptureDuringMouseDown
+[2026.11.15-21.01.20:124][789]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.15-21.01.20:124][789]LogWorld: BeginTearingDown for /Game/Maps/UEDPIE_0_L_Graybox_Run
+[2026.11.15-21.01.20:124][789]LogWorld: UWorld::CleanupWorld for L_Graybox_Run, bSessionEnded=true, bCleanupResources=true
+[2026.11.15-21.01.20:125][789]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.15-21.01.20:127][789]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.11.15-21.01.20:127][789]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.01.20:127][789]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.01.20:129][789]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.01.20:129][789]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.01.20:129][789]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.01.20:129][789]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.01.20:129][789]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.01.20:129][789]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.01.20:129][789]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.01.20:129][789]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.01.20:129][789]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.01.20:129][789]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.01.20:129][789]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.01.20:129][789]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.01.20:129][789]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.01.20:129][789]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.01.20:129][789]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.01.20:129][789]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.01.20:129][789]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.01.20:136][789]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.15-21.01.20:150][789]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.15-21.01.20:151][789]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 8
+[2026.11.15-21.01.20:151][789]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=8
+[2026.11.15-21.01.20:153][789]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=8
+[2026.11.15-21.01.20:160][789]LogUObjectHash: Compacting FUObjectHashTables data took   0.80ms
+[2026.11.15-21.01.20:196][790]LogPlayLevel: Display: Destroying online subsystem :Context_15
+[2026.11.15-21.01.20:393][813]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.11.15-21.01.20:406][813]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.11.15-21.01.20:406][813]LogPlayLevel: Creating play world package: /Game/Maps/UEDPIE_0_L_Graybox_Run
+[2026.11.15-21.01.20:415][813]LogPlayLevel: PIE: StaticDuplicateObject took: (0.009260s)
+[2026.11.15-21.01.20:415][813]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Maps/L_Graybox_Run.L_Graybox_Run to /Game/Maps/UEDPIE_0_L_Graybox_Run.L_Graybox_Run (0.009386s)
+[2026.11.15-21.01.20:431][813]LogUObjectHash: Compacting FUObjectHashTables data took   0.76ms
+[2026.11.15-21.01.20:434][813]LogChaosDD: Creating Chaos Debug Draw Scene for world L_Graybox_Run
+[2026.11.15-21.01.20:435][813]LogPlayLevel: PIE: World Init took: (0.001150s)
+[2026.11.15-21.01.20:435][813]LogAudio: Display: Creating Audio Device:                 Id: 9, Scope: Unique, Realtime: True
+[2026.11.15-21.01.20:435][813]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.11.15-21.01.20:435][813]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.11.15-21.01.20:436][813]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.11.15-21.01.20:436][813]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.11.15-21.01.20:436][813]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.11.15-21.01.20:436][813]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.11.15-21.01.20:436][813]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.11.15-21.01.20:436][813]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.11.15-21.01.20:436][813]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.11.15-21.01.20:436][813]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.11.15-21.01.20:436][813]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.11.15-21.01.20:438][813]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.11.15-21.01.20:451][813]LogAudioMixer: Display: Using Audio Hardware Device Speakers (USB PnP Audio Device)
+[2026.11.15-21.01.20:453][813]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.11.15-21.01.20:453][813]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.11.15-21.01.20:453][813]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.11.15-21.01.20:453][813]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=9
+[2026.11.15-21.01.20:453][813]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=9
+[2026.11.15-21.01.20:455][813]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=9
+[2026.11.15-21.01.20:455][813]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=9
+[2026.11.15-21.01.20:455][813]LogInit: FAudioDevice initialized with ID 9.
+[2026.11.15-21.01.20:455][813]LogAudio: Display: Audio Device (ID: 9) registered with world 'L_Graybox_Run'.
+[2026.11.15-21.01.20:455][813]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 9
+[2026.11.15-21.01.20:457][813]LogLoad: Game class is 'BP_AuraGameMode_C'
+[2026.11.15-21.01.20:459][813]LogWorld: Bringing World /Game/Maps/UEDPIE_0_L_Graybox_Run.L_Graybox_Run up for play (max tick rate 0) at 2026.11.15-13.01.20
+[2026.11.15-21.01.20:459][813]LogWorld: Bringing up level for play took: 0.002238
+[2026.11.15-21.01.20:461][813]LogOnline: OSS: Created online subsystem instance for: :Context_16
+[2026.11.15-21.01.20:462][813]AnimBlueprintLog: Warning: SLOTNODE: 'DefaultSlot' in animation instance class ABP_BattleMage_C already exists. Remove duplicates from the animation graph for this class.
+[2026.11.15-21.01.20:466][813]LogTemp: Warning: BP_BattleMage_C_0 | ResonantBarrier: 0.00 | MaxResonantBarrier: 100.00
+[2026.11.15-21.01.20:467][813]LogBlueprintUserMessages: [BP_AuraGameMode_C_0] Starting game
+[2026.11.15-21.01.20:467][813]LogScript: Warning: Script Msg: No world was found for object (/Game/Blueprints/AbilitySystem/Data/ProgressionSelection/DA_ProgressionSelections.DA_ProgressionSelections) passed in to UEngine::GetWorldFromContextObject().
+[2026.11.15-21.01.20:467][813]LogScript: Warning: Script Msg called by: BP_AuraGameMode_C /Game/Maps/UEDPIE_0_L_Graybox_Run.L_Graybox_Run:PersistentLevel.BP_AuraGameMode_C_0
+[2026.11.15-21.01.20:468][813]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.11.15-21.01.20:468][813]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently_IncludingInitialMouseDown -> CaptureDuringMouseDown
+[2026.11.15-21.01.20:468][813]PIE: Server logged in
+[2026.11.15-21.01.20:469][813]PIE: Play in editor total start time 0.067 seconds.
+[2026.11.15-21.01.20:470][813]LogViewport: Display: Viewport MouseCaptureMode Changed, CaptureDuringMouseDown -> NoCapture
+[2026.11.15-21.01.21:003][874]LogTemp: Completed selection [Progression.Selection.StartingSpell] with reward [Abilities.Lightning.LightningBolt].
+[2026.11.15-21.01.21:003][874]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CaptureDuringMouseDown
+[2026.11.15-21.01.26:349][514]LogBlueprintUserMessages: [BP_EncounterController_C_1] Encounter Activated
+[2026.11.15-21.01.28:750][798]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=true
+[2026.11.15-21.01.29:748][914]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-21.01.30:623][ 19]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=true
+[2026.11.15-21.01.31:615][138]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-21.01.32:481][242]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-21.01.33:480][361]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-21.01.34:347][465]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-21.01.35:342][584]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-21.01.35:842][644]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-21.01.36:834][763]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-21.01.37:424][834]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-21.01.38:417][953]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-21.01.39:875][128]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-21.01.40:584][213]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-21.01.40:867][247]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-21.01.41:576][332]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-21.01.42:266][415]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-21.01.42:784][477]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-21.01.43:258][534]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-21.01.43:776][596]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-21.01.44:634][699]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-21.01.44:634][699]LogAbilitySystem: Warning: UAbilityTask_PlayMontageAndWait called in Ability GA_HitReact_C_0 failed to play montage None; Task Instance Name None.
+[2026.11.15-21.01.45:626][818]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-21.01.47:235][  6]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.15-21.01.47:235][  6]LogWorld: BeginTearingDown for /Game/Maps/UEDPIE_0_L_Graybox_Run
+[2026.11.15-21.01.47:236][  6]LogWorld: UWorld::CleanupWorld for L_Graybox_Run, bSessionEnded=true, bCleanupResources=true
+[2026.11.15-21.01.47:237][  6]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.15-21.01.47:240][  6]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.11.15-21.01.47:240][  6]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.01.47:240][  6]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.01.47:240][  6]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.01.47:240][  6]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.01.47:240][  6]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.01.47:241][  6]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.01.47:241][  6]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.01.47:241][  6]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.01.47:241][  6]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.01.47:241][  6]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.01.47:241][  6]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.01.47:241][  6]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.01.47:241][  6]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.01.47:241][  6]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.01.47:241][  6]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.01.47:241][  6]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.01.47:241][  6]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.01.47:241][  6]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.01.47:241][  6]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.01.47:249][  6]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.15-21.01.47:264][  6]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.15-21.01.47:265][  6]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 9
+[2026.11.15-21.01.47:265][  6]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=9
+[2026.11.15-21.01.47:267][  6]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=9
+[2026.11.15-21.01.47:276][  6]LogUObjectHash: Compacting FUObjectHashTables data took   0.84ms
+[2026.11.15-21.01.47:313][  7]LogPlayLevel: Display: Destroying online subsystem :Context_16
+[2026.11.15-21.01.52:354][604]LogUObjectHash: Compacting FUObjectHashTables data took   0.77ms
+[2026.11.15-21.01.52:358][604]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.11.15-21.01.52:420][604]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Blueprints/AbilitySystem/Data/DT_AbilityTuning] ([1] browsable assets)...
+[2026.11.15-21.01.52:420][604]OBJ SavePackage: Finished generating thumbnails for package [/Game/Blueprints/AbilitySystem/Data/DT_AbilityTuning]
+[2026.11.15-21.01.52:426][604]LogSavePackage: Moving output files for package: /Game/Blueprints/AbilitySystem/Data/DT_AbilityTuning
+[2026.11.15-21.01.52:427][604]LogSavePackage: Moving '../../../../../../Users/psalm/UnrealProjects/Aura_Copy_test/Saved/DT_AbilityTuning3E36F4044C07FDC5306CA697828FD854.tmp' to '../../../../../../Users/psalm/UnrealProjects/Aura_Copy_test/Content/Blueprints/AbilitySystem/Data/DT_AbilityTuning.uasset'
+[2026.11.15-21.01.52:432][604]LogFileHelpers: InternalPromptForCheckoutAndSave took 73.400 ms (total: 950.896 ms)
+[2026.11.15-21.01.52:484][604]LogContentValidation: Display: Starting to validate 1 assets
+[2026.11.15-21.01.52:484][604]LogContentValidation: Enabled validators:
+[2026.11.15-21.01.52:484][604]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.11.15-21.01.52:484][604]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.11.15-21.01.52:484][604]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.11.15-21.01.52:484][604]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.11.15-21.01.52:484][604]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.11.15-21.01.52:485][604]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.11.15-21.01.52:485][604]AssetCheck: /Game/Blueprints/AbilitySystem/Data/DT_AbilityTuning Validating asset
+[2026.11.15-21.02.13:953][  4]LogUObjectHash: Compacting FUObjectHashTables data took   0.49ms
+[2026.11.15-21.02.13:957][  4]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.11.15-21.02.14:020][  4]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Blueprints/AbilitySystem/Data/DT_AbilityTuning] ([1] browsable assets)...
+[2026.11.15-21.02.14:020][  4]OBJ SavePackage: Finished generating thumbnails for package [/Game/Blueprints/AbilitySystem/Data/DT_AbilityTuning]
+[2026.11.15-21.02.14:026][  4]LogSavePackage: Moving output files for package: /Game/Blueprints/AbilitySystem/Data/DT_AbilityTuning
+[2026.11.15-21.02.14:026][  4]LogSavePackage: Moving '../../../../../../Users/psalm/UnrealProjects/Aura_Copy_test/Saved/DT_AbilityTuning7EC0C4CD4195418C9A57EA941E88A0BC.tmp' to '../../../../../../Users/psalm/UnrealProjects/Aura_Copy_test/Content/Blueprints/AbilitySystem/Data/DT_AbilityTuning.uasset'
+[2026.11.15-21.02.14:032][  4]LogFileHelpers: InternalPromptForCheckoutAndSave took 75.169 ms (total: 1.02 sec)
+[2026.11.15-21.02.14:083][  4]LogContentValidation: Display: Starting to validate 1 assets
+[2026.11.15-21.02.14:083][  4]LogContentValidation: Enabled validators:
+[2026.11.15-21.02.14:083][  4]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.11.15-21.02.14:083][  4]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.11.15-21.02.14:083][  4]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.11.15-21.02.14:083][  4]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.11.15-21.02.14:083][  4]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.11.15-21.02.14:083][  4]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.11.15-21.02.14:083][  4]AssetCheck: /Game/Blueprints/AbilitySystem/Data/DT_AbilityTuning Validating asset
+[2026.11.15-21.02.53:830][185]LogAssetEditorSubsystem: Opening Asset editor for CurveTable /Game/Blueprints/AbilitySystem/Data/CT_AbilityScalingCubic.CT_AbilityScalingCubic
+[2026.11.15-21.03.13:447][511]LogUObjectHash: Compacting FUObjectHashTables data took   1.24ms
+[2026.11.15-21.03.13:451][511]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.11.15-21.03.13:489][511]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Blueprints/AbilitySystem/Data/CT_AbilityScalingCubic] ([1] browsable assets)...
+[2026.11.15-21.03.13:489][511]OBJ SavePackage: Finished generating thumbnails for package [/Game/Blueprints/AbilitySystem/Data/CT_AbilityScalingCubic]
+[2026.11.15-21.03.13:490][511]LogSavePackage: Moving output files for package: /Game/Blueprints/AbilitySystem/Data/CT_AbilityScalingCubic
+[2026.11.15-21.03.13:491][511]LogSavePackage: Moving '../../../../../../Users/psalm/UnrealProjects/Aura_Copy_test/Saved/CT_AbilityScalingCubic929C21344577F52826A59EA545DB557D.tmp' to '../../../../../../Users/psalm/UnrealProjects/Aura_Copy_test/Content/Blueprints/AbilitySystem/Data/CT_AbilityScalingCubic.uasset'
+[2026.11.15-21.03.13:497][511]LogFileHelpers: InternalPromptForCheckoutAndSave took 46.037 ms (total: 1.07 sec)
+[2026.11.15-21.03.13:551][511]LogContentValidation: Display: Starting to validate 1 assets
+[2026.11.15-21.03.13:551][511]LogContentValidation: Enabled validators:
+[2026.11.15-21.03.13:551][511]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.11.15-21.03.13:551][511]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.11.15-21.03.13:551][511]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.11.15-21.03.13:551][511]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.11.15-21.03.13:551][511]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.11.15-21.03.13:552][511]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.11.15-21.03.13:552][511]AssetCheck: /Game/Blueprints/AbilitySystem/Data/CT_AbilityScalingCubic Validating asset
+[2026.11.15-21.03.13:586][515]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 1029.713135
+[2026.11.15-21.03.13:929][556]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.11.15-21.03.13:929][556]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 1030.046387, Update Interval: 332.504028
+[2026.11.15-21.04.37:063][448]LogUObjectHash: Compacting FUObjectHashTables data took   1.13ms
+[2026.11.15-21.04.37:067][448]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.11.15-21.04.37:105][448]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Blueprints/AbilitySystem/Data/CT_AbilityScalingCubic] ([1] browsable assets)...
+[2026.11.15-21.04.37:105][448]OBJ SavePackage: Finished generating thumbnails for package [/Game/Blueprints/AbilitySystem/Data/CT_AbilityScalingCubic]
+[2026.11.15-21.04.37:106][448]LogSavePackage: Moving output files for package: /Game/Blueprints/AbilitySystem/Data/CT_AbilityScalingCubic
+[2026.11.15-21.04.37:107][448]LogSavePackage: Moving '../../../../../../Users/psalm/UnrealProjects/Aura_Copy_test/Saved/CT_AbilityScalingCubicB37AABEF40EFBFF11C71248116CBCB7D.tmp' to '../../../../../../Users/psalm/UnrealProjects/Aura_Copy_test/Content/Blueprints/AbilitySystem/Data/CT_AbilityScalingCubic.uasset'
+[2026.11.15-21.04.37:113][448]LogFileHelpers: InternalPromptForCheckoutAndSave took 45.687 ms (total: 1.11 sec)
+[2026.11.15-21.04.37:172][448]LogContentValidation: Display: Starting to validate 1 assets
+[2026.11.15-21.04.37:172][448]LogContentValidation: Enabled validators:
+[2026.11.15-21.04.37:172][448]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.11.15-21.04.37:172][448]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.11.15-21.04.37:172][448]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.11.15-21.04.37:172][448]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.11.15-21.04.37:172][448]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.11.15-21.04.37:172][448]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.11.15-21.04.37:172][448]AssetCheck: /Game/Blueprints/AbilitySystem/Data/CT_AbilityScalingCubic Validating asset
+[2026.11.15-21.04.49:126][855]LogUObjectHash: Compacting FUObjectHashTables data took   0.46ms
+[2026.11.15-21.04.49:130][855]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.11.15-21.04.49:190][855]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Blueprints/AbilitySystem/Data/DT_AbilityTuning] ([1] browsable assets)...
+[2026.11.15-21.04.49:190][855]OBJ SavePackage: Finished generating thumbnails for package [/Game/Blueprints/AbilitySystem/Data/DT_AbilityTuning]
+[2026.11.15-21.04.49:196][855]LogSavePackage: Moving output files for package: /Game/Blueprints/AbilitySystem/Data/DT_AbilityTuning
+[2026.11.15-21.04.49:197][855]LogSavePackage: Moving '../../../../../../Users/psalm/UnrealProjects/Aura_Copy_test/Saved/DT_AbilityTuning1E560852466B17305E8D1384FA06C83B.tmp' to '../../../../../../Users/psalm/UnrealProjects/Aura_Copy_test/Content/Blueprints/AbilitySystem/Data/DT_AbilityTuning.uasset'
+[2026.11.15-21.04.49:202][855]LogFileHelpers: InternalPromptForCheckoutAndSave took 71.262 ms (total: 1.18 sec)
+[2026.11.15-21.04.49:254][855]LogContentValidation: Display: Starting to validate 1 assets
+[2026.11.15-21.04.49:254][855]LogContentValidation: Enabled validators:
+[2026.11.15-21.04.49:254][855]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.11.15-21.04.49:254][855]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.11.15-21.04.49:254][855]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.11.15-21.04.49:254][855]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.11.15-21.04.49:254][855]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.11.15-21.04.49:254][855]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.11.15-21.04.49:254][855]AssetCheck: /Game/Blueprints/AbilitySystem/Data/DT_AbilityTuning Validating asset
+[2026.11.15-21.04.58:880][989]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.11.15-21.04.58:894][989]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.11.15-21.04.58:894][989]LogPlayLevel: Creating play world package: /Game/Maps/UEDPIE_0_L_Graybox_Run
+[2026.11.15-21.04.58:904][989]LogPlayLevel: PIE: StaticDuplicateObject took: (0.009497s)
+[2026.11.15-21.04.58:904][989]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Maps/L_Graybox_Run.L_Graybox_Run to /Game/Maps/UEDPIE_0_L_Graybox_Run.L_Graybox_Run (0.009636s)
+[2026.11.15-21.04.58:920][989]LogUObjectHash: Compacting FUObjectHashTables data took   0.77ms
+[2026.11.15-21.04.58:924][989]LogChaosDD: Creating Chaos Debug Draw Scene for world L_Graybox_Run
+[2026.11.15-21.04.58:925][989]LogPlayLevel: PIE: World Init took: (0.001304s)
+[2026.11.15-21.04.58:926][989]LogAudio: Display: Creating Audio Device:                 Id: 10, Scope: Unique, Realtime: True
+[2026.11.15-21.04.58:926][989]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.11.15-21.04.58:926][989]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.11.15-21.04.58:926][989]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.11.15-21.04.58:926][989]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.11.15-21.04.58:927][989]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.11.15-21.04.58:927][989]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.11.15-21.04.58:927][989]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.11.15-21.04.58:927][989]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.11.15-21.04.58:927][989]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.11.15-21.04.58:927][989]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.11.15-21.04.58:927][989]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.11.15-21.04.58:929][989]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.11.15-21.04.58:945][989]LogAudioMixer: Display: Using Audio Hardware Device Speakers (USB PnP Audio Device)
+[2026.11.15-21.04.58:946][989]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.11.15-21.04.58:946][989]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.11.15-21.04.58:946][989]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.11.15-21.04.58:946][989]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=10
+[2026.11.15-21.04.58:946][989]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=10
+[2026.11.15-21.04.58:948][989]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=10
+[2026.11.15-21.04.58:948][989]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=10
+[2026.11.15-21.04.58:948][989]LogInit: FAudioDevice initialized with ID 10.
+[2026.11.15-21.04.58:948][989]LogAudio: Display: Audio Device (ID: 10) registered with world 'L_Graybox_Run'.
+[2026.11.15-21.04.58:948][989]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 10
+[2026.11.15-21.04.58:950][989]LogLoad: Game class is 'BP_AuraGameMode_C'
+[2026.11.15-21.04.58:953][989]LogWorld: Bringing World /Game/Maps/UEDPIE_0_L_Graybox_Run.L_Graybox_Run up for play (max tick rate 0) at 2026.11.15-13.04.58
+[2026.11.15-21.04.58:953][989]LogWorld: Bringing up level for play took: 0.002308
+[2026.11.15-21.04.58:955][989]LogOnline: OSS: Created online subsystem instance for: :Context_17
+[2026.11.15-21.04.58:956][989]AnimBlueprintLog: Warning: SLOTNODE: 'DefaultSlot' in animation instance class ABP_BattleMage_C already exists. Remove duplicates from the animation graph for this class.
+[2026.11.15-21.04.58:960][989]LogTemp: Warning: BP_BattleMage_C_0 | ResonantBarrier: 0.00 | MaxResonantBarrier: 100.00
+[2026.11.15-21.04.58:962][989]LogBlueprintUserMessages: [BP_AuraGameMode_C_0] Starting game
+[2026.11.15-21.04.58:962][989]LogScript: Warning: Script Msg: No world was found for object (/Game/Blueprints/AbilitySystem/Data/ProgressionSelection/DA_ProgressionSelections.DA_ProgressionSelections) passed in to UEngine::GetWorldFromContextObject().
+[2026.11.15-21.04.58:962][989]LogScript: Warning: Script Msg called by: BP_AuraGameMode_C /Game/Maps/UEDPIE_0_L_Graybox_Run.L_Graybox_Run:PersistentLevel.BP_AuraGameMode_C_0
+[2026.11.15-21.04.58:962][989]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.11.15-21.04.58:962][989]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently_IncludingInitialMouseDown -> CaptureDuringMouseDown
+[2026.11.15-21.04.58:962][989]PIE: Server logged in
+[2026.11.15-21.04.58:963][989]PIE: Play in editor total start time 0.072 seconds.
+[2026.11.15-21.04.58:965][989]LogViewport: Display: Viewport MouseCaptureMode Changed, CaptureDuringMouseDown -> NoCapture
+[2026.11.15-21.05.05:573][777]LogTemp: Completed selection [Progression.Selection.StartingSpell] with reward [Abilities.Lightning.LightningBolt].
+[2026.11.15-21.05.05:573][777]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CaptureDuringMouseDown
+[2026.11.15-21.05.11:324][467]LogBlueprintUserMessages: [BP_EncounterController_C_1] Encounter Activated
+[2026.11.15-21.05.14:471][844]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-21.05.15:313][945]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-21.05.15:463][963]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-21.05.16:305][ 64]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-21.05.16:405][ 76]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-21.05.17:088][158]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-21.05.17:396][195]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-21.05.17:871][252]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-21.05.18:080][277]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-21.05.18:705][352]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-21.05.18:864][371]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-21.05.19:280][421]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-21.05.19:697][471]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-21.05.20:278][540]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-21.05.20:404][555]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-21.05.21:401][674]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-21.05.21:859][729]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-21.05.21:860][729]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-21.05.22:851][848]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-21.05.22:851][848]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-21.05.22:950][860]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-21.05.22:951][860]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-21.05.23:942][979]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-21.05.23:943][979]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-21.05.24:234][ 14]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-21.05.25:226][133]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-21.05.25:367][150]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-21.05.25:368][150]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-21.05.26:359][269]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-21.05.26:359][269]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-21.05.26:601][298]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-21.05.27:333][386]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-21.05.27:592][417]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-21.05.28:326][505]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-21.05.28:459][521]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-21.05.29:192][609]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=true
+[2026.11.15-21.05.29:450][640]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-21.05.30:184][728]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-21.05.30:335][746]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-21.05.31:259][857]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-21.05.31:325][865]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-21.05.32:251][976]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-21.05.33:784][160]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-21.05.34:776][279]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-21.05.35:017][308]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-21.05.35:768][398]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-21.05.36:010][427]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-21.05.36:631][500]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-21.05.36:764][516]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-21.05.37:589][615]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-21.05.37:621][619]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-21.05.38:330][704]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-21.05.38:581][734]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-21.05.39:164][804]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-21.05.39:165][804]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-21.05.39:322][823]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-21.05.40:155][923]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-21.05.40:155][923]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-21.05.42:014][146]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-21.05.42:014][146]LogAbilitySystem: Warning: UAbilityTask_PlayMontageAndWait called in Ability GA_HitReact_C_0 failed to play montage None; Task Instance Name None.
+[2026.11.15-21.05.43:005][265]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-21.05.43:072][273]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-21.05.43:072][273]LogAbilitySystem: Warning: UAbilityTask_PlayMontageAndWait called in Ability GA_HitReact_C_1 failed to play montage None; Task Instance Name None.
+[2026.11.15-21.05.44:064][392]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-21.05.44:214][410]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-21.05.44:214][410]LogAbilitySystem: Warning: UAbilityTask_PlayMontageAndWait called in Ability GA_HitReact_C_2 failed to play montage None; Task Instance Name None.
+[2026.11.15-21.05.45:206][529]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-21.05.45:881][610]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-21.05.45:881][610]LogAbilitySystem: Warning: UAbilityTask_PlayMontageAndWait called in Ability GA_HitReact_C_3 failed to play montage None; Task Instance Name None.
+[2026.11.15-21.05.46:872][729]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-21.05.47:322][783]LogTemp: Warning: Foresight crit: Source=BP_BattleMage_C_0 Eligible=true Natural=5.5 Bonus=0.0 Final=5.5 Critical=false
+[2026.11.15-21.05.48:315][902]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.11.15-21.05.52:326][383]LogViewport: Display: Viewport MouseCaptureMode Changed, CaptureDuringMouseDown -> NoCapture
+[2026.11.15-21.05.53:306][495]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.15-21.05.53:306][495]LogWorld: BeginTearingDown for /Game/Maps/UEDPIE_0_L_Graybox_Run
+[2026.11.15-21.05.53:306][495]LogWorld: UWorld::CleanupWorld for L_Graybox_Run, bSessionEnded=true, bCleanupResources=true
+[2026.11.15-21.05.53:307][495]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.15-21.05.53:310][495]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.11.15-21.05.53:311][495]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.05.53:311][495]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.05.53:311][495]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.05.53:311][495]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.05.53:311][495]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.05.53:311][495]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.05.53:311][495]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.05.53:311][495]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.05.53:311][495]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.05.53:311][495]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.05.53:311][495]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.05.53:311][495]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.05.53:311][495]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.05.53:311][495]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.05.53:311][495]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.05.53:311][495]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.05.53:311][495]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.05.53:311][495]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.05.53:312][495]LogNiagaraEditor: onPieEnd
+[2026.11.15-21.05.53:319][495]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.15-21.05.53:336][495]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.15-21.05.53:336][495]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 10
+[2026.11.15-21.05.53:336][495]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=10
+[2026.11.15-21.05.53:338][495]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=10
+[2026.11.15-21.05.53:347][495]LogUObjectHash: Compacting FUObjectHashTables data took   0.84ms
+[2026.11.15-21.05.53:386][496]LogPlayLevel: Display: Destroying online subsystem :Context_17
