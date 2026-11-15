@@ -17,6 +17,7 @@ DECLARE_MULTICAST_DELEGATE_OneParam(FDeactivatePassiveAbility, const FGameplayTa
 DECLARE_MULTICAST_DELEGATE_TwoParams(FActivatePassiveEffect, const FGameplayTag& /* AbilityTag */, bool /* bActivate */)
 DECLARE_DYNAMIC_MULTICAST_DELEGATE_ThreeParams(FProgressionSelectionResolved, FGameplayTag, SelectionTag, FGameplayTag, RewardTag, bool, bSuccess);
 DECLARE_DYNAMIC_MULTICAST_DELEGATE_TwoParams(FDerivedReactionRewardResolved, FGameplayTag, ReactionUnlockTag, bool, bSuccess);
+DECLARE_MULTICAST_DELEGATE_TwoParams(FForesightStacksChangedSignature, int32, int32);
 
 
 struct FGameplayEffectRemovalInfo;
@@ -132,6 +133,10 @@ public:
 	
 	float GetForesightCriticalHitChanceBonus() const;
 	void ConsumeForesightStack();
+	
+	FForesightStacksChangedSignature ForesightStacksChangedDelegate;
+
+	int32 GetMaxForesightStacks() const { return MaxForesightStacks; }
 	
 protected:
 

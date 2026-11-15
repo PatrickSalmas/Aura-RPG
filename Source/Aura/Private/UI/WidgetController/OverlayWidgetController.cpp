@@ -17,7 +17,10 @@ void UOverlayWidgetController::BroadcastInitialValues()
 	OnMaxHealthChanged.Broadcast(GetAuraAS()->GetMaxHealth());
 	OnManaChanged.Broadcast(GetAuraAS()->GetMana());
 	OnMaxManaChanged.Broadcast(GetAuraAS()->GetMaxMana());
-	
+	if (UAuraAbilitySystemComponent* AuraASC = GetAuraASC())
+	{
+		OnForesightChanged.Broadcast(AuraASC->GetForesightStacks(), AuraASC->GetMaxForesightStacks());
+	}
 }
 
 void UOverlayWidgetController::BindCallbackToDependencies()
@@ -86,6 +89,8 @@ void UOverlayWidgetController::BindCallbackToDependencies()
 				}
 			}
 		);
+		
+		GetAuraASC()->ForesightStacksChangedDelegate.AddUObject(this, &UOverlayWidgetController::HandleForesightStacksChanged);
 	}
 	
 }
@@ -128,4 +133,9 @@ void UOverlayWidgetController::OnAbilityEquipped(const FGameplayTag& AbilityTag,
 	Info.StatusTag = StatusTag;
 	Info.InputTag = SlotTag;
 	AbilityInfoDelegate.Broadcast(Info);
+}
+
+void UOverlayWidgetController::HandleForesightStacksChanged(int32 CurrentStacks, int32 MaxStacks)
+{
+	OnForesightChanged.Broadcast(CurrentStacks, MaxStacks);
 }

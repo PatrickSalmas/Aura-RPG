@@ -31,6 +31,7 @@ class UAuraAbilitySystemComponent;
 
 DECLARE_DYNAMIC_MULTICAST_DELEGATE_OneParam(FOnAttributeChangedSignature, float, NewValue);
 DECLARE_DYNAMIC_MULTICAST_DELEGATE_OneParam(FMessageWidgetRowSignature, FUIWidgetRow, Row);
+DECLARE_DYNAMIC_MULTICAST_DELEGATE_TwoParams(FOnForesightChangedSignature, int32, CurrentStacks, int32, MaxStacks);
 
 /**
  * 
@@ -63,6 +64,9 @@ public:
 
 	UPROPERTY(BlueprintAssignable, Category="GAS|Level")
 	FOnPlayerStatChangedSignature OnPlayerLevelChangedDelegate;
+	
+	UPROPERTY(BlueprintAssignable, Category = "Arcane Mastery")
+	FOnForesightChangedSignature OnForesightChanged;
 
 protected:
 
@@ -76,6 +80,8 @@ protected:
 
 	void OnAbilityEquipped(const FGameplayTag& AbilityTag, const FGameplayTag& StatusTag,
 		const FGameplayTag& SlotTag, const FGameplayTag& PreviousSlotTag) const;
+	
+	void HandleForesightStacksChanged(int32 CurrentStacks, int32 MaxStacks);
 };
 
 template <typename T>

@@ -1206,6 +1206,11 @@ void UAuraAbilitySystemComponent::AddForesightStack()
 
 	const int32 PreviousStacks = ForesightStacks;
 	ForesightStacks = FMath::Clamp(ForesightStacks + 1, 0, MaxForesightStacks);
+	
+	if (ForesightStacks != PreviousStacks)
+	{
+		ForesightStacksChangedDelegate.Broadcast(ForesightStacks, MaxForesightStacks);
+	}
 
 	UE_LOG(LogTemp, Warning, TEXT("Foresight on %s: %d -> %d (cap %d)."), *GetNameSafe(Avatar), PreviousStacks, ForesightStacks, MaxForesightStacks);
 }
@@ -1225,6 +1230,7 @@ void UAuraAbilitySystemComponent::ResetForesightStacks()
 	}
 
 	ForesightStacks = 0;
+	ForesightStacksChangedDelegate.Broadcast(ForesightStacks, MaxForesightStacks);
 
 	UE_LOG(LogTemp, Warning, TEXT("Foresight on %s: Reset to 0."), *GetNameSafe(Avatar));
 }
@@ -1245,6 +1251,7 @@ void UAuraAbilitySystemComponent::ConsumeForesightStack()
 
 	const int32 PreviousStacks = ForesightStacks;
 	--ForesightStacks;
+	ForesightStacksChangedDelegate.Broadcast(ForesightStacks, MaxForesightStacks);
 
 	UE_LOG(LogTemp, Warning, TEXT("Foresight on %s: Consumed %d -> %d."), *GetNameSafe(Avatar), PreviousStacks, ForesightStacks);
 }
