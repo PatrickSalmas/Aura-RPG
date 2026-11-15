@@ -110,6 +110,9 @@ protected:
 	UPROPERTY(EditDefaultsOnly, BlueprintReadOnly, Category = "Damage")
 	bool bShouldHitReact = true;
 
+	UPROPERTY(EditDefaultsOnly, BlueprintReadOnly, Category = "Damage|Foresight")
+	bool bCanUseForesight = false;
+	
 	UFUNCTION(BlueprintPure)
 	FTaggedMontage GetRandomTaggedMontageFromArray(const TArray<FTaggedMontage>& TaggedMontages);
 	

@@ -752,6 +752,7 @@ FGameplayEffectContextHandle UAuraAbilitySystemLibrary::ApplyDamageEffect(const 
 	UAbilitySystemBlueprintLibrary::AssignTagSetByCallerMagnitude(SpecHandle, DamageEffectParams.DamageType, DamageEffectParams.BaseDamage);
 	const float CriticalDamageEffectiveness = FMath::Clamp(DamageEffectParams.CriticalDamageEffectiveness, 0.f, 1.f);
 	SpecHandle.Data->SetSetByCallerMagnitude(GameplayTags.Damage_CriticalDamageEffectiveness, CriticalDamageEffectiveness);
+	SpecHandle.Data->SetSetByCallerMagnitude(GameplayTags.Damage_ForesightEligible, DamageEffectParams.bCanUseForesight ? 1.f : 0.f);
 	UAbilitySystemBlueprintLibrary::AssignTagSetByCallerMagnitude(SpecHandle, GameplayTags.Debuff_Chance, DamageEffectParams.DebuffChance);
 	UAbilitySystemBlueprintLibrary::AssignTagSetByCallerMagnitude(SpecHandle, GameplayTags.Debuff_Damage, DamageEffectParams.DebuffDamage);
 	UAbilitySystemBlueprintLibrary::AssignTagSetByCallerMagnitude(SpecHandle, GameplayTags.Debuff_Duration, DamageEffectParams.DebuffDuration);

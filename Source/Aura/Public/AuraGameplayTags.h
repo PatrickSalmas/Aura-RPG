@@ -64,6 +64,7 @@ public:
 	FGameplayTag Damage_ArcaneSlow75;
 	FGameplayTag Damage_Physical;
 	FGameplayTag Damage_CriticalDamageEffectiveness;
+	FGameplayTag Damage_ForesightEligible;
 
 	FGameplayTag Attributes_Resistance_Fire;
 	FGameplayTag Attributes_Resistance_Lightning;

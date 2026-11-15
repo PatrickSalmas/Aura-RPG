@@ -502,7 +502,24 @@ void UExecCalc_Damage::Execute_Implementation(const FGameplayEffectCustomExecuti
 	float SourceCriticalHitChance = 0.f;
 	ExecutionParams.AttemptCalculateCapturedAttributeMagnitude(DamageStatics().CriticalHitChanceDef, EvaluationParameters, SourceCriticalHitChance);
 
-	const bool bCriticalHit = UAuraAbilitySystemLibrary::RollCriticalHit(SourceCriticalHitChance);
+	UAuraAbilitySystemComponent* SourceAuraASC = Cast<UAuraAbilitySystemComponent>(ExecutionParams.GetSourceAbilitySystemComponent());
+
+	const bool bForesightEligible = Spec.GetSetByCallerMagnitude(Tags.Damage_ForesightEligible, false, 0.f) > 0.5f;
+	const bool bCanUseForesight = bForesightEligible && SourceAuraASC != nullptr && Damage > 0.f;
+
+	const float ForesightBonus = bCanUseForesight ? SourceAuraASC->GetForesightCriticalHitChanceBonus() : 0.f;
+	const float EffectiveCriticalHitChance = FMath::Clamp(SourceCriticalHitChance + ForesightBonus, 0.f, 100.f);
+
+	const bool bCriticalHit = UAuraAbilitySystemLibrary::RollCriticalHit(EffectiveCriticalHitChance);
+
+	UE_LOG(LogTemp, Warning, TEXT("Foresight crit: Source=%s Eligible=%s Natural=%.1f Bonus=%.1f Final=%.1f Critical=%s"),
+		*GetNameSafe(SourceAvatar), bCanUseForesight ? TEXT("true") : TEXT("false"),
+		SourceCriticalHitChance, ForesightBonus, EffectiveCriticalHitChance, bCriticalHit ? TEXT("true") : TEXT("false"));
+
+	if (bCriticalHit && bCanUseForesight)
+	{
+		SourceAuraASC->ConsumeForesightStack();
+	}
 
 	float SourceCriticalHitDamage = 0.f;
 	if (Damage > 0)

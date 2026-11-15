@@ -58,6 +58,7 @@ FDamageEffectParams UAuraDamageGameplayAbility::MakeDamageEffectParamsFromClassD
 	DamageEffectParams.KnockBackChance = GetKnockBackChanceAtLevel();
 	DamageEffectParams.KnockBackImpulseMagnitude = KnockBackImpulseMagnitude;
 	DamageEffectParams.StunChance = GetStunChanceAtLevel();
+	DamageEffectParams.bCanUseForesight = bCanUseForesight;
 
 	if (IsValid(TargetActor))
 	{

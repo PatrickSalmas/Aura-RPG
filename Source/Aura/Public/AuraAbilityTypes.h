@@ -103,6 +103,9 @@ struct FDamageEffectParams
 	
 	UPROPERTY(BlueprintReadWrite)
 	bool bCanTriggerReaction = true;
+	
+	UPROPERTY(BlueprintReadWrite)
+	bool bCanUseForesight = false;
 };
 
 USTRUCT(BlueprintType)

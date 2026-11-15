@@ -130,6 +130,9 @@ public:
 
 	void ResetForesightStacks();
 	
+	float GetForesightCriticalHitChanceBonus() const;
+	void ConsumeForesightStack();
+	
 protected:
 
 	virtual void OnRep_ActivateAbilities() override;
@@ -189,4 +192,7 @@ private:
 	int32 MaxForesightStacks = 5;
 
 	TMap<FActiveGameplayEffectHandle, TWeakObjectPtr<UAuraAbilitySystemComponent>> TemporalFractureSources;
+	
+	UPROPERTY(EditDefaultsOnly, Category = "Arcane Mastery", meta = (ClampMin = "0.0"))
+	float ForesightCriticalHitChancePerStack = 10.f;
 };

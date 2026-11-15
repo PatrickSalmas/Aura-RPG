@@ -1228,3 +1228,23 @@ void UAuraAbilitySystemComponent::ResetForesightStacks()
 
 	UE_LOG(LogTemp, Warning, TEXT("Foresight on %s: Reset to 0."), *GetNameSafe(Avatar));
 }
+
+float UAuraAbilitySystemComponent::GetForesightCriticalHitChanceBonus() const
+{
+	return ForesightStacks * FMath::Max(ForesightCriticalHitChancePerStack, 0.f);
+}
+
+void UAuraAbilitySystemComponent::ConsumeForesightStack()
+{
+	AActor* Avatar = GetAvatarActor();
+
+	if (!Avatar || !Avatar->HasAuthority() || ForesightStacks <= 0)
+	{
+		return;
+	}
+
+	const int32 PreviousStacks = ForesightStacks;
+	--ForesightStacks;
+
+	UE_LOG(LogTemp, Warning, TEXT("Foresight on %s: Consumed %d -> %d."), *GetNameSafe(Avatar), PreviousStacks, ForesightStacks);
+}

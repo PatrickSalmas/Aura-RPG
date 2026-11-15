@@ -70,6 +70,7 @@ void FAuraGameplayTags::InitializeNativeGameplayTags()
 	GameplayTags.Damage_ArcaneSlow75 = UGameplayTagsManager::Get().AddNativeGameplayTag(FName("Damage.ArcaneSlow75"), FString("Arcane Slow Damage Type for applying 75% speed debuff"));
 	GameplayTags.Damage_Physical = UGameplayTagsManager::Get().AddNativeGameplayTag(FName("Damage.Physical"), FString("Physical Damage Type"));
 	GameplayTags.Damage_CriticalDamageEffectiveness = UGameplayTagsManager::Get().AddNativeGameplayTag(FName("Damage.CriticalDamageEffectiveness"), FString("Scales the additional damage awarded by a critical hit"));
+	GameplayTags.Damage_ForesightEligible = UGameplayTagsManager::Get().AddNativeGameplayTag(FName("Damage.ForesightEligible"), FString("Whether this damage can benefit from and consume Foresight."));
 	
 	// GameplayTags.DamageTypes.Add(GameplayTags.Damage_Fire);
 
