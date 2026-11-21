@@ -5,6 +5,7 @@
 
 #include "AbilitySystemBlueprintLibrary.h"
 #include "AbilitySystemComponent.h"
+#include "AIController.h"
 #include "AuraAbilityTypes.h"
 #include "Net/UnrealNetwork.h"
 #include "GameplayEffectExtension.h"
@@ -19,6 +20,7 @@
 #include "Interaction/PlayerInterface.h"
 #include "Player/AuraPlayerController.h"
 #include "GameplayEffectComponents/TargetTagsGameplayEffectComponent.h"
+#include "BehaviorTree/BlackboardComponent.h"
 #include "UI/Widget/LevelUpTextComponent.h"
 
 UAuraAttributeSet::UAuraAttributeSet()
@@ -643,9 +645,12 @@ void UAuraAttributeSet::Knockback(const FEffectProperties& Props)
 {
 	AAuraCharacterBase* TargetCharacter = Cast<AAuraCharacterBase>(Props.TargetCharacter);
 	const FVector KnockbackImpulse = UAuraAbilitySystemLibrary::GetKnockbackImpulse(Props.EffectContextHandle);
-	Props.TargetCharacter->GetMovementComponent()->StopMovementImmediately();
 	if (!KnockbackImpulse.IsNearlyZero(1.f))
 	{
+		Props.TargetCharacter->GetMovementComponent()->StopMovementImmediately();
+		AAIController* AIController = Cast<AAIController>(TargetCharacter->GetController());
+		UBlackboardComponent* BlackboardComp = AIController->GetBlackboardComponent();
+		BlackboardComp->SetValueAsBool(FName("IsBeingKnockedBack"), true);
 		TargetCharacter->LaunchCharacter(KnockbackImpulse, true, true);
 	}
 }
