@@ -184,6 +184,7 @@ void AAuraEnemy::StunTaggedChanged(const FGameplayTag CallbackTag, int32 NewCoun
 	if (AuraAIController && AuraAIController->GetBlackboardComponent())
 	{
 		AuraAIController->GetBlackboardComponent()->SetValueAsBool(FName("Stunned"), bIsStunned);
+		GetAbilitySystemComponent()->CancelAllAbilities();
 	}
 	
 	if (NewCount > 0)

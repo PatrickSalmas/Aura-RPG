@@ -138,6 +138,8 @@ public:
 
 	int32 GetMaxForesightStacks() const { return MaxForesightStacks; }
 	
+	void CancelAbilitiesOnStun();
+	
 protected:
 
 	virtual void OnRep_ActivateAbilities() override;

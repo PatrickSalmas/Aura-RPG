@@ -588,6 +588,35 @@ int32 UAuraAbilitySystemComponent::ConsumeTemporalFractureForReaction()
 	return RemoveActiveEffectsWithGrantedTags(TagsToRemove);
 }
 
+void UAuraAbilitySystemComponent::CancelAbilitiesOnStun()
+{
+	TArray<FGameplayAbilitySpecHandle> HandlesToCancel;
+
+	{
+		ABILITYLIST_SCOPE_LOCK();
+
+		for (const FGameplayAbilitySpec& Spec : GetActivatableAbilities())
+		{
+			if (!Spec.IsActive() || !Spec.Ability)
+			{
+				continue;
+			}
+
+			const UAuraGameplayAbility* AuraAbility = Cast<UAuraGameplayAbility>(Spec.Ability);
+
+			if (AuraAbility && AuraAbility->ShouldCancelOnStun())
+			{
+				HandlesToCancel.Add(Spec.Handle);
+			}
+		}
+	}
+
+	for (const FGameplayAbilitySpecHandle& Handle : HandlesToCancel)
+	{
+		CancelAbilityHandle(Handle);
+	}
+}
+
 void UAuraAbilitySystemComponent::OnRep_ActivateAbilities()
 {
 	Super::OnRep_ActivateAbilities();
