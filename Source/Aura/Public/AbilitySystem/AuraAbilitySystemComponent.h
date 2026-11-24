@@ -139,6 +139,7 @@ public:
 	int32 GetMaxForesightStacks() const { return MaxForesightStacks; }
 	
 	void CancelAbilitiesOnStun();
+	void CancelAbilitiesOnKnockback();
 	
 protected:
 

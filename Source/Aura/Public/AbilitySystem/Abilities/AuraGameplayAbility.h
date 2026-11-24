@@ -24,6 +24,7 @@ public:
 	static FString GetLockedDescription(int32 Level);
 
 	bool ShouldCancelOnStun() const { return bCancelOnStun; }
+	bool ShouldCancelOnKnockback() const { return bCancelOnKnockback; }
 
 protected:
 	float GetManaCost(float InLevel = 1.f) const;
@@ -40,8 +41,11 @@ protected:
 	UFUNCTION(BlueprintCallable, Category = "Ability Tuning|Debug")
 	void LogAbilityTuningValues() const;
 	
-	UPROPERTY(EditDefaultsOnly)
+	UPROPERTY(EditDefaultsOnly, Category = "Interrupt Control")
 	bool bCancelOnStun = true;
+	
+	UPROPERTY(EditDefaultsOnly, Category = "Interrupt Control")
+	bool bCancelOnKnockback = false;
 };
 
 

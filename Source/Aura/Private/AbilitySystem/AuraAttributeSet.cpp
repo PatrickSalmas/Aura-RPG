@@ -652,6 +652,8 @@ void UAuraAttributeSet::Knockback(const FEffectProperties& Props)
 		UBlackboardComponent* BlackboardComp = AIController->GetBlackboardComponent();
 		BlackboardComp->SetValueAsBool(FName("IsBeingKnockedBack"), true);
 		TargetCharacter->LaunchCharacter(KnockbackImpulse, true, true);
+		UAuraAbilitySystemComponent* TargetASC = Cast<UAuraAbilitySystemComponent>(TargetCharacter->GetAbilitySystemComponent());
+		TargetASC->CancelAbilitiesOnKnockback();
 	}
 }
 
