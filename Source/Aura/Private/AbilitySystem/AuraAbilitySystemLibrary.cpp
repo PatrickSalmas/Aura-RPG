@@ -13,6 +13,7 @@
 #include "Game/AuraGameModeBase.h"
 #include "Interaction/CombatInterface.h"
 #include "Kismet/GameplayStatics.h"
+#include "Kismet/KismetMathLibrary.h"
 #include "Player/AuraPlayerState.h"
 #include "UI/HUD/AuraHUD.h"
 #include "UI/WidgetController/AuraWidgetController.h"
@@ -816,6 +817,14 @@ TArray<FVector> UAuraAbilitySystemLibrary::EvenlyRotatedVectors(const FVector& F
 		Vectors.Add(Forward);
 	}
 	return Vectors;
+}
+
+FVector UAuraAbilitySystemLibrary::MakeKnockbackImpulse(const FVector& KnockbackDirection, float KnockbackMagnitude)
+{
+	FRotator KnockbackRotation = UKismetMathLibrary::MakeRotFromX(KnockbackDirection);
+	KnockbackRotation.Pitch = 25.0f;
+
+	return KnockbackRotation.Vector() * KnockbackMagnitude;
 }
 
 int32 UAuraAbilitySystemLibrary::RemoveDebuffByTag(UAbilitySystemComponent* TargetASC, const FGameplayTag& DebuffTag)
