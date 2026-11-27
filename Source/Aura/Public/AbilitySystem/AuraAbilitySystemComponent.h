@@ -141,6 +141,9 @@ public:
 	void CancelAbilitiesOnStun();
 	void CancelAbilitiesOnKnockback();
 	
+	UFUNCTION(BlueprintCallable, Category = "Aura|Ability")
+	void CancelAbilitiesByTags(const FGameplayTagContainer& AbilityTags);
+	
 protected:
 
 	virtual void OnRep_ActivateAbilities() override;

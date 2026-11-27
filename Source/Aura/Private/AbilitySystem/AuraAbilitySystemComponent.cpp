@@ -646,6 +646,16 @@ void UAuraAbilitySystemComponent::CancelAbilitiesOnKnockback()
 	}
 }
 
+void UAuraAbilitySystemComponent::CancelAbilitiesByTags(const FGameplayTagContainer& AbilityTags)
+{
+	if (AbilityTags.IsEmpty())
+	{
+		return;
+	}
+
+	CancelAbilities(&AbilityTags, nullptr, nullptr);
+}
+
 void UAuraAbilitySystemComponent::OnRep_ActivateAbilities()
 {
 	Super::OnRep_ActivateAbilities();
