@@ -3459,3 +3459,1335 @@ FPackageName: Unable to identify a valid mount point associated with skipped pac
 [2026.12.01-03.08.16:417][499]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
 [2026.12.01-03.08.16:417][499]AssetCheck: /Game/Blueprints/Character/TestAI_Characters/Cartoon_UndeadGoblin2/BP_UndeadGoblin Validating asset
 [2026.12.01-03.08.17:644][634]LogUObjectHash: Compacting FUObjectHashTables data took   0.90ms
+[2026.12.01-03.09.08:176][202]LogAssetEditorSubsystem: Opening Asset editor for Blueprint /Game/Blueprints/AbilitySystem/Enemy/Abilities/GA_MeleeAttack.GA_MeleeAttack
+[2026.12.01-03.09.08:176][202]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_22
+[2026.12.01-03.09.54:002][447]LogSelectionDetails: Warning: NavigateToFunctionSource:  Unable to find source file and line number for 'UCombatInterface::GetBloodEffect' [Element not found.]
+[2026.12.01-03.10.58:293][988]LogUObjectHash: Compacting FUObjectHashTables data took   0.96ms
+[2026.12.01-03.10.58:298][988]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.01-03.10.58:359][988]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Blueprints/AbilitySystem/Enemy/Abilities/GoblinSpear/SpinAttack/GA_SpinAttack] ([2] browsable assets)...
+[2026.12.01-03.10.58:359][988]OBJ SavePackage: Finished generating thumbnails for package [/Game/Blueprints/AbilitySystem/Enemy/Abilities/GoblinSpear/SpinAttack/GA_SpinAttack]
+[2026.12.01-03.10.58:363][988]LogSavePackage: Moving output files for package: /Game/Blueprints/AbilitySystem/Enemy/Abilities/GoblinSpear/SpinAttack/GA_SpinAttack
+[2026.12.01-03.10.58:363][988]LogSavePackage: Moving '../../../../../../Users/psalm/UnrealProjects/Aura_Copy_test/Saved/GA_SpinAttackA73C85DD4D49FC56CE68D889EA62B070.tmp' to '../../../../../../Users/psalm/UnrealProjects/Aura_Copy_test/Content/Blueprints/AbilitySystem/Enemy/Abilities/GoblinSpear/SpinAttack/GA_SpinAttack.uasset'
+[2026.12.01-03.10.58:369][988]LogFileHelpers: InternalPromptForCheckoutAndSave took 71.455 ms (total: 2.77 sec)
+[2026.12.01-03.10.58:424][988]LogContentValidation: Display: Starting to validate 1 assets
+[2026.12.01-03.10.58:424][988]LogContentValidation: Enabled validators:
+[2026.12.01-03.10.58:424][988]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.01-03.10.58:424][988]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.01-03.10.58:424][988]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.01-03.10.58:424][988]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.01-03.10.58:424][988]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.01-03.10.58:424][988]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.01-03.10.58:424][988]AssetCheck: /Game/Blueprints/AbilitySystem/Enemy/Abilities/GoblinSpear/SpinAttack/GA_SpinAttack Validating asset
+[2026.12.01-03.10.58:983][ 52]LogUObjectHash: Compacting FUObjectHashTables data took   0.82ms
+[2026.12.01-03.11.00:693][246]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.01-03.11.00:706][246]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.12.01-03.11.00:707][246]LogPlayLevel: Creating play world package: /Game/Maps/UEDPIE_0_StartupMap
+[2026.12.01-03.11.00:719][246]LogPlayLevel: PIE: StaticDuplicateObject took: (0.012610s)
+[2026.12.01-03.11.00:719][246]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Maps/StartupMap.StartupMap to /Game/Maps/UEDPIE_0_StartupMap.StartupMap (0.012757s)
+[2026.12.01-03.11.00:736][246]LogUObjectHash: Compacting FUObjectHashTables data took   0.81ms
+[2026.12.01-03.11.00:740][246]LogChaosDD: Creating Chaos Debug Draw Scene for world StartupMap
+[2026.12.01-03.11.00:741][246]LogPlayLevel: PIE: World Init took: (0.001125s)
+[2026.12.01-03.11.00:741][246]LogAudio: Display: Creating Audio Device:                 Id: 17, Scope: Unique, Realtime: True
+[2026.12.01-03.11.00:741][246]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.01-03.11.00:741][246]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.01-03.11.00:742][246]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.01-03.11.00:742][246]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.01-03.11.00:742][246]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.01-03.11.00:742][246]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.01-03.11.00:742][246]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.01-03.11.00:742][246]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.01-03.11.00:742][246]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.01-03.11.00:742][246]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.01-03.11.00:742][246]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.01-03.11.00:744][246]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.12.01-03.11.00:759][246]LogAudioMixer: Display: Using Audio Hardware Device Speakers (USB PnP Audio Device)
+[2026.12.01-03.11.00:760][246]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.01-03.11.00:760][246]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.01-03.11.00:760][246]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.01-03.11.00:760][246]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=17
+[2026.12.01-03.11.00:760][246]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=17
+[2026.12.01-03.11.00:762][246]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=17
+[2026.12.01-03.11.00:762][246]LogInit: FAudioDevice initialized with ID 17.
+[2026.12.01-03.11.00:762][246]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=17
+[2026.12.01-03.11.00:762][246]LogAudio: Display: Audio Device (ID: 17) registered with world 'StartupMap'.
+[2026.12.01-03.11.00:762][246]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 17
+[2026.12.01-03.11.00:764][246]LogLoad: Game class is 'BP_AuraGameMode_C'
+[2026.12.01-03.11.00:769][246]LogWorld: Bringing World /Game/Maps/UEDPIE_0_StartupMap.StartupMap up for play (max tick rate 0) at 2026.11.30-19.11.00
+[2026.12.01-03.11.00:775][246]LogWorld: Bringing up level for play took: 0.010775
+[2026.12.01-03.11.00:776][246]LogOnline: OSS: Created online subsystem instance for: :Context_39
+[2026.12.01-03.11.00:777][246]AnimBlueprintLog: Warning: SLOTNODE: 'DefaultSlot' in animation instance class ABP_BattleMage_C already exists. Remove duplicates from the animation graph for this class.
+[2026.12.01-03.11.00:784][246]LogTemp: Warning: BP_BattleMage_C_0 | ResonantBarrier: 0.00 | MaxResonantBarrier: 100.00
+[2026.12.01-03.11.00:785][246]LogBlueprintUserMessages: [BP_AuraGameMode_C_0] Starting game
+[2026.12.01-03.11.00:786][246]LogScript: Warning: Script Msg: No world was found for object (/Game/Blueprints/AbilitySystem/Data/ProgressionSelection/DA_ProgressionSelections.DA_ProgressionSelections) passed in to UEngine::GetWorldFromContextObject().
+[2026.12.01-03.11.00:786][246]LogScript: Warning: Script Msg called by: BP_AuraGameMode_C /Game/Maps/UEDPIE_0_StartupMap.StartupMap:PersistentLevel.BP_AuraGameMode_C_0
+[2026.12.01-03.11.00:786][246]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.01-03.11.00:786][246]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently_IncludingInitialMouseDown -> CaptureDuringMouseDown
+[2026.12.01-03.11.00:787][246]PIE: Server logged in
+[2026.12.01-03.11.00:788][246]PIE: Play in editor total start time 0.084 seconds.
+[2026.12.01-03.11.00:790][246]LogViewport: Display: Viewport MouseCaptureMode Changed, CaptureDuringMouseDown -> NoCapture
+[2026.12.01-03.11.02:181][409]LogTemp: Completed selection [Progression.Selection.StartingSpell] with reward [Abilities.Lightning.LightningBolt].
+[2026.12.01-03.11.02:182][409]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CaptureDuringMouseDown
+[2026.12.01-03.11.05:182][767]LogBlueprintUserMessages: [GA_SpinAttack_C_0] Spin Attack Activated
+[2026.12.01-03.11.05:182][767]LogTemp: Warning: Foresight crit: Source=BP_UndeadGoblin_C_1 Eligible=false Natural=7.0 Bonus=0.0 Final=7.0 Critical=false
+[2026.12.01-03.11.06:174][886]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.12.01-03.11.06:407][914]LogBlueprintUserMessages: [GA_ChargeAttack_C_0] Activating Charge Attack
+[2026.12.01-03.11.06:732][953]LogGameplayEffects: Warning: GetGameplayEffectMagnitude called with invalid Handle: 124
+[2026.12.01-03.11.06:732][953]LogGameplayEffects: Warning: GetGameplayEffectMagnitude called with invalid Handle: 126
+[2026.12.01-03.11.06:890][972]LogTemp: Warning: Foresight crit: Source=BP_UndeadGoblin_C_1 Eligible=false Natural=7.0 Bonus=0.0 Final=7.0 Critical=false
+[2026.12.01-03.11.06:891][972]LogBlueprintUserMessages: [GA_ChargeAttack_C_0] CHARGE CANCELLED
+[2026.12.01-03.11.06:891][972]LogGameplayEffects: Warning: GetGameplayEffectMagnitude called with invalid Handle: 124
+[2026.12.01-03.11.06:891][972]LogGameplayEffects: Warning: GetGameplayEffectMagnitude called with invalid Handle: 126
+[2026.12.01-03.11.07:882][ 91]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.12.01-03.11.07:882][ 91]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.12.01-03.11.08:883][211]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.12.01-03.11.09:885][329]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.12.01-03.11.09:980][337]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.01-03.11.09:980][337]LogWorld: BeginTearingDown for /Game/Maps/UEDPIE_0_StartupMap
+[2026.12.01-03.11.09:980][337]LogWorld: UWorld::CleanupWorld for StartupMap, bSessionEnded=true, bCleanupResources=true
+[2026.12.01-03.11.09:983][337]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.01-03.11.09:986][337]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.01-03.11.09:986][337]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.11.09:986][337]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.11.09:986][337]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.11.09:986][337]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.11.09:986][337]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.11.09:986][337]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.11.09:986][337]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.11.09:986][337]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.11.09:986][337]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.11.09:987][337]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.11.09:987][337]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.11.09:987][337]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.11.09:987][337]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.11.09:987][337]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.11.09:987][337]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.11.09:987][337]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.11.09:987][337]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.11.09:987][337]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.11.09:987][337]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.11.09:987][337]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.11.09:994][337]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.01-03.11.10:010][337]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.01-03.11.10:011][337]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 17
+[2026.12.01-03.11.10:011][337]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=17
+[2026.12.01-03.11.10:013][337]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=17
+[2026.12.01-03.11.10:023][337]LogUObjectHash: Compacting FUObjectHashTables data took   0.89ms
+[2026.12.01-03.11.10:053][338]LogPlayLevel: Display: Destroying online subsystem :Context_39
+[2026.12.01-03.11.10:493][390]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.01-03.11.10:502][390]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.12.01-03.11.10:503][390]LogPlayLevel: Creating play world package: /Game/Maps/UEDPIE_0_StartupMap
+[2026.12.01-03.11.10:514][390]LogPlayLevel: PIE: StaticDuplicateObject took: (0.012298s)
+[2026.12.01-03.11.10:515][390]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Maps/StartupMap.StartupMap to /Game/Maps/UEDPIE_0_StartupMap.StartupMap (0.012461s)
+[2026.12.01-03.11.10:532][390]LogUObjectHash: Compacting FUObjectHashTables data took   0.81ms
+[2026.12.01-03.11.10:534][390]LogChaosDD: Creating Chaos Debug Draw Scene for world StartupMap
+[2026.12.01-03.11.10:535][390]LogPlayLevel: PIE: World Init took: (0.001134s)
+[2026.12.01-03.11.10:536][390]LogAudio: Display: Creating Audio Device:                 Id: 18, Scope: Unique, Realtime: True
+[2026.12.01-03.11.10:536][390]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.01-03.11.10:536][390]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.01-03.11.10:536][390]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.01-03.11.10:536][390]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.01-03.11.10:536][390]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.01-03.11.10:536][390]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.01-03.11.10:536][390]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.01-03.11.10:536][390]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.01-03.11.10:536][390]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.01-03.11.10:536][390]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.01-03.11.10:537][390]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.01-03.11.10:539][390]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.12.01-03.11.10:554][390]LogAudioMixer: Display: Using Audio Hardware Device Speakers (USB PnP Audio Device)
+[2026.12.01-03.11.10:554][390]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.01-03.11.10:554][390]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.01-03.11.10:554][390]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.01-03.11.10:554][390]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=18
+[2026.12.01-03.11.10:554][390]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=18
+[2026.12.01-03.11.10:556][390]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=18
+[2026.12.01-03.11.10:556][390]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=18
+[2026.12.01-03.11.10:556][390]LogInit: FAudioDevice initialized with ID 18.
+[2026.12.01-03.11.10:556][390]LogAudio: Display: Audio Device (ID: 18) registered with world 'StartupMap'.
+[2026.12.01-03.11.10:556][390]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 18
+[2026.12.01-03.11.10:558][390]LogLoad: Game class is 'BP_AuraGameMode_C'
+[2026.12.01-03.11.10:563][390]LogWorld: Bringing World /Game/Maps/UEDPIE_0_StartupMap.StartupMap up for play (max tick rate 0) at 2026.11.30-19.11.10
+[2026.12.01-03.11.10:569][390]LogWorld: Bringing up level for play took: 0.010372
+[2026.12.01-03.11.10:570][390]LogOnline: OSS: Created online subsystem instance for: :Context_40
+[2026.12.01-03.11.10:571][390]AnimBlueprintLog: Warning: SLOTNODE: 'DefaultSlot' in animation instance class ABP_BattleMage_C already exists. Remove duplicates from the animation graph for this class.
+[2026.12.01-03.11.10:577][390]LogTemp: Warning: BP_BattleMage_C_0 | ResonantBarrier: 0.00 | MaxResonantBarrier: 100.00
+[2026.12.01-03.11.10:579][390]LogBlueprintUserMessages: [BP_AuraGameMode_C_0] Starting game
+[2026.12.01-03.11.10:579][390]LogScript: Warning: Script Msg: No world was found for object (/Game/Blueprints/AbilitySystem/Data/ProgressionSelection/DA_ProgressionSelections.DA_ProgressionSelections) passed in to UEngine::GetWorldFromContextObject().
+[2026.12.01-03.11.10:579][390]LogScript: Warning: Script Msg called by: BP_AuraGameMode_C /Game/Maps/UEDPIE_0_StartupMap.StartupMap:PersistentLevel.BP_AuraGameMode_C_0
+[2026.12.01-03.11.10:580][390]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.01-03.11.10:580][390]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently_IncludingInitialMouseDown -> CaptureDuringMouseDown
+[2026.12.01-03.11.10:581][390]PIE: Server logged in
+[2026.12.01-03.11.10:582][390]PIE: Play in editor total start time 0.08 seconds.
+[2026.12.01-03.11.10:584][390]LogViewport: Display: Viewport MouseCaptureMode Changed, CaptureDuringMouseDown -> NoCapture
+[2026.12.01-03.11.11:266][468]LogTemp: Completed selection [Progression.Selection.StartingSpell] with reward [Abilities.Lightning.LightningBolt].
+[2026.12.01-03.11.11:266][468]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CaptureDuringMouseDown
+[2026.12.01-03.11.17:455][210]LogBlueprintUserMessages: [GA_SpinAttack_C_0] Spin Attack Activated
+[2026.12.01-03.11.17:455][210]LogTemp: Warning: Foresight crit: Source=BP_UndeadGoblin_C_1 Eligible=false Natural=7.0 Bonus=0.0 Final=7.0 Critical=false
+[2026.12.01-03.11.18:130][291]LogBlueprintUserMessages: [GA_ChargeAttack_C_0] Activating Charge Attack
+[2026.12.01-03.11.18:446][329]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.12.01-03.11.18:455][330]LogGameplayEffects: Warning: GetGameplayEffectMagnitude called with invalid Handle: 133
+[2026.12.01-03.11.18:455][330]LogGameplayEffects: Warning: GetGameplayEffectMagnitude called with invalid Handle: 135
+[2026.12.01-03.11.19:530][459]LogTemp: Warning: Foresight crit: Source=BP_UndeadGoblin_C_1 Eligible=false Natural=7.0 Bonus=0.0 Final=7.0 Critical=false
+[2026.12.01-03.11.19:530][459]LogBlueprintUserMessages: [GA_ChargeAttack_C_0] CHARGE CANCELLED
+[2026.12.01-03.11.19:530][459]LogGameplayEffects: Warning: GetGameplayEffectMagnitude called with invalid Handle: 133
+[2026.12.01-03.11.19:530][459]LogGameplayEffects: Warning: GetGameplayEffectMagnitude called with invalid Handle: 135
+[2026.12.01-03.11.20:522][578]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.12.01-03.11.22:220][776]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.01-03.11.22:220][776]LogWorld: BeginTearingDown for /Game/Maps/UEDPIE_0_StartupMap
+[2026.12.01-03.11.22:221][776]LogWorld: UWorld::CleanupWorld for StartupMap, bSessionEnded=true, bCleanupResources=true
+[2026.12.01-03.11.22:223][776]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.01-03.11.22:226][776]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.01-03.11.22:226][776]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.11.22:226][776]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.11.22:226][776]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.11.22:226][776]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.11.22:226][776]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.11.22:226][776]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.11.22:226][776]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.11.22:226][776]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.11.22:226][776]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.11.22:226][776]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.11.22:226][776]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.11.22:226][776]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.11.22:226][776]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.11.22:226][776]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.11.22:226][776]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.11.22:226][776]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.11.22:227][776]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.11.22:227][776]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.11.22:227][776]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.11.22:227][776]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.11.22:233][776]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.01-03.11.22:249][776]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.01-03.11.22:250][776]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 18
+[2026.12.01-03.11.22:250][776]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=18
+[2026.12.01-03.11.22:252][776]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=18
+[2026.12.01-03.11.22:263][776]LogUObjectHash: Compacting FUObjectHashTables data took   0.87ms
+[2026.12.01-03.11.22:292][777]LogPlayLevel: Display: Destroying online subsystem :Context_40
+[2026.12.01-03.12.03:665][717]LogUObjectHash: Compacting FUObjectHashTables data took   0.91ms
+[2026.12.01-03.12.03:671][717]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.01-03.12.03:721][717]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Blueprints/AbilitySystem/Enemy/Abilities/GA_MeleeAttack] ([2] browsable assets)...
+[2026.12.01-03.12.03:721][717]OBJ SavePackage: Finished generating thumbnails for package [/Game/Blueprints/AbilitySystem/Enemy/Abilities/GA_MeleeAttack]
+[2026.12.01-03.12.03:729][717]LogSavePackage: Moving output files for package: /Game/Blueprints/AbilitySystem/Enemy/Abilities/GA_MeleeAttack
+[2026.12.01-03.12.03:730][717]LogSavePackage: Moving '../../../../../../Users/psalm/UnrealProjects/Aura_Copy_test/Saved/GA_MeleeAttackBE5A0B2440A758A515B510A481BFF763.tmp' to '../../../../../../Users/psalm/UnrealProjects/Aura_Copy_test/Content/Blueprints/AbilitySystem/Enemy/Abilities/GA_MeleeAttack.uasset'
+[2026.12.01-03.12.03:738][717]LogFileHelpers: InternalPromptForCheckoutAndSave took 66.815 ms (total: 2.83 sec)
+[2026.12.01-03.12.03:787][717]LogContentValidation: Display: Starting to validate 1 assets
+[2026.12.01-03.12.03:787][717]LogContentValidation: Enabled validators:
+[2026.12.01-03.12.03:787][717]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.01-03.12.03:787][717]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.01-03.12.03:787][717]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.01-03.12.03:787][717]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.01-03.12.03:787][717]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.01-03.12.03:787][717]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.01-03.12.03:787][717]AssetCheck: /Game/Blueprints/AbilitySystem/Enemy/Abilities/GA_MeleeAttack Validating asset
+[2026.12.01-03.12.59:595][371]LogAssetEditorSubsystem: Opening Asset editor for Blueprint /Game/Blueprints/AbilitySystem/GameplayCueNotifies/GC_MeleeImpact.GC_MeleeImpact
+[2026.12.01-03.12.59:595][371]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_23
+[2026.12.01-03.13.06:189][132]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 2019.630371
+[2026.12.01-03.13.06:330][149]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.01-03.13.06:330][149]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 2019.763428, Update Interval: 339.429291
+[2026.12.01-03.15.45:191][962]LogUObjectHash: Compacting FUObjectHashTables data took   1.04ms
+[2026.12.01-03.15.45:196][962]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.01-03.15.45:243][962]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Blueprints/Character/TestAI_Characters/Cartoon_UndeadGoblin2/BP_UndeadGoblin] ([2] browsable assets)...
+[2026.12.01-03.15.45:299][962]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/Blueprints/Character/TestAI_Characters/Cartoon_UndeadGoblin2/BP_UndeadGoblin.BP_UndeadGoblin]
+[2026.12.01-03.15.45:299][962]OBJ SavePackage: Finished generating thumbnails for package [/Game/Blueprints/Character/TestAI_Characters/Cartoon_UndeadGoblin2/BP_UndeadGoblin]
+[2026.12.01-03.15.45:325][962]LogSavePackage: Moving output files for package: /Game/Blueprints/Character/TestAI_Characters/Cartoon_UndeadGoblin2/BP_UndeadGoblin
+[2026.12.01-03.15.45:325][962]LogSavePackage: Moving '../../../../../../Users/psalm/UnrealProjects/Aura_Copy_test/Saved/BP_UndeadGoblin55D63CA54EE27C8091CC378968045AB2.tmp' to '../../../../../../Users/psalm/UnrealProjects/Aura_Copy_test/Content/Blueprints/Character/TestAI_Characters/Cartoon_UndeadGoblin2/BP_UndeadGoblin.uasset'
+[2026.12.01-03.15.45:326][962]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Blueprints/AbilitySystem/Enemy/Abilities/GoblinSpear/SpinAttack/GA_SpinAttack] ([2] browsable assets)...
+[2026.12.01-03.15.45:327][962]OBJ SavePackage: Finished generating thumbnails for package [/Game/Blueprints/AbilitySystem/Enemy/Abilities/GoblinSpear/SpinAttack/GA_SpinAttack]
+[2026.12.01-03.15.45:329][962]LogSavePackage: Moving output files for package: /Game/Blueprints/AbilitySystem/Enemy/Abilities/GoblinSpear/SpinAttack/GA_SpinAttack
+[2026.12.01-03.15.45:330][962]LogSavePackage: Moving '../../../../../../Users/psalm/UnrealProjects/Aura_Copy_test/Saved/GA_SpinAttack38FC1A4E4F17664A2A4735AC519E2E62.tmp' to '../../../../../../Users/psalm/UnrealProjects/Aura_Copy_test/Content/Blueprints/AbilitySystem/Enemy/Abilities/GoblinSpear/SpinAttack/GA_SpinAttack.uasset'
+[2026.12.01-03.15.45:336][962]LogFileHelpers: InternalPromptForCheckoutAndSave took 139.405 ms (total: 2.97 sec)
+[2026.12.01-03.15.45:392][962]LogContentValidation: Display: Starting to validate 2 assets
+[2026.12.01-03.15.45:392][962]LogContentValidation: Enabled validators:
+[2026.12.01-03.15.45:392][962]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.01-03.15.45:392][962]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.01-03.15.45:392][962]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.01-03.15.45:392][962]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.01-03.15.45:392][962]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.01-03.15.45:392][962]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.01-03.15.45:392][962]AssetCheck: /Game/Blueprints/Character/TestAI_Characters/Cartoon_UndeadGoblin2/BP_UndeadGoblin Validating asset
+[2026.12.01-03.15.45:392][962]AssetCheck: /Game/Blueprints/AbilitySystem/Enemy/Abilities/GoblinSpear/SpinAttack/GA_SpinAttack Validating asset
+[2026.12.01-03.16.29:036][992]LogUObjectHash: Compacting FUObjectHashTables data took   0.46ms
+[2026.12.01-03.16.29:042][992]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.01-03.16.29:090][992]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Blueprints/Character/TestAI_Characters/Cartoon_UndeadGoblin2/BP_UndeadGoblin] ([2] browsable assets)...
+[2026.12.01-03.16.29:115][992]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/Blueprints/Character/TestAI_Characters/Cartoon_UndeadGoblin2/BP_UndeadGoblin.BP_UndeadGoblin]
+[2026.12.01-03.16.29:115][992]OBJ SavePackage: Finished generating thumbnails for package [/Game/Blueprints/Character/TestAI_Characters/Cartoon_UndeadGoblin2/BP_UndeadGoblin]
+[2026.12.01-03.16.29:142][992]LogSavePackage: Moving output files for package: /Game/Blueprints/Character/TestAI_Characters/Cartoon_UndeadGoblin2/BP_UndeadGoblin
+[2026.12.01-03.16.29:143][992]LogSavePackage: Moving '../../../../../../Users/psalm/UnrealProjects/Aura_Copy_test/Saved/BP_UndeadGoblin33AD7D224BA974845AE313BB2A540A38.tmp' to '../../../../../../Users/psalm/UnrealProjects/Aura_Copy_test/Content/Blueprints/Character/TestAI_Characters/Cartoon_UndeadGoblin2/BP_UndeadGoblin.uasset'
+[2026.12.01-03.16.29:150][992]LogFileHelpers: InternalPromptForCheckoutAndSave took 109.000 ms (total: 3.08 sec)
+[2026.12.01-03.16.29:205][992]LogContentValidation: Display: Starting to validate 1 assets
+[2026.12.01-03.16.29:205][992]LogContentValidation: Enabled validators:
+[2026.12.01-03.16.29:206][992]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.01-03.16.29:206][992]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.01-03.16.29:206][992]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.01-03.16.29:206][992]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.01-03.16.29:206][992]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.01-03.16.29:206][992]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.01-03.16.29:206][992]AssetCheck: /Game/Blueprints/Character/TestAI_Characters/Cartoon_UndeadGoblin2/BP_UndeadGoblin Validating asset
+[2026.12.01-03.16.31:890][308]LogUObjectHash: Compacting FUObjectHashTables data took   0.45ms
+[2026.12.01-03.17.12:922][ 78]LogUObjectHash: Compacting FUObjectHashTables data took   0.45ms
+[2026.12.01-03.17.12:928][ 78]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.01-03.17.12:986][ 78]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Blueprints/AbilitySystem/Enemy/Abilities/GoblinSpear/SpinAttack/GA_SpinAttack] ([2] browsable assets)...
+[2026.12.01-03.17.12:986][ 78]OBJ SavePackage: Finished generating thumbnails for package [/Game/Blueprints/AbilitySystem/Enemy/Abilities/GoblinSpear/SpinAttack/GA_SpinAttack]
+[2026.12.01-03.17.12:989][ 78]LogSavePackage: Moving output files for package: /Game/Blueprints/AbilitySystem/Enemy/Abilities/GoblinSpear/SpinAttack/GA_SpinAttack
+[2026.12.01-03.17.12:990][ 78]LogSavePackage: Moving '../../../../../../Users/psalm/UnrealProjects/Aura_Copy_test/Saved/GA_SpinAttack461D070B484076459578C5803AF52D9F.tmp' to '../../../../../../Users/psalm/UnrealProjects/Aura_Copy_test/Content/Blueprints/AbilitySystem/Enemy/Abilities/GoblinSpear/SpinAttack/GA_SpinAttack.uasset'
+[2026.12.01-03.17.12:995][ 78]LogFileHelpers: InternalPromptForCheckoutAndSave took 67.997 ms (total: 3.15 sec)
+[2026.12.01-03.17.13:052][ 78]LogContentValidation: Display: Starting to validate 1 assets
+[2026.12.01-03.17.13:052][ 78]LogContentValidation: Enabled validators:
+[2026.12.01-03.17.13:053][ 78]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.01-03.17.13:053][ 78]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.01-03.17.13:053][ 78]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.01-03.17.13:053][ 78]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.01-03.17.13:053][ 78]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.01-03.17.13:053][ 78]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.01-03.17.13:053][ 78]AssetCheck: /Game/Blueprints/AbilitySystem/Enemy/Abilities/GoblinSpear/SpinAttack/GA_SpinAttack Validating asset
+[2026.12.01-03.17.14:081][190]LogUObjectHash: Compacting FUObjectHashTables data took   0.88ms
+[2026.12.01-03.17.15:146][301]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.01-03.17.15:159][301]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.12.01-03.17.15:159][301]LogPlayLevel: Creating play world package: /Game/Maps/UEDPIE_0_StartupMap
+[2026.12.01-03.17.15:172][301]LogPlayLevel: PIE: StaticDuplicateObject took: (0.012936s)
+[2026.12.01-03.17.15:172][301]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Maps/StartupMap.StartupMap to /Game/Maps/UEDPIE_0_StartupMap.StartupMap (0.013084s)
+[2026.12.01-03.17.15:190][301]LogUObjectHash: Compacting FUObjectHashTables data took   0.83ms
+[2026.12.01-03.17.15:198][301]LogChaosDD: Creating Chaos Debug Draw Scene for world StartupMap
+[2026.12.01-03.17.15:200][301]LogPlayLevel: PIE: World Init took: (0.001264s)
+[2026.12.01-03.17.15:200][301]LogAudio: Display: Creating Audio Device:                 Id: 19, Scope: Unique, Realtime: True
+[2026.12.01-03.17.15:200][301]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.01-03.17.15:200][301]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.01-03.17.15:200][301]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.01-03.17.15:200][301]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.01-03.17.15:201][301]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.01-03.17.15:201][301]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.01-03.17.15:201][301]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.01-03.17.15:201][301]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.01-03.17.15:201][301]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.01-03.17.15:201][301]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.01-03.17.15:201][301]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.01-03.17.15:203][301]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.12.01-03.17.15:218][301]LogAudioMixer: Display: Using Audio Hardware Device Speakers (USB PnP Audio Device)
+[2026.12.01-03.17.15:218][301]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.01-03.17.15:218][301]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.01-03.17.15:218][301]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.01-03.17.15:219][301]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=19
+[2026.12.01-03.17.15:219][301]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=19
+[2026.12.01-03.17.15:220][301]LogInit: FAudioDevice initialized with ID 19.
+[2026.12.01-03.17.15:220][301]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=19
+[2026.12.01-03.17.15:220][301]LogAudio: Display: Audio Device (ID: 19) registered with world 'StartupMap'.
+[2026.12.01-03.17.15:220][301]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=19
+[2026.12.01-03.17.15:220][301]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 19
+[2026.12.01-03.17.15:222][301]LogLoad: Game class is 'BP_AuraGameMode_C'
+[2026.12.01-03.17.15:227][301]LogWorld: Bringing World /Game/Maps/UEDPIE_0_StartupMap.StartupMap up for play (max tick rate 0) at 2026.11.30-19.17.15
+[2026.12.01-03.17.15:233][301]LogWorld: Bringing up level for play took: 0.011155
+[2026.12.01-03.17.15:234][301]LogOnline: OSS: Created online subsystem instance for: :Context_42
+[2026.12.01-03.17.15:237][301]AnimBlueprintLog: Warning: SLOTNODE: 'DefaultSlot' in animation instance class ABP_BattleMage_C already exists. Remove duplicates from the animation graph for this class.
+[2026.12.01-03.17.15:242][301]LogTemp: Warning: BP_BattleMage_C_0 | ResonantBarrier: 0.00 | MaxResonantBarrier: 100.00
+[2026.12.01-03.17.15:244][301]LogBlueprintUserMessages: [BP_AuraGameMode_C_0] Starting game
+[2026.12.01-03.17.15:244][301]LogScript: Warning: Script Msg: No world was found for object (/Game/Blueprints/AbilitySystem/Data/ProgressionSelection/DA_ProgressionSelections.DA_ProgressionSelections) passed in to UEngine::GetWorldFromContextObject().
+[2026.12.01-03.17.15:245][301]LogScript: Warning: Script Msg called by: BP_AuraGameMode_C /Game/Maps/UEDPIE_0_StartupMap.StartupMap:PersistentLevel.BP_AuraGameMode_C_0
+[2026.12.01-03.17.15:245][301]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.01-03.17.15:245][301]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently_IncludingInitialMouseDown -> CaptureDuringMouseDown
+[2026.12.01-03.17.15:246][301]PIE: Server logged in
+[2026.12.01-03.17.15:246][301]PIE: Play in editor total start time 0.089 seconds.
+[2026.12.01-03.17.15:249][301]LogViewport: Display: Viewport MouseCaptureMode Changed, CaptureDuringMouseDown -> NoCapture
+[2026.12.01-03.17.16:130][403]LogTemp: Completed selection [Progression.Selection.StartingSpell] with reward [Abilities.Lightning.LightningBolt].
+[2026.12.01-03.17.16:130][403]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CaptureDuringMouseDown
+[2026.12.01-03.17.19:398][795]LogBlueprintUserMessages: [GA_SpinAttack_C_0] Spin Attack Activated
+[2026.12.01-03.17.19:399][795]LogTemp: Warning: Foresight crit: Source=BP_UndeadGoblin_C_1 Eligible=false Natural=7.0 Bonus=0.0 Final=7.0 Critical=false
+[2026.12.01-03.17.20:392][914]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.12.01-03.17.21:218][ 13]LogBlueprintUserMessages: [GA_SpinAttack_C_1] Spin Attack Activated
+[2026.12.01-03.17.21:218][ 13]LogTemp: Warning: Foresight crit: Source=BP_UndeadGoblin_C_1 Eligible=false Natural=7.0 Bonus=0.0 Final=7.0 Critical=false
+[2026.12.01-03.17.21:268][ 19]LogBlueprintUserMessages: [GA_ChargeAttack_C_0] Activating Charge Attack
+[2026.12.01-03.17.21:501][ 47]LogTemp: Warning: Foresight crit: Source=BP_UndeadGoblin_C_1 Eligible=false Natural=7.0 Bonus=0.0 Final=7.0 Critical=false
+[2026.12.01-03.17.21:593][ 58]LogGameplayEffects: Warning: GetGameplayEffectMagnitude called with invalid Handle: 141
+[2026.12.01-03.17.21:593][ 58]LogGameplayEffects: Warning: GetGameplayEffectMagnitude called with invalid Handle: 145
+[2026.12.01-03.17.22:209][132]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.12.01-03.17.22:493][166]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.12.01-03.17.23:346][261]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.01-03.17.23:346][261]LogWorld: BeginTearingDown for /Game/Maps/UEDPIE_0_StartupMap
+[2026.12.01-03.17.23:347][261]LogWorld: UWorld::CleanupWorld for StartupMap, bSessionEnded=true, bCleanupResources=true
+[2026.12.01-03.17.23:349][261]LogBlueprintUserMessages: [GA_ChargeAttack_C_0] CHARGE CANCELLED
+[2026.12.01-03.17.23:349][261]LogGameplayEffects: Warning: GetGameplayEffectMagnitude called with invalid Handle: 141
+[2026.12.01-03.17.23:349][261]LogGameplayEffects: Warning: GetGameplayEffectMagnitude called with invalid Handle: 145
+[2026.12.01-03.17.23:349][261]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.01-03.17.23:353][261]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.01-03.17.23:353][261]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.17.23:353][261]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.17.23:353][261]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.17.23:353][261]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.17.23:353][261]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.17.23:353][261]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.17.23:353][261]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.17.23:353][261]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.17.23:353][261]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.17.23:353][261]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.17.23:353][261]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.17.23:353][261]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.17.23:353][261]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.17.23:354][261]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.17.23:354][261]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.17.23:354][261]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.17.23:354][261]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.17.23:354][261]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.17.23:354][261]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.17.23:354][261]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.17.23:360][261]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.01-03.17.23:378][261]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2026.12.01-03.17.23:378][261]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 19
+[2026.12.01-03.17.23:378][261]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=19
+[2026.12.01-03.17.23:380][261]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=19
+[2026.12.01-03.17.23:387][261]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.01-03.17.23:391][261]LogUObjectHash: Compacting FUObjectHashTables data took   0.86ms
+[2026.12.01-03.17.23:422][262]LogPlayLevel: Display: Destroying online subsystem :Context_42
+[2026.12.01-03.17.50:128][318]LogUObjectHash: Compacting FUObjectHashTables data took   0.80ms
+[2026.12.01-03.17.50:133][318]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.01-03.17.50:169][318]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Blueprints/Character/TestAI_Characters/Cartoon_UndeadGoblin2/BP_UndeadGoblin] ([2] browsable assets)...
+[2026.12.01-03.17.50:197][318]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/Blueprints/Character/TestAI_Characters/Cartoon_UndeadGoblin2/BP_UndeadGoblin.BP_UndeadGoblin]
+[2026.12.01-03.17.50:197][318]OBJ SavePackage: Finished generating thumbnails for package [/Game/Blueprints/Character/TestAI_Characters/Cartoon_UndeadGoblin2/BP_UndeadGoblin]
+[2026.12.01-03.17.50:223][318]LogSavePackage: Moving output files for package: /Game/Blueprints/Character/TestAI_Characters/Cartoon_UndeadGoblin2/BP_UndeadGoblin
+[2026.12.01-03.17.50:223][318]LogSavePackage: Moving '../../../../../../Users/psalm/UnrealProjects/Aura_Copy_test/Saved/BP_UndeadGoblinE2B795F24606D3AC120F3189165020F2.tmp' to '../../../../../../Users/psalm/UnrealProjects/Aura_Copy_test/Content/Blueprints/Character/TestAI_Characters/Cartoon_UndeadGoblin2/BP_UndeadGoblin.uasset'
+[2026.12.01-03.17.50:229][318]LogFileHelpers: InternalPromptForCheckoutAndSave took 96.492 ms (total: 3.25 sec)
+[2026.12.01-03.17.50:267][318]LogContentValidation: Display: Starting to validate 1 assets
+[2026.12.01-03.17.50:267][318]LogContentValidation: Enabled validators:
+[2026.12.01-03.17.50:267][318]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.01-03.17.50:267][318]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.01-03.17.50:267][318]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.01-03.17.50:267][318]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.01-03.17.50:267][318]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.01-03.17.50:267][318]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.01-03.17.50:267][318]AssetCheck: /Game/Blueprints/Character/TestAI_Characters/Cartoon_UndeadGoblin2/BP_UndeadGoblin Validating asset
+[2026.12.01-03.17.53:420][688]LogUObjectHash: Compacting FUObjectHashTables data took   0.45ms
+[2026.12.01-03.17.55:039][863]LogUObjectHash: Compacting FUObjectHashTables data took   0.89ms
+[2026.12.01-03.17.56:402][998]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.01-03.17.56:415][998]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.12.01-03.17.56:415][998]LogPlayLevel: Creating play world package: /Game/Maps/UEDPIE_0_StartupMap
+[2026.12.01-03.17.56:429][998]LogPlayLevel: PIE: StaticDuplicateObject took: (0.013198s)
+[2026.12.01-03.17.56:429][998]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Maps/StartupMap.StartupMap to /Game/Maps/UEDPIE_0_StartupMap.StartupMap (0.013363s)
+[2026.12.01-03.17.56:449][998]LogUObjectHash: Compacting FUObjectHashTables data took   0.86ms
+[2026.12.01-03.17.56:454][998]LogChaosDD: Creating Chaos Debug Draw Scene for world StartupMap
+[2026.12.01-03.17.56:455][998]LogPlayLevel: PIE: World Init took: (0.001402s)
+[2026.12.01-03.17.56:456][998]LogAudio: Display: Creating Audio Device:                 Id: 20, Scope: Unique, Realtime: True
+[2026.12.01-03.17.56:456][998]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.01-03.17.56:456][998]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.01-03.17.56:456][998]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.01-03.17.56:456][998]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.01-03.17.56:456][998]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.01-03.17.56:456][998]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.01-03.17.56:456][998]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.01-03.17.56:457][998]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.01-03.17.56:457][998]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.01-03.17.56:457][998]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.01-03.17.56:457][998]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.01-03.17.56:458][998]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.12.01-03.17.56:474][998]LogAudioMixer: Display: Using Audio Hardware Device Speakers (USB PnP Audio Device)
+[2026.12.01-03.17.56:474][998]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.01-03.17.56:474][998]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.01-03.17.56:474][998]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.01-03.17.56:475][998]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=20
+[2026.12.01-03.17.56:475][998]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=20
+[2026.12.01-03.17.56:477][998]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=20
+[2026.12.01-03.17.56:477][998]LogInit: FAudioDevice initialized with ID 20.
+[2026.12.01-03.17.56:477][998]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=20
+[2026.12.01-03.17.56:477][998]LogAudio: Display: Audio Device (ID: 20) registered with world 'StartupMap'.
+[2026.12.01-03.17.56:477][998]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 20
+[2026.12.01-03.17.56:479][998]LogLoad: Game class is 'BP_AuraGameMode_C'
+[2026.12.01-03.17.56:485][998]LogWorld: Bringing World /Game/Maps/UEDPIE_0_StartupMap.StartupMap up for play (max tick rate 0) at 2026.11.30-19.17.56
+[2026.12.01-03.17.56:491][998]LogWorld: Bringing up level for play took: 0.012122
+[2026.12.01-03.17.56:494][998]LogOnline: OSS: Created online subsystem instance for: :Context_43
+[2026.12.01-03.17.56:496][998]AnimBlueprintLog: Warning: SLOTNODE: 'DefaultSlot' in animation instance class ABP_BattleMage_C already exists. Remove duplicates from the animation graph for this class.
+[2026.12.01-03.17.56:503][998]LogTemp: Warning: BP_BattleMage_C_0 | ResonantBarrier: 0.00 | MaxResonantBarrier: 100.00
+[2026.12.01-03.17.56:506][998]LogBlueprintUserMessages: [BP_AuraGameMode_C_0] Starting game
+[2026.12.01-03.17.56:506][998]LogScript: Warning: Script Msg: No world was found for object (/Game/Blueprints/AbilitySystem/Data/ProgressionSelection/DA_ProgressionSelections.DA_ProgressionSelections) passed in to UEngine::GetWorldFromContextObject().
+[2026.12.01-03.17.56:506][998]LogScript: Warning: Script Msg called by: BP_AuraGameMode_C /Game/Maps/UEDPIE_0_StartupMap.StartupMap:PersistentLevel.BP_AuraGameMode_C_0
+[2026.12.01-03.17.56:507][998]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.01-03.17.56:508][998]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently_IncludingInitialMouseDown -> CaptureDuringMouseDown
+[2026.12.01-03.17.56:508][998]PIE: Server logged in
+[2026.12.01-03.17.56:510][998]PIE: Play in editor total start time 0.097 seconds.
+[2026.12.01-03.17.56:514][998]LogViewport: Display: Viewport MouseCaptureMode Changed, CaptureDuringMouseDown -> NoCapture
+[2026.12.01-03.17.57:105][ 64]LogTemp: Completed selection [Progression.Selection.StartingSpell] with reward [Abilities.Lightning.LightningBolt].
+[2026.12.01-03.17.57:105][ 64]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CaptureDuringMouseDown
+[2026.12.01-03.18.00:610][484]LogBlueprintUserMessages: [BP_UndeadGoblin_C_1] Contact Point: X=0.000 Y=0.000 Z=0.000
+[2026.12.01-03.18.00:626][486]LogBlueprintUserMessages: [BP_UndeadGoblin_C_1] Contact Point: X=0.000 Y=0.000 Z=0.000
+[2026.12.01-03.18.00:626][486]LogBlueprintUserMessages: [GA_SpinAttack_C_0] Spin Attack Activated
+[2026.12.01-03.18.00:626][486]LogTemp: Warning: Foresight crit: Source=BP_UndeadGoblin_C_1 Eligible=false Natural=7.0 Bonus=0.0 Final=7.0 Critical=false
+[2026.12.01-03.18.01:618][605]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.12.01-03.18.02:515][708]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.01-03.18.02:515][708]LogWorld: BeginTearingDown for /Game/Maps/UEDPIE_0_StartupMap
+[2026.12.01-03.18.02:516][708]LogWorld: UWorld::CleanupWorld for StartupMap, bSessionEnded=true, bCleanupResources=true
+[2026.12.01-03.18.02:518][708]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.01-03.18.02:521][708]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.01-03.18.02:521][708]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.18.02:521][708]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.18.02:521][708]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.18.02:521][708]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.18.02:521][708]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.18.02:521][708]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.18.02:521][708]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.18.02:522][708]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.18.02:522][708]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.18.02:522][708]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.18.02:522][708]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.18.02:522][708]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.18.02:522][708]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.18.02:522][708]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.18.02:522][708]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.18.02:522][708]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.18.02:522][708]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.18.02:522][708]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.18.02:522][708]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.18.02:522][708]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.18.02:530][708]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.01-03.18.02:547][708]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2026.12.01-03.18.02:547][708]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 20
+[2026.12.01-03.18.02:547][708]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=20
+[2026.12.01-03.18.02:549][708]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=20
+[2026.12.01-03.18.02:555][708]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.01-03.18.02:559][708]LogUObjectHash: Compacting FUObjectHashTables data took   0.92ms
+[2026.12.01-03.18.02:589][709]LogPlayLevel: Display: Destroying online subsystem :Context_43
+[2026.12.01-03.18.15:070][166]LogUObjectHash: Compacting FUObjectHashTables data took   0.80ms
+[2026.12.01-03.18.15:076][166]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.01-03.18.15:134][166]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Blueprints/Character/TestAI_Characters/Cartoon_UndeadGoblin2/BP_UndeadGoblin] ([2] browsable assets)...
+[2026.12.01-03.18.15:190][166]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/Blueprints/Character/TestAI_Characters/Cartoon_UndeadGoblin2/BP_UndeadGoblin.BP_UndeadGoblin]
+[2026.12.01-03.18.15:190][166]OBJ SavePackage: Finished generating thumbnails for package [/Game/Blueprints/Character/TestAI_Characters/Cartoon_UndeadGoblin2/BP_UndeadGoblin]
+[2026.12.01-03.18.15:216][166]LogSavePackage: Moving output files for package: /Game/Blueprints/Character/TestAI_Characters/Cartoon_UndeadGoblin2/BP_UndeadGoblin
+[2026.12.01-03.18.15:217][166]LogSavePackage: Moving '../../../../../../Users/psalm/UnrealProjects/Aura_Copy_test/Saved/BP_UndeadGoblinB68305F642F22F3B975E48AC06FEA277.tmp' to '../../../../../../Users/psalm/UnrealProjects/Aura_Copy_test/Content/Blueprints/Character/TestAI_Characters/Cartoon_UndeadGoblin2/BP_UndeadGoblin.uasset'
+[2026.12.01-03.18.15:225][166]LogFileHelpers: InternalPromptForCheckoutAndSave took 149.275 ms (total: 3.39 sec)
+[2026.12.01-03.18.15:264][166]LogContentValidation: Display: Starting to validate 1 assets
+[2026.12.01-03.18.15:265][166]LogContentValidation: Enabled validators:
+[2026.12.01-03.18.15:265][166]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.01-03.18.15:265][166]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.01-03.18.15:265][166]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.01-03.18.15:265][166]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.01-03.18.15:265][166]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.01-03.18.15:265][166]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.01-03.18.15:265][166]AssetCheck: /Game/Blueprints/Character/TestAI_Characters/Cartoon_UndeadGoblin2/BP_UndeadGoblin Validating asset
+[2026.12.01-03.18.16:246][273]LogUObjectHash: Compacting FUObjectHashTables data took   0.86ms
+[2026.12.01-03.18.17:351][381]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.01-03.18.17:363][381]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.12.01-03.18.17:363][381]LogPlayLevel: Creating play world package: /Game/Maps/UEDPIE_0_StartupMap
+[2026.12.01-03.18.17:375][381]LogPlayLevel: PIE: StaticDuplicateObject took: (0.012427s)
+[2026.12.01-03.18.17:375][381]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Maps/StartupMap.StartupMap to /Game/Maps/UEDPIE_0_StartupMap.StartupMap (0.012585s)
+[2026.12.01-03.18.17:393][381]LogUObjectHash: Compacting FUObjectHashTables data took   0.83ms
+[2026.12.01-03.18.17:398][381]LogChaosDD: Creating Chaos Debug Draw Scene for world StartupMap
+[2026.12.01-03.18.17:400][381]LogPlayLevel: PIE: World Init took: (0.001153s)
+[2026.12.01-03.18.17:400][381]LogAudio: Display: Creating Audio Device:                 Id: 21, Scope: Unique, Realtime: True
+[2026.12.01-03.18.17:400][381]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.01-03.18.17:400][381]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.01-03.18.17:400][381]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.01-03.18.17:401][381]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.01-03.18.17:401][381]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.01-03.18.17:401][381]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.01-03.18.17:401][381]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.01-03.18.17:401][381]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.01-03.18.17:401][381]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.01-03.18.17:401][381]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.01-03.18.17:401][381]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.01-03.18.17:402][381]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.12.01-03.18.17:417][381]LogAudioMixer: Display: Using Audio Hardware Device Speakers (USB PnP Audio Device)
+[2026.12.01-03.18.17:417][381]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.01-03.18.17:417][381]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.01-03.18.17:417][381]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.01-03.18.17:418][381]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=21
+[2026.12.01-03.18.17:418][381]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=21
+[2026.12.01-03.18.17:420][381]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=21
+[2026.12.01-03.18.17:420][381]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=21
+[2026.12.01-03.18.17:420][381]LogInit: FAudioDevice initialized with ID 21.
+[2026.12.01-03.18.17:420][381]LogAudio: Display: Audio Device (ID: 21) registered with world 'StartupMap'.
+[2026.12.01-03.18.17:420][381]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 21
+[2026.12.01-03.18.17:422][381]LogLoad: Game class is 'BP_AuraGameMode_C'
+[2026.12.01-03.18.17:427][381]LogWorld: Bringing World /Game/Maps/UEDPIE_0_StartupMap.StartupMap up for play (max tick rate 0) at 2026.11.30-19.18.17
+[2026.12.01-03.18.17:433][381]LogWorld: Bringing up level for play took: 0.010846
+[2026.12.01-03.18.17:435][381]LogOnline: OSS: Created online subsystem instance for: :Context_44
+[2026.12.01-03.18.17:436][381]AnimBlueprintLog: Warning: SLOTNODE: 'DefaultSlot' in animation instance class ABP_BattleMage_C already exists. Remove duplicates from the animation graph for this class.
+[2026.12.01-03.18.17:442][381]LogTemp: Warning: BP_BattleMage_C_0 | ResonantBarrier: 0.00 | MaxResonantBarrier: 100.00
+[2026.12.01-03.18.17:444][381]LogBlueprintUserMessages: [BP_AuraGameMode_C_0] Starting game
+[2026.12.01-03.18.17:444][381]LogScript: Warning: Script Msg: No world was found for object (/Game/Blueprints/AbilitySystem/Data/ProgressionSelection/DA_ProgressionSelections.DA_ProgressionSelections) passed in to UEngine::GetWorldFromContextObject().
+[2026.12.01-03.18.17:444][381]LogScript: Warning: Script Msg called by: BP_AuraGameMode_C /Game/Maps/UEDPIE_0_StartupMap.StartupMap:PersistentLevel.BP_AuraGameMode_C_0
+[2026.12.01-03.18.17:445][381]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.01-03.18.17:445][381]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently_IncludingInitialMouseDown -> CaptureDuringMouseDown
+[2026.12.01-03.18.17:446][381]PIE: Server logged in
+[2026.12.01-03.18.17:446][381]PIE: Play in editor total start time 0.086 seconds.
+[2026.12.01-03.18.17:449][381]LogViewport: Display: Viewport MouseCaptureMode Changed, CaptureDuringMouseDown -> NoCapture
+[2026.12.01-03.18.18:085][453]LogTemp: Completed selection [Progression.Selection.StartingSpell] with reward [Abilities.Lightning.LightningBolt].
+[2026.12.01-03.18.18:085][453]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CaptureDuringMouseDown
+[2026.12.01-03.18.20:705][767]LogBlueprintUserMessages: [BP_UndeadGoblin_C_1] Contact Point: X=0.000 Y=0.000 Z=0.000
+[2026.12.01-03.18.20:730][770]LogBlueprintUserMessages: [BP_UndeadGoblin_C_1] Contact Point: X=0.000 Y=0.000 Z=0.000
+[2026.12.01-03.18.20:730][770]LogBlueprintUserMessages: [GA_SpinAttack_C_0] Spin Attack Activated
+[2026.12.01-03.18.20:730][770]LogTemp: Warning: Foresight crit: Source=BP_UndeadGoblin_C_1 Eligible=false Natural=7.0 Bonus=0.0 Final=7.0 Critical=false
+[2026.12.01-03.18.21:722][889]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.12.01-03.18.22:734][  4]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.01-03.18.22:734][  4]LogWorld: BeginTearingDown for /Game/Maps/UEDPIE_0_StartupMap
+[2026.12.01-03.18.22:735][  4]LogWorld: UWorld::CleanupWorld for StartupMap, bSessionEnded=true, bCleanupResources=true
+[2026.12.01-03.18.22:737][  4]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.01-03.18.22:740][  4]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.01-03.18.22:740][  4]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.18.22:741][  4]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.18.22:741][  4]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.18.22:741][  4]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.18.22:741][  4]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.18.22:741][  4]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.18.22:741][  4]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.18.22:741][  4]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.18.22:741][  4]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.18.22:741][  4]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.18.22:741][  4]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.18.22:741][  4]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.18.22:741][  4]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.18.22:741][  4]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.18.22:741][  4]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.18.22:741][  4]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.18.22:741][  4]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.18.22:741][  4]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.18.22:742][  4]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.18.22:742][  4]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.18.22:748][  4]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.01-03.18.22:766][  4]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2026.12.01-03.18.22:766][  4]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 21
+[2026.12.01-03.18.22:766][  4]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=21
+[2026.12.01-03.18.22:768][  4]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=21
+[2026.12.01-03.18.22:774][  4]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.01-03.18.22:778][  4]LogUObjectHash: Compacting FUObjectHashTables data took   0.87ms
+[2026.12.01-03.18.22:811][  5]LogPlayLevel: Display: Destroying online subsystem :Context_44
+[2026.12.01-03.18.51:800][406]LogUObjectHash: Compacting FUObjectHashTables data took   0.80ms
+[2026.12.01-03.18.51:805][406]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.01-03.18.51:864][406]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Blueprints/Character/TestAI_Characters/Cartoon_UndeadGoblin2/BP_UndeadGoblin] ([2] browsable assets)...
+[2026.12.01-03.18.51:920][406]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/Blueprints/Character/TestAI_Characters/Cartoon_UndeadGoblin2/BP_UndeadGoblin.BP_UndeadGoblin]
+[2026.12.01-03.18.51:920][406]OBJ SavePackage: Finished generating thumbnails for package [/Game/Blueprints/Character/TestAI_Characters/Cartoon_UndeadGoblin2/BP_UndeadGoblin]
+[2026.12.01-03.18.51:946][406]LogSavePackage: Moving output files for package: /Game/Blueprints/Character/TestAI_Characters/Cartoon_UndeadGoblin2/BP_UndeadGoblin
+[2026.12.01-03.18.51:946][406]LogSavePackage: Moving '../../../../../../Users/psalm/UnrealProjects/Aura_Copy_test/Saved/BP_UndeadGoblin31092EB04C1074F09E89B396A3917864.tmp' to '../../../../../../Users/psalm/UnrealProjects/Aura_Copy_test/Content/Blueprints/Character/TestAI_Characters/Cartoon_UndeadGoblin2/BP_UndeadGoblin.uasset'
+[2026.12.01-03.18.51:953][406]LogFileHelpers: InternalPromptForCheckoutAndSave took 147.447 ms (total: 3.54 sec)
+[2026.12.01-03.18.52:014][406]LogContentValidation: Display: Starting to validate 1 assets
+[2026.12.01-03.18.52:014][406]LogContentValidation: Enabled validators:
+[2026.12.01-03.18.52:014][406]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.01-03.18.52:014][406]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.01-03.18.52:014][406]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.01-03.18.52:015][406]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.01-03.18.52:015][406]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.01-03.18.52:015][406]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.01-03.18.52:015][406]AssetCheck: /Game/Blueprints/Character/TestAI_Characters/Cartoon_UndeadGoblin2/BP_UndeadGoblin Validating asset
+[2026.12.01-03.18.52:692][476]LogUObjectHash: Compacting FUObjectHashTables data took   0.86ms
+[2026.12.01-03.18.53:690][571]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.01-03.18.53:702][571]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.12.01-03.18.53:703][571]LogPlayLevel: Creating play world package: /Game/Maps/UEDPIE_0_StartupMap
+[2026.12.01-03.18.53:715][571]LogPlayLevel: PIE: StaticDuplicateObject took: (0.012277s)
+[2026.12.01-03.18.53:716][571]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Maps/StartupMap.StartupMap to /Game/Maps/UEDPIE_0_StartupMap.StartupMap (0.012564s)
+[2026.12.01-03.18.53:734][571]LogUObjectHash: Compacting FUObjectHashTables data took   0.84ms
+[2026.12.01-03.18.53:740][571]LogChaosDD: Creating Chaos Debug Draw Scene for world StartupMap
+[2026.12.01-03.18.53:741][571]LogPlayLevel: PIE: World Init took: (0.001171s)
+[2026.12.01-03.18.53:742][571]LogAudio: Display: Creating Audio Device:                 Id: 22, Scope: Unique, Realtime: True
+[2026.12.01-03.18.53:742][571]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.01-03.18.53:742][571]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.01-03.18.53:742][571]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.01-03.18.53:742][571]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.01-03.18.53:742][571]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.01-03.18.53:742][571]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.01-03.18.53:742][571]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.01-03.18.53:742][571]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.01-03.18.53:742][571]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.01-03.18.53:742][571]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.01-03.18.53:742][571]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.01-03.18.53:744][571]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.12.01-03.18.53:759][571]LogAudioMixer: Display: Using Audio Hardware Device Speakers (USB PnP Audio Device)
+[2026.12.01-03.18.53:759][571]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.01-03.18.53:759][571]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.01-03.18.53:759][571]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.01-03.18.53:760][571]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=22
+[2026.12.01-03.18.53:760][571]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=22
+[2026.12.01-03.18.53:761][571]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=22
+[2026.12.01-03.18.53:762][571]LogInit: FAudioDevice initialized with ID 22.
+[2026.12.01-03.18.53:762][571]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=22
+[2026.12.01-03.18.53:762][571]LogAudio: Display: Audio Device (ID: 22) registered with world 'StartupMap'.
+[2026.12.01-03.18.53:762][571]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 22
+[2026.12.01-03.18.53:764][571]LogLoad: Game class is 'BP_AuraGameMode_C'
+[2026.12.01-03.18.53:769][571]LogWorld: Bringing World /Game/Maps/UEDPIE_0_StartupMap.StartupMap up for play (max tick rate 0) at 2026.11.30-19.18.53
+[2026.12.01-03.18.53:774][571]LogWorld: Bringing up level for play took: 0.010775
+[2026.12.01-03.18.53:776][571]LogOnline: OSS: Created online subsystem instance for: :Context_45
+[2026.12.01-03.18.53:777][571]AnimBlueprintLog: Warning: SLOTNODE: 'DefaultSlot' in animation instance class ABP_BattleMage_C already exists. Remove duplicates from the animation graph for this class.
+[2026.12.01-03.18.53:783][571]LogTemp: Warning: BP_BattleMage_C_0 | ResonantBarrier: 0.00 | MaxResonantBarrier: 100.00
+[2026.12.01-03.18.53:785][571]LogBlueprintUserMessages: [BP_AuraGameMode_C_0] Starting game
+[2026.12.01-03.18.53:786][571]LogScript: Warning: Script Msg: No world was found for object (/Game/Blueprints/AbilitySystem/Data/ProgressionSelection/DA_ProgressionSelections.DA_ProgressionSelections) passed in to UEngine::GetWorldFromContextObject().
+[2026.12.01-03.18.53:786][571]LogScript: Warning: Script Msg called by: BP_AuraGameMode_C /Game/Maps/UEDPIE_0_StartupMap.StartupMap:PersistentLevel.BP_AuraGameMode_C_0
+[2026.12.01-03.18.53:787][571]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.01-03.18.53:787][571]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently_IncludingInitialMouseDown -> CaptureDuringMouseDown
+[2026.12.01-03.18.53:787][571]PIE: Server logged in
+[2026.12.01-03.18.53:788][571]PIE: Play in editor total start time 0.087 seconds.
+[2026.12.01-03.18.53:791][571]LogViewport: Display: Viewport MouseCaptureMode Changed, CaptureDuringMouseDown -> NoCapture
+[2026.12.01-03.18.54:385][639]LogTemp: Completed selection [Progression.Selection.StartingSpell] with reward [Abilities.Lightning.LightningBolt].
+[2026.12.01-03.18.54:385][639]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CaptureDuringMouseDown
+[2026.12.01-03.18.57:655][ 31]LogBlueprintUserMessages: [BP_UndeadGoblin_C_1] Contact Point: X=0.000 Y=0.000 Z=0.000
+[2026.12.01-03.18.57:680][ 34]LogBlueprintUserMessages: [BP_UndeadGoblin_C_1] Contact Point: X=0.000 Y=0.000 Z=0.000
+[2026.12.01-03.18.57:680][ 34]LogBlueprintUserMessages: [GA_SpinAttack_C_0] Spin Attack Activated
+[2026.12.01-03.18.57:680][ 34]LogTemp: Warning: Foresight crit: Source=BP_UndeadGoblin_C_1 Eligible=false Natural=7.0 Bonus=0.0 Final=7.0 Critical=false
+[2026.12.01-03.18.58:674][153]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.12.01-03.18.59:264][220]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.01-03.18.59:264][220]LogWorld: BeginTearingDown for /Game/Maps/UEDPIE_0_StartupMap
+[2026.12.01-03.18.59:264][220]LogWorld: UWorld::CleanupWorld for StartupMap, bSessionEnded=true, bCleanupResources=true
+[2026.12.01-03.18.59:266][220]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.01-03.18.59:268][220]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.01-03.18.59:268][220]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.18.59:269][220]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.18.59:269][220]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.18.59:269][220]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.18.59:269][220]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.18.59:269][220]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.18.59:269][220]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.18.59:269][220]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.18.59:269][220]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.18.59:269][220]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.18.59:269][220]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.18.59:269][220]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.18.59:269][220]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.18.59:269][220]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.18.59:269][220]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.18.59:269][220]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.18.59:269][220]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.18.59:269][220]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.18.59:269][220]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.18.59:269][220]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.18.59:277][220]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.01-03.18.59:294][220]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2026.12.01-03.18.59:294][220]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 22
+[2026.12.01-03.18.59:294][220]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=22
+[2026.12.01-03.18.59:296][220]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=22
+[2026.12.01-03.18.59:302][220]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.01-03.18.59:306][220]LogUObjectHash: Compacting FUObjectHashTables data took   0.87ms
+[2026.12.01-03.18.59:345][222]LogPlayLevel: Display: Destroying online subsystem :Context_45
+[2026.12.01-03.19.05:458][930]LogUObjectHash: Compacting FUObjectHashTables data took   0.81ms
+[2026.12.01-03.19.05:463][930]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.01-03.19.05:499][930]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Blueprints/Character/TestAI_Characters/Cartoon_UndeadGoblin2/BP_UndeadGoblin] ([2] browsable assets)...
+[2026.12.01-03.19.05:527][930]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/Blueprints/Character/TestAI_Characters/Cartoon_UndeadGoblin2/BP_UndeadGoblin.BP_UndeadGoblin]
+[2026.12.01-03.19.05:527][930]OBJ SavePackage: Finished generating thumbnails for package [/Game/Blueprints/Character/TestAI_Characters/Cartoon_UndeadGoblin2/BP_UndeadGoblin]
+[2026.12.01-03.19.05:554][930]LogSavePackage: Moving output files for package: /Game/Blueprints/Character/TestAI_Characters/Cartoon_UndeadGoblin2/BP_UndeadGoblin
+[2026.12.01-03.19.05:555][930]LogSavePackage: Moving '../../../../../../Users/psalm/UnrealProjects/Aura_Copy_test/Saved/BP_UndeadGoblinB858FF6247D480429C4051A37EB3762E.tmp' to '../../../../../../Users/psalm/UnrealProjects/Aura_Copy_test/Content/Blueprints/Character/TestAI_Characters/Cartoon_UndeadGoblin2/BP_UndeadGoblin.uasset'
+[2026.12.01-03.19.05:562][930]LogFileHelpers: InternalPromptForCheckoutAndSave took 99.543 ms (total: 3.64 sec)
+[2026.12.01-03.19.05:613][930]LogContentValidation: Display: Starting to validate 1 assets
+[2026.12.01-03.19.05:613][930]LogContentValidation: Enabled validators:
+[2026.12.01-03.19.05:613][930]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.01-03.19.05:613][930]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.01-03.19.05:613][930]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.01-03.19.05:613][930]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.01-03.19.05:613][930]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.01-03.19.05:614][930]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.01-03.19.05:614][930]AssetCheck: /Game/Blueprints/Character/TestAI_Characters/Cartoon_UndeadGoblin2/BP_UndeadGoblin Validating asset
+[2026.12.01-03.19.06:177][985]LogUObjectHash: Compacting FUObjectHashTables data took   0.86ms
+[2026.12.01-03.19.07:398][101]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.01-03.19.07:409][101]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.12.01-03.19.07:409][101]LogPlayLevel: Creating play world package: /Game/Maps/UEDPIE_0_StartupMap
+[2026.12.01-03.19.07:422][101]LogPlayLevel: PIE: StaticDuplicateObject took: (0.012544s)
+[2026.12.01-03.19.07:422][101]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Maps/StartupMap.StartupMap to /Game/Maps/UEDPIE_0_StartupMap.StartupMap (0.012699s)
+[2026.12.01-03.19.07:441][101]LogUObjectHash: Compacting FUObjectHashTables data took   0.84ms
+[2026.12.01-03.19.07:445][101]LogChaosDD: Creating Chaos Debug Draw Scene for world StartupMap
+[2026.12.01-03.19.07:446][101]LogPlayLevel: PIE: World Init took: (0.001332s)
+[2026.12.01-03.19.07:447][101]LogAudio: Display: Creating Audio Device:                 Id: 23, Scope: Unique, Realtime: True
+[2026.12.01-03.19.07:447][101]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.01-03.19.07:447][101]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.01-03.19.07:447][101]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.01-03.19.07:447][101]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.01-03.19.07:447][101]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.01-03.19.07:447][101]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.01-03.19.07:447][101]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.01-03.19.07:447][101]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.01-03.19.07:447][101]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.01-03.19.07:447][101]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.01-03.19.07:447][101]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.01-03.19.07:449][101]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.12.01-03.19.07:464][101]LogAudioMixer: Display: Using Audio Hardware Device Speakers (USB PnP Audio Device)
+[2026.12.01-03.19.07:464][101]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.01-03.19.07:464][101]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.01-03.19.07:464][101]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.01-03.19.07:464][101]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=23
+[2026.12.01-03.19.07:464][101]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=23
+[2026.12.01-03.19.07:466][101]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=23
+[2026.12.01-03.19.07:466][101]LogInit: FAudioDevice initialized with ID 23.
+[2026.12.01-03.19.07:466][101]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=23
+[2026.12.01-03.19.07:467][101]LogAudio: Display: Audio Device (ID: 23) registered with world 'StartupMap'.
+[2026.12.01-03.19.07:467][101]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 23
+[2026.12.01-03.19.07:469][101]LogLoad: Game class is 'BP_AuraGameMode_C'
+[2026.12.01-03.19.07:474][101]LogWorld: Bringing World /Game/Maps/UEDPIE_0_StartupMap.StartupMap up for play (max tick rate 0) at 2026.11.30-19.19.07
+[2026.12.01-03.19.07:480][101]LogWorld: Bringing up level for play took: 0.010801
+[2026.12.01-03.19.07:481][101]LogOnline: OSS: Created online subsystem instance for: :Context_46
+[2026.12.01-03.19.07:482][101]AnimBlueprintLog: Warning: SLOTNODE: 'DefaultSlot' in animation instance class ABP_BattleMage_C already exists. Remove duplicates from the animation graph for this class.
+[2026.12.01-03.19.07:488][101]LogTemp: Warning: BP_BattleMage_C_0 | ResonantBarrier: 0.00 | MaxResonantBarrier: 100.00
+[2026.12.01-03.19.07:490][101]LogBlueprintUserMessages: [BP_AuraGameMode_C_0] Starting game
+[2026.12.01-03.19.07:490][101]LogScript: Warning: Script Msg: No world was found for object (/Game/Blueprints/AbilitySystem/Data/ProgressionSelection/DA_ProgressionSelections.DA_ProgressionSelections) passed in to UEngine::GetWorldFromContextObject().
+[2026.12.01-03.19.07:490][101]LogScript: Warning: Script Msg called by: BP_AuraGameMode_C /Game/Maps/UEDPIE_0_StartupMap.StartupMap:PersistentLevel.BP_AuraGameMode_C_0
+[2026.12.01-03.19.07:491][101]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.01-03.19.07:491][101]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently_IncludingInitialMouseDown -> CaptureDuringMouseDown
+[2026.12.01-03.19.07:491][101]PIE: Server logged in
+[2026.12.01-03.19.07:493][101]PIE: Play in editor total start time 0.085 seconds.
+[2026.12.01-03.19.07:496][101]LogViewport: Display: Viewport MouseCaptureMode Changed, CaptureDuringMouseDown -> NoCapture
+[2026.12.01-03.19.08:093][169]LogTemp: Completed selection [Progression.Selection.StartingSpell] with reward [Abilities.Lightning.LightningBolt].
+[2026.12.01-03.19.08:093][169]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CaptureDuringMouseDown
+[2026.12.01-03.19.10:736][486]LogBlueprintUserMessages: [BP_UndeadGoblin_C_1] Contact Point: X=0.000 Y=0.000 Z=0.000
+[2026.12.01-03.19.10:753][488]LogBlueprintUserMessages: [BP_UndeadGoblin_C_1] Contact Point: X=0.000 Y=0.000 Z=0.000
+[2026.12.01-03.19.10:753][488]LogBlueprintUserMessages: [GA_SpinAttack_C_0] Spin Attack Activated
+[2026.12.01-03.19.10:753][488]LogTemp: Warning: Foresight crit: Source=BP_UndeadGoblin_C_1 Eligible=false Natural=7.0 Bonus=0.0 Final=7.0 Critical=true
+[2026.12.01-03.19.11:745][607]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.12.01-03.19.12:163][652]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.01-03.19.12:163][652]LogWorld: BeginTearingDown for /Game/Maps/UEDPIE_0_StartupMap
+[2026.12.01-03.19.12:164][652]LogWorld: UWorld::CleanupWorld for StartupMap, bSessionEnded=true, bCleanupResources=true
+[2026.12.01-03.19.12:166][652]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.01-03.19.12:168][652]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.01-03.19.12:169][652]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.19.12:169][652]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.19.12:169][652]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.19.12:169][652]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.19.12:169][652]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.19.12:169][652]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.19.12:169][652]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.19.12:169][652]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.19.12:169][652]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.19.12:169][652]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.19.12:169][652]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.19.12:169][652]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.19.12:169][652]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.19.12:169][652]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.19.12:169][652]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.19.12:169][652]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.19.12:169][652]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.19.12:171][652]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.19.12:171][652]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.19.12:171][652]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.19.12:177][652]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.01-03.19.12:195][652]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2026.12.01-03.19.12:195][652]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 23
+[2026.12.01-03.19.12:195][652]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=23
+[2026.12.01-03.19.12:197][652]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=23
+[2026.12.01-03.19.12:204][652]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.01-03.19.12:208][652]LogUObjectHash: Compacting FUObjectHashTables data took   0.88ms
+[2026.12.01-03.19.12:239][653]LogPlayLevel: Display: Destroying online subsystem :Context_46
+[2026.12.01-03.19.28:195][544]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 2401.642578
+[2026.12.01-03.19.28:355][563]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.01-03.19.28:355][563]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 2401.792969, Update Interval: 336.503174
+[2026.12.01-03.19.55:953][803]LogUObjectHash: Compacting FUObjectHashTables data took   0.82ms
+[2026.12.01-03.19.55:958][803]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.01-03.19.56:010][803]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Blueprints/Character/TestAI_Characters/Cartoon_UndeadGoblin2/BP_UndeadGoblin] ([2] browsable assets)...
+[2026.12.01-03.19.56:040][803]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/Blueprints/Character/TestAI_Characters/Cartoon_UndeadGoblin2/BP_UndeadGoblin.BP_UndeadGoblin]
+[2026.12.01-03.19.56:040][803]OBJ SavePackage: Finished generating thumbnails for package [/Game/Blueprints/Character/TestAI_Characters/Cartoon_UndeadGoblin2/BP_UndeadGoblin]
+[2026.12.01-03.19.56:066][803]LogSavePackage: Moving output files for package: /Game/Blueprints/Character/TestAI_Characters/Cartoon_UndeadGoblin2/BP_UndeadGoblin
+[2026.12.01-03.19.56:067][803]LogSavePackage: Moving '../../../../../../Users/psalm/UnrealProjects/Aura_Copy_test/Saved/BP_UndeadGoblin4A823A9F4399EAA570ECA0A946293647.tmp' to '../../../../../../Users/psalm/UnrealProjects/Aura_Copy_test/Content/Blueprints/Character/TestAI_Characters/Cartoon_UndeadGoblin2/BP_UndeadGoblin.uasset'
+[2026.12.01-03.19.56:073][803]LogFileHelpers: InternalPromptForCheckoutAndSave took 114.831 ms (total: 3.76 sec)
+[2026.12.01-03.19.56:126][803]LogContentValidation: Display: Starting to validate 1 assets
+[2026.12.01-03.19.56:126][803]LogContentValidation: Enabled validators:
+[2026.12.01-03.19.56:126][803]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.01-03.19.56:126][803]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.01-03.19.56:126][803]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.01-03.19.56:126][803]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.01-03.19.56:126][803]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.01-03.19.56:126][803]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.01-03.19.56:126][803]AssetCheck: /Game/Blueprints/Character/TestAI_Characters/Cartoon_UndeadGoblin2/BP_UndeadGoblin Validating asset
+[2026.12.01-03.19.56:824][873]LogUObjectHash: Compacting FUObjectHashTables data took   0.86ms
+[2026.12.01-03.19.57:829][968]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.01-03.19.57:842][968]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.12.01-03.19.57:842][968]LogPlayLevel: Creating play world package: /Game/Maps/UEDPIE_0_StartupMap
+[2026.12.01-03.19.57:854][968]LogPlayLevel: PIE: StaticDuplicateObject took: (0.012473s)
+[2026.12.01-03.19.57:854][968]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Maps/StartupMap.StartupMap to /Game/Maps/UEDPIE_0_StartupMap.StartupMap (0.012630s)
+[2026.12.01-03.19.57:873][968]LogUObjectHash: Compacting FUObjectHashTables data took   0.85ms
+[2026.12.01-03.19.57:876][968]LogChaosDD: Creating Chaos Debug Draw Scene for world StartupMap
+[2026.12.01-03.19.57:877][968]LogPlayLevel: PIE: World Init took: (0.001223s)
+[2026.12.01-03.19.57:878][968]LogAudio: Display: Creating Audio Device:                 Id: 24, Scope: Unique, Realtime: True
+[2026.12.01-03.19.57:878][968]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.01-03.19.57:878][968]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.01-03.19.57:878][968]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.01-03.19.57:878][968]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.01-03.19.57:878][968]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.01-03.19.57:878][968]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.01-03.19.57:878][968]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.01-03.19.57:878][968]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.01-03.19.57:878][968]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.01-03.19.57:879][968]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.01-03.19.57:879][968]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.01-03.19.57:881][968]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.12.01-03.19.57:895][968]LogAudioMixer: Display: Using Audio Hardware Device Speakers (USB PnP Audio Device)
+[2026.12.01-03.19.57:896][968]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.01-03.19.57:896][968]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.01-03.19.57:896][968]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.01-03.19.57:896][968]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=24
+[2026.12.01-03.19.57:896][968]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=24
+[2026.12.01-03.19.57:898][968]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=24
+[2026.12.01-03.19.57:898][968]LogInit: FAudioDevice initialized with ID 24.
+[2026.12.01-03.19.57:898][968]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=24
+[2026.12.01-03.19.57:898][968]LogAudio: Display: Audio Device (ID: 24) registered with world 'StartupMap'.
+[2026.12.01-03.19.57:898][968]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 24
+[2026.12.01-03.19.57:901][968]LogLoad: Game class is 'BP_AuraGameMode_C'
+[2026.12.01-03.19.57:906][968]LogWorld: Bringing World /Game/Maps/UEDPIE_0_StartupMap.StartupMap up for play (max tick rate 0) at 2026.11.30-19.19.57
+[2026.12.01-03.19.57:911][968]LogWorld: Bringing up level for play took: 0.010810
+[2026.12.01-03.19.57:913][968]LogOnline: OSS: Created online subsystem instance for: :Context_47
+[2026.12.01-03.19.57:914][968]AnimBlueprintLog: Warning: SLOTNODE: 'DefaultSlot' in animation instance class ABP_BattleMage_C already exists. Remove duplicates from the animation graph for this class.
+[2026.12.01-03.19.57:921][968]LogTemp: Warning: BP_BattleMage_C_0 | ResonantBarrier: 0.00 | MaxResonantBarrier: 100.00
+[2026.12.01-03.19.57:923][968]LogBlueprintUserMessages: [BP_AuraGameMode_C_0] Starting game
+[2026.12.01-03.19.57:923][968]LogScript: Warning: Script Msg: No world was found for object (/Game/Blueprints/AbilitySystem/Data/ProgressionSelection/DA_ProgressionSelections.DA_ProgressionSelections) passed in to UEngine::GetWorldFromContextObject().
+[2026.12.01-03.19.57:923][968]LogScript: Warning: Script Msg called by: BP_AuraGameMode_C /Game/Maps/UEDPIE_0_StartupMap.StartupMap:PersistentLevel.BP_AuraGameMode_C_0
+[2026.12.01-03.19.57:924][968]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.01-03.19.57:924][968]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently_IncludingInitialMouseDown -> CaptureDuringMouseDown
+[2026.12.01-03.19.57:924][968]PIE: Server logged in
+[2026.12.01-03.19.57:925][968]PIE: Play in editor total start time 0.085 seconds.
+[2026.12.01-03.19.57:928][968]LogViewport: Display: Viewport MouseCaptureMode Changed, CaptureDuringMouseDown -> NoCapture
+[2026.12.01-03.19.58:488][ 32]LogTemp: Completed selection [Progression.Selection.StartingSpell] with reward [Abilities.Lightning.LightningBolt].
+[2026.12.01-03.19.58:488][ 32]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CaptureDuringMouseDown
+[2026.12.01-03.20.01:374][378]LogBlueprintUserMessages: [BP_UndeadGoblin_C_1] Contact Point: X=-1262.965 Y=-87.583 Z=152.796
+[2026.12.01-03.20.01:399][381]LogBlueprintUserMessages: [BP_UndeadGoblin_C_1] Contact Point: X=-1264.138 Y=-174.864 Z=161.695
+[2026.12.01-03.20.01:399][381]LogBlueprintUserMessages: [GA_SpinAttack_C_0] Spin Attack Activated
+[2026.12.01-03.20.01:400][381]LogTemp: Warning: Foresight crit: Source=BP_UndeadGoblin_C_1 Eligible=false Natural=7.0 Bonus=0.0 Final=7.0 Critical=false
+[2026.12.01-03.20.02:391][500]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.12.01-03.20.04:058][700]LogBlueprintUserMessages: [BP_UndeadGoblin_C_1] Contact Point: X=-1386.582 Y=-286.345 Z=152.796
+[2026.12.01-03.20.04:074][702]LogBlueprintUserMessages: [BP_UndeadGoblin_C_1] Contact Point: X=-1428.319 Y=-328.318 Z=157.900
+[2026.12.01-03.20.04:074][702]LogBlueprintUserMessages: [GA_SpinAttack_C_1] Spin Attack Activated
+[2026.12.01-03.20.04:075][702]LogTemp: Warning: Foresight crit: Source=BP_UndeadGoblin_C_1 Eligible=false Natural=7.0 Bonus=0.0 Final=7.0 Critical=false
+[2026.12.01-03.20.05:066][821]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.12.01-03.20.05:200][837]LogBlueprintUserMessages: [GA_ChargeAttack_C_0] Activating Charge Attack
+[2026.12.01-03.20.05:525][876]LogGameplayEffects: Warning: GetGameplayEffectMagnitude called with invalid Handle: 170
+[2026.12.01-03.20.05:525][876]LogGameplayEffects: Warning: GetGameplayEffectMagnitude called with invalid Handle: 173
+[2026.12.01-03.20.05:825][912]LogTemp: Warning: Foresight crit: Source=BP_UndeadGoblin_C_1 Eligible=false Natural=7.0 Bonus=0.0 Final=7.0 Critical=false
+[2026.12.01-03.20.05:825][912]LogBlueprintUserMessages: [GA_ChargeAttack_C_0] CHARGE CANCELLED
+[2026.12.01-03.20.05:825][912]LogGameplayEffects: Warning: GetGameplayEffectMagnitude called with invalid Handle: 170
+[2026.12.01-03.20.05:825][912]LogGameplayEffects: Warning: GetGameplayEffectMagnitude called with invalid Handle: 173
+[2026.12.01-03.20.06:816][ 31]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.12.01-03.20.07:961][163]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.01-03.20.07:961][163]LogWorld: BeginTearingDown for /Game/Maps/UEDPIE_0_StartupMap
+[2026.12.01-03.20.07:962][163]LogWorld: UWorld::CleanupWorld for StartupMap, bSessionEnded=true, bCleanupResources=true
+[2026.12.01-03.20.07:964][163]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.01-03.20.07:967][163]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.01-03.20.07:967][163]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.20.07:967][163]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.20.07:967][163]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.20.07:967][163]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.20.07:967][163]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.20.07:967][163]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.20.07:967][163]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.20.07:967][163]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.20.07:967][163]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.20.07:967][163]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.20.07:967][163]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.20.07:967][163]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.20.07:967][163]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.20.07:967][163]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.20.07:967][163]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.20.07:968][163]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.20.07:968][163]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.20.07:968][163]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.20.07:968][163]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.20.07:968][163]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.20.07:975][163]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.01-03.20.07:992][163]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2026.12.01-03.20.07:993][163]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 24
+[2026.12.01-03.20.07:993][163]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=24
+[2026.12.01-03.20.07:995][163]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=24
+[2026.12.01-03.20.08:002][163]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.01-03.20.08:006][163]LogUObjectHash: Compacting FUObjectHashTables data took   1.00ms
+[2026.12.01-03.20.08:036][164]LogPlayLevel: Display: Destroying online subsystem :Context_47
+[2026.12.01-03.20.08:395][207]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.01-03.20.08:404][207]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.12.01-03.20.08:404][207]LogPlayLevel: Creating play world package: /Game/Maps/UEDPIE_0_StartupMap
+[2026.12.01-03.20.08:417][207]LogPlayLevel: PIE: StaticDuplicateObject took: (0.012470s)
+[2026.12.01-03.20.08:417][207]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Maps/StartupMap.StartupMap to /Game/Maps/UEDPIE_0_StartupMap.StartupMap (0.012622s)
+[2026.12.01-03.20.08:434][207]LogUObjectHash: Compacting FUObjectHashTables data took   0.80ms
+[2026.12.01-03.20.08:437][207]LogChaosDD: Creating Chaos Debug Draw Scene for world StartupMap
+[2026.12.01-03.20.08:437][207]LogPlayLevel: PIE: World Init took: (0.001155s)
+[2026.12.01-03.20.08:439][207]LogAudio: Display: Creating Audio Device:                 Id: 25, Scope: Unique, Realtime: True
+[2026.12.01-03.20.08:439][207]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.01-03.20.08:439][207]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.01-03.20.08:439][207]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.01-03.20.08:439][207]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.01-03.20.08:439][207]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.01-03.20.08:439][207]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.01-03.20.08:439][207]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.01-03.20.08:439][207]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.01-03.20.08:439][207]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.01-03.20.08:440][207]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.01-03.20.08:440][207]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.01-03.20.08:442][207]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.12.01-03.20.08:455][207]LogAudioMixer: Display: Using Audio Hardware Device Speakers (USB PnP Audio Device)
+[2026.12.01-03.20.08:456][207]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.01-03.20.08:456][207]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.01-03.20.08:456][207]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.01-03.20.08:456][207]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=25
+[2026.12.01-03.20.08:456][207]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=25
+[2026.12.01-03.20.08:459][207]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=25
+[2026.12.01-03.20.08:459][207]LogInit: FAudioDevice initialized with ID 25.
+[2026.12.01-03.20.08:459][207]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=25
+[2026.12.01-03.20.08:459][207]LogAudio: Display: Audio Device (ID: 25) registered with world 'StartupMap'.
+[2026.12.01-03.20.08:459][207]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 25
+[2026.12.01-03.20.08:461][207]LogLoad: Game class is 'BP_AuraGameMode_C'
+[2026.12.01-03.20.08:466][207]LogWorld: Bringing World /Game/Maps/UEDPIE_0_StartupMap.StartupMap up for play (max tick rate 0) at 2026.11.30-19.20.08
+[2026.12.01-03.20.08:471][207]LogWorld: Bringing up level for play took: 0.010810
+[2026.12.01-03.20.08:473][207]LogOnline: OSS: Created online subsystem instance for: :Context_48
+[2026.12.01-03.20.08:474][207]AnimBlueprintLog: Warning: SLOTNODE: 'DefaultSlot' in animation instance class ABP_BattleMage_C already exists. Remove duplicates from the animation graph for this class.
+[2026.12.01-03.20.08:480][207]LogTemp: Warning: BP_BattleMage_C_0 | ResonantBarrier: 0.00 | MaxResonantBarrier: 100.00
+[2026.12.01-03.20.08:482][207]LogBlueprintUserMessages: [BP_AuraGameMode_C_0] Starting game
+[2026.12.01-03.20.08:482][207]LogScript: Warning: Script Msg: No world was found for object (/Game/Blueprints/AbilitySystem/Data/ProgressionSelection/DA_ProgressionSelections.DA_ProgressionSelections) passed in to UEngine::GetWorldFromContextObject().
+[2026.12.01-03.20.08:483][207]LogScript: Warning: Script Msg called by: BP_AuraGameMode_C /Game/Maps/UEDPIE_0_StartupMap.StartupMap:PersistentLevel.BP_AuraGameMode_C_0
+[2026.12.01-03.20.08:483][207]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.01-03.20.08:483][207]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently_IncludingInitialMouseDown -> CaptureDuringMouseDown
+[2026.12.01-03.20.08:484][207]PIE: Server logged in
+[2026.12.01-03.20.08:485][207]PIE: Play in editor total start time 0.08 seconds.
+[2026.12.01-03.20.08:488][207]LogViewport: Display: Viewport MouseCaptureMode Changed, CaptureDuringMouseDown -> NoCapture
+[2026.12.01-03.20.09:187][287]LogTemp: Completed selection [Progression.Selection.StartingSpell] with reward [Abilities.Lightning.LightningBolt].
+[2026.12.01-03.20.09:187][287]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CaptureDuringMouseDown
+[2026.12.01-03.20.12:039][627]LogBlueprintUserMessages: [BP_UndeadGoblin_C_1] Contact Point: X=-1406.609 Y=-173.922 Z=152.796
+[2026.12.01-03.20.12:055][629]LogBlueprintUserMessages: [BP_UndeadGoblin_C_1] Contact Point: X=-1404.920 Y=-233.084 Z=157.899
+[2026.12.01-03.20.12:055][629]LogBlueprintUserMessages: [GA_SpinAttack_C_0] Spin Attack Activated
+[2026.12.01-03.20.12:055][629]LogTemp: Warning: Foresight crit: Source=BP_UndeadGoblin_C_1 Eligible=false Natural=7.0 Bonus=0.0 Final=7.0 Critical=false
+[2026.12.01-03.20.13:048][748]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.12.01-03.20.14:380][908]LogBlueprintUserMessages: [BP_UndeadGoblin_C_1] Contact Point: X=-1836.124 Y=-325.141 Z=152.802
+[2026.12.01-03.20.14:397][910]LogBlueprintUserMessages: [BP_UndeadGoblin_C_1] Contact Point: X=-1845.612 Y=-383.559 Z=157.909
+[2026.12.01-03.20.14:397][910]LogBlueprintUserMessages: [GA_SpinAttack_C_1] Spin Attack Activated
+[2026.12.01-03.20.14:397][910]LogTemp: Warning: Foresight crit: Source=BP_UndeadGoblin_C_1 Eligible=false Natural=7.0 Bonus=0.0 Final=7.0 Critical=false
+[2026.12.01-03.20.15:389][ 29]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.12.01-03.20.17:205][247]LogBlueprintUserMessages: [BP_UndeadGoblin_C_1] Contact Point: X=-2168.284 Y=-707.812 Z=152.796
+[2026.12.01-03.20.17:222][249]LogBlueprintUserMessages: [BP_UndeadGoblin_C_1] Contact Point: X=-2159.778 Y=-766.384 Z=157.899
+[2026.12.01-03.20.17:222][249]LogBlueprintUserMessages: [GA_SpinAttack_C_2] Spin Attack Activated
+[2026.12.01-03.20.17:222][249]LogTemp: Warning: Foresight crit: Source=BP_UndeadGoblin_C_1 Eligible=false Natural=7.0 Bonus=0.0 Final=7.0 Critical=false
+[2026.12.01-03.20.18:214][368]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.12.01-03.20.18:564][410]LogBlueprintUserMessages: [BP_UndeadGoblin_C_1] Contact Point: X=-2264.545 Y=-588.836 Z=152.803
+[2026.12.01-03.20.20:280][616]LogBlueprintUserMessages: [BP_UndeadGoblin_C_1] Contact Point: X=-2520.694 Y=-282.409 Z=152.796
+[2026.12.01-03.20.20:296][618]LogBlueprintUserMessages: [BP_UndeadGoblin_C_1] Contact Point: X=-2569.843 Y=-315.382 Z=157.898
+[2026.12.01-03.20.20:296][618]LogBlueprintUserMessages: [GA_SpinAttack_C_3] Spin Attack Activated
+[2026.12.01-03.20.20:296][618]LogTemp: Warning: Foresight crit: Source=BP_UndeadGoblin_C_1 Eligible=false Natural=7.0 Bonus=0.0 Final=7.0 Critical=false
+[2026.12.01-03.20.20:614][656]LogBlueprintUserMessages: [GA_ChargeAttack_C_0] Activating Charge Attack
+[2026.12.01-03.20.20:939][695]LogGameplayEffects: Warning: GetGameplayEffectMagnitude called with invalid Handle: 179
+[2026.12.01-03.20.20:939][695]LogGameplayEffects: Warning: GetGameplayEffectMagnitude called with invalid Handle: 184
+[2026.12.01-03.20.21:289][737]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.12.01-03.20.21:920][805]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.01-03.20.21:920][805]LogWorld: BeginTearingDown for /Game/Maps/UEDPIE_0_StartupMap
+[2026.12.01-03.20.21:920][805]LogWorld: UWorld::CleanupWorld for StartupMap, bSessionEnded=true, bCleanupResources=true
+[2026.12.01-03.20.21:922][805]LogBlueprintUserMessages: [GA_ChargeAttack_C_0] CHARGE CANCELLED
+[2026.12.01-03.20.21:922][805]LogGameplayEffects: Warning: GetGameplayEffectMagnitude called with invalid Handle: 179
+[2026.12.01-03.20.21:922][805]LogGameplayEffects: Warning: GetGameplayEffectMagnitude called with invalid Handle: 184
+[2026.12.01-03.20.21:923][805]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.01-03.20.21:925][805]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.01-03.20.21:926][805]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.20.21:926][805]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.20.21:926][805]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.20.21:926][805]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.20.21:926][805]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.20.21:926][805]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.20.21:926][805]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.20.21:926][805]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.20.21:926][805]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.20.21:926][805]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.20.21:926][805]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.20.21:926][805]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.20.21:926][805]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.20.21:926][805]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.20.21:926][805]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.20.21:926][805]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.20.21:926][805]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.20.21:926][805]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.20.21:927][805]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.20.21:927][805]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.20.21:934][805]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.01-03.20.21:951][805]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.01-03.20.21:952][805]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 25
+[2026.12.01-03.20.21:952][805]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=25
+[2026.12.01-03.20.21:954][805]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=25
+[2026.12.01-03.20.21:965][805]LogUObjectHash: Compacting FUObjectHashTables data took   1.12ms
+[2026.12.01-03.20.21:994][806]LogPlayLevel: Display: Destroying online subsystem :Context_48
+[2026.12.01-03.20.22:261][838]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.01-03.20.22:271][838]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.12.01-03.20.22:272][838]LogPlayLevel: Creating play world package: /Game/Maps/UEDPIE_0_StartupMap
+[2026.12.01-03.20.22:283][838]LogPlayLevel: PIE: StaticDuplicateObject took: (0.012269s)
+[2026.12.01-03.20.22:284][838]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Maps/StartupMap.StartupMap to /Game/Maps/UEDPIE_0_StartupMap.StartupMap (0.012449s)
+[2026.12.01-03.20.22:301][838]LogUObjectHash: Compacting FUObjectHashTables data took   0.80ms
+[2026.12.01-03.20.22:304][838]LogChaosDD: Creating Chaos Debug Draw Scene for world StartupMap
+[2026.12.01-03.20.22:305][838]LogPlayLevel: PIE: World Init took: (0.001180s)
+[2026.12.01-03.20.22:305][838]LogAudio: Display: Creating Audio Device:                 Id: 26, Scope: Unique, Realtime: True
+[2026.12.01-03.20.22:305][838]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.01-03.20.22:305][838]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.01-03.20.22:306][838]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.01-03.20.22:306][838]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.01-03.20.22:306][838]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.01-03.20.22:306][838]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.01-03.20.22:306][838]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.01-03.20.22:306][838]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.01-03.20.22:306][838]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.01-03.20.22:306][838]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.01-03.20.22:306][838]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.01-03.20.22:308][838]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.12.01-03.20.22:323][838]LogAudioMixer: Display: Using Audio Hardware Device Speakers (USB PnP Audio Device)
+[2026.12.01-03.20.22:323][838]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.01-03.20.22:323][838]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.01-03.20.22:323][838]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.01-03.20.22:323][838]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=26
+[2026.12.01-03.20.22:323][838]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=26
+[2026.12.01-03.20.22:325][838]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=26
+[2026.12.01-03.20.22:325][838]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=26
+[2026.12.01-03.20.22:325][838]LogInit: FAudioDevice initialized with ID 26.
+[2026.12.01-03.20.22:325][838]LogAudio: Display: Audio Device (ID: 26) registered with world 'StartupMap'.
+[2026.12.01-03.20.22:326][838]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 26
+[2026.12.01-03.20.22:327][838]LogLoad: Game class is 'BP_AuraGameMode_C'
+[2026.12.01-03.20.22:333][838]LogWorld: Bringing World /Game/Maps/UEDPIE_0_StartupMap.StartupMap up for play (max tick rate 0) at 2026.11.30-19.20.22
+[2026.12.01-03.20.22:339][838]LogWorld: Bringing up level for play took: 0.010892
+[2026.12.01-03.20.22:340][838]LogOnline: OSS: Created online subsystem instance for: :Context_49
+[2026.12.01-03.20.22:341][838]AnimBlueprintLog: Warning: SLOTNODE: 'DefaultSlot' in animation instance class ABP_BattleMage_C already exists. Remove duplicates from the animation graph for this class.
+[2026.12.01-03.20.22:347][838]LogTemp: Warning: BP_BattleMage_C_0 | ResonantBarrier: 0.00 | MaxResonantBarrier: 100.00
+[2026.12.01-03.20.22:350][838]LogBlueprintUserMessages: [BP_AuraGameMode_C_0] Starting game
+[2026.12.01-03.20.22:350][838]LogScript: Warning: Script Msg: No world was found for object (/Game/Blueprints/AbilitySystem/Data/ProgressionSelection/DA_ProgressionSelections.DA_ProgressionSelections) passed in to UEngine::GetWorldFromContextObject().
+[2026.12.01-03.20.22:350][838]LogScript: Warning: Script Msg called by: BP_AuraGameMode_C /Game/Maps/UEDPIE_0_StartupMap.StartupMap:PersistentLevel.BP_AuraGameMode_C_0
+[2026.12.01-03.20.22:351][838]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.01-03.20.22:351][838]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently_IncludingInitialMouseDown -> CaptureDuringMouseDown
+[2026.12.01-03.20.22:351][838]PIE: Server logged in
+[2026.12.01-03.20.22:352][838]PIE: Play in editor total start time 0.081 seconds.
+[2026.12.01-03.20.22:355][838]LogViewport: Display: Viewport MouseCaptureMode Changed, CaptureDuringMouseDown -> NoCapture
+[2026.12.01-03.20.23:538][975]LogTemp: Completed selection [Progression.Selection.StartingSpell] with reward [Abilities.Lightning.LightningBolt].
+[2026.12.01-03.20.23:538][975]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CaptureDuringMouseDown
+[2026.12.01-03.20.26:737][359]LogBlueprintUserMessages: [BP_UndeadGoblin_C_1] Contact Point: X=-1454.229 Y=-409.234 Z=152.798
+[2026.12.01-03.20.26:755][361]LogBlueprintUserMessages: [BP_UndeadGoblin_C_1] Contact Point: X=-1430.040 Y=-463.250 Z=157.902
+[2026.12.01-03.20.26:755][361]LogBlueprintUserMessages: [GA_SpinAttack_C_0] Spin Attack Activated
+[2026.12.01-03.20.26:755][361]LogTemp: Warning: Foresight crit: Source=BP_UndeadGoblin_C_1 Eligible=false Natural=7.0 Bonus=0.0 Final=7.0 Critical=false
+[2026.12.01-03.20.27:746][480]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.12.01-03.20.28:472][567]LogBlueprintUserMessages: [GA_ChargeAttack_C_0] Activating Charge Attack
+[2026.12.01-03.20.28:796][606]LogGameplayEffects: Warning: GetGameplayEffectMagnitude called with invalid Handle: 189
+[2026.12.01-03.20.28:796][606]LogGameplayEffects: Warning: GetGameplayEffectMagnitude called with invalid Handle: 191
+[2026.12.01-03.20.29:029][634]LogTemp: Warning: Foresight crit: Source=BP_UndeadGoblin_C_1 Eligible=false Natural=7.0 Bonus=0.0 Final=7.0 Critical=false
+[2026.12.01-03.20.29:030][634]LogBlueprintUserMessages: [GA_ChargeAttack_C_0] CHARGE CANCELLED
+[2026.12.01-03.20.29:030][634]LogGameplayEffects: Warning: GetGameplayEffectMagnitude called with invalid Handle: 189
+[2026.12.01-03.20.29:030][634]LogGameplayEffects: Warning: GetGameplayEffectMagnitude called with invalid Handle: 191
+[2026.12.01-03.20.30:022][753]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.12.01-03.20.32:222][ 17]LogBlueprintUserMessages: [BP_UndeadGoblin_C_1] Contact Point: X=-2782.210 Y=-897.694 Z=152.796
+[2026.12.01-03.20.32:237][ 19]LogBlueprintUserMessages: [BP_UndeadGoblin_C_1] Contact Point: X=-2763.641 Y=-953.892 Z=157.898
+[2026.12.01-03.20.32:238][ 19]LogBlueprintUserMessages: [GA_SpinAttack_C_1] Spin Attack Activated
+[2026.12.01-03.20.32:238][ 19]LogTemp: Warning: Foresight crit: Source=BP_UndeadGoblin_C_1 Eligible=false Natural=7.0 Bonus=0.0 Final=7.0 Critical=false
+[2026.12.01-03.20.33:229][138]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.12.01-03.20.33:719][193]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.01-03.20.33:719][193]LogWorld: BeginTearingDown for /Game/Maps/UEDPIE_0_StartupMap
+[2026.12.01-03.20.33:720][193]LogWorld: UWorld::CleanupWorld for StartupMap, bSessionEnded=true, bCleanupResources=true
+[2026.12.01-03.20.33:722][193]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.01-03.20.33:725][193]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.01-03.20.33:725][193]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.20.33:725][193]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.20.33:725][193]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.20.33:725][193]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.20.33:725][193]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.20.33:725][193]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.20.33:725][193]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.20.33:725][193]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.20.33:726][193]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.20.33:726][193]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.20.33:726][193]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.20.33:726][193]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.20.33:726][193]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.20.33:726][193]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.20.33:726][193]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.20.33:726][193]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.20.33:726][193]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.20.33:726][193]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.20.33:726][193]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.20.33:726][193]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.20.33:734][193]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.01-03.20.33:750][193]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.01-03.20.33:751][193]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 26
+[2026.12.01-03.20.33:751][193]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=26
+[2026.12.01-03.20.33:753][193]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=26
+[2026.12.01-03.20.33:763][193]LogUObjectHash: Compacting FUObjectHashTables data took   0.90ms
+[2026.12.01-03.20.33:793][194]LogPlayLevel: Display: Destroying online subsystem :Context_49
+[2026.12.01-03.20.55:051][681]LogUObjectHash: Compacting FUObjectHashTables data took   0.81ms
+[2026.12.01-03.20.55:056][681]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.01-03.20.55:108][681]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Blueprints/Character/TestAI_Characters/Cartoon_UndeadGoblin2/BP_UndeadGoblin] ([2] browsable assets)...
+[2026.12.01-03.20.55:136][681]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/Blueprints/Character/TestAI_Characters/Cartoon_UndeadGoblin2/BP_UndeadGoblin.BP_UndeadGoblin]
+[2026.12.01-03.20.55:136][681]OBJ SavePackage: Finished generating thumbnails for package [/Game/Blueprints/Character/TestAI_Characters/Cartoon_UndeadGoblin2/BP_UndeadGoblin]
+[2026.12.01-03.20.55:161][681]LogSavePackage: Moving output files for package: /Game/Blueprints/Character/TestAI_Characters/Cartoon_UndeadGoblin2/BP_UndeadGoblin
+[2026.12.01-03.20.55:162][681]LogSavePackage: Moving '../../../../../../Users/psalm/UnrealProjects/Aura_Copy_test/Saved/BP_UndeadGoblinE8E9FF854E0F36D07C75C6B510A3D48E.tmp' to '../../../../../../Users/psalm/UnrealProjects/Aura_Copy_test/Content/Blueprints/Character/TestAI_Characters/Cartoon_UndeadGoblin2/BP_UndeadGoblin.uasset'
+[2026.12.01-03.20.55:169][681]LogFileHelpers: InternalPromptForCheckoutAndSave took 114.150 ms (total: 3.87 sec)
+[2026.12.01-03.20.55:222][681]LogContentValidation: Display: Starting to validate 1 assets
+[2026.12.01-03.20.55:222][681]LogContentValidation: Enabled validators:
+[2026.12.01-03.20.55:222][681]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.01-03.20.55:223][681]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.01-03.20.55:223][681]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.01-03.20.55:223][681]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.01-03.20.55:223][681]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.01-03.20.55:223][681]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.01-03.20.55:223][681]AssetCheck: /Game/Blueprints/Character/TestAI_Characters/Cartoon_UndeadGoblin2/BP_UndeadGoblin Validating asset
+[2026.12.01-03.21.15:289][ 80]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.01-03.21.15:311][ 80]LogPlayLevel: [PlayLevel] Compiling BP_UndeadGoblin before play...
+[2026.12.01-03.21.15:473][ 80]LogUObjectHash: Compacting FUObjectHashTables data took   0.86ms
+[2026.12.01-03.21.15:478][ 80]LogPlayLevel: PlayLevel: Blueprint regeneration took 178 ms (1 blueprints)
+[2026.12.01-03.21.15:478][ 80]LogPlayLevel: Creating play world package: /Game/Maps/UEDPIE_0_StartupMap
+[2026.12.01-03.21.15:490][ 80]LogPlayLevel: PIE: StaticDuplicateObject took: (0.012100s)
+[2026.12.01-03.21.15:490][ 80]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Maps/StartupMap.StartupMap to /Game/Maps/UEDPIE_0_StartupMap.StartupMap (0.012277s)
+[2026.12.01-03.21.15:505][ 80]LogUObjectHash: Compacting FUObjectHashTables data took   0.84ms
+[2026.12.01-03.21.15:507][ 80]LogChaosDD: Creating Chaos Debug Draw Scene for world StartupMap
+[2026.12.01-03.21.15:508][ 80]LogPlayLevel: PIE: World Init took: (0.001215s)
+[2026.12.01-03.21.15:509][ 80]LogAudio: Display: Creating Audio Device:                 Id: 27, Scope: Unique, Realtime: True
+[2026.12.01-03.21.15:509][ 80]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.01-03.21.15:509][ 80]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.01-03.21.15:509][ 80]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.01-03.21.15:509][ 80]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.01-03.21.15:509][ 80]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.01-03.21.15:509][ 80]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.01-03.21.15:509][ 80]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.01-03.21.15:509][ 80]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.01-03.21.15:509][ 80]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.01-03.21.15:509][ 80]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.01-03.21.15:509][ 80]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.01-03.21.15:511][ 80]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.12.01-03.21.15:526][ 80]LogAudioMixer: Display: Using Audio Hardware Device Speakers (USB PnP Audio Device)
+[2026.12.01-03.21.15:526][ 80]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.01-03.21.15:527][ 80]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.01-03.21.15:527][ 80]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.01-03.21.15:527][ 80]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=27
+[2026.12.01-03.21.15:527][ 80]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=27
+[2026.12.01-03.21.15:529][ 80]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=27
+[2026.12.01-03.21.15:529][ 80]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=27
+[2026.12.01-03.21.15:529][ 80]LogInit: FAudioDevice initialized with ID 27.
+[2026.12.01-03.21.15:529][ 80]LogAudio: Display: Audio Device (ID: 27) registered with world 'StartupMap'.
+[2026.12.01-03.21.15:529][ 80]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 27
+[2026.12.01-03.21.15:531][ 80]LogLoad: Game class is 'BP_AuraGameMode_C'
+[2026.12.01-03.21.15:536][ 80]LogWorld: Bringing World /Game/Maps/UEDPIE_0_StartupMap.StartupMap up for play (max tick rate 0) at 2026.11.30-19.21.15
+[2026.12.01-03.21.15:542][ 80]LogWorld: Bringing up level for play took: 0.010759
+[2026.12.01-03.21.15:543][ 80]LogOnline: OSS: Created online subsystem instance for: :Context_50
+[2026.12.01-03.21.15:545][ 80]AnimBlueprintLog: Warning: SLOTNODE: 'DefaultSlot' in animation instance class ABP_BattleMage_C already exists. Remove duplicates from the animation graph for this class.
+[2026.12.01-03.21.15:550][ 80]LogTemp: Warning: BP_BattleMage_C_0 | ResonantBarrier: 0.00 | MaxResonantBarrier: 100.00
+[2026.12.01-03.21.15:552][ 80]LogBlueprintUserMessages: [BP_AuraGameMode_C_0] Starting game
+[2026.12.01-03.21.15:552][ 80]LogScript: Warning: Script Msg: No world was found for object (/Game/Blueprints/AbilitySystem/Data/ProgressionSelection/DA_ProgressionSelections.DA_ProgressionSelections) passed in to UEngine::GetWorldFromContextObject().
+[2026.12.01-03.21.15:552][ 80]LogScript: Warning: Script Msg called by: BP_AuraGameMode_C /Game/Maps/UEDPIE_0_StartupMap.StartupMap:PersistentLevel.BP_AuraGameMode_C_0
+[2026.12.01-03.21.15:553][ 80]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.01-03.21.15:553][ 80]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently_IncludingInitialMouseDown -> CaptureDuringMouseDown
+[2026.12.01-03.21.15:554][ 80]PIE: Server logged in
+[2026.12.01-03.21.15:554][ 80]PIE: Play in editor total start time 0.255 seconds.
+[2026.12.01-03.21.15:558][ 80]LogViewport: Display: Viewport MouseCaptureMode Changed, CaptureDuringMouseDown -> NoCapture
+[2026.12.01-03.21.17:084][259]LogTemp: Completed selection [Progression.Selection.StartingSpell] with reward [Abilities.Lightning.LightningBolt].
+[2026.12.01-03.21.17:084][259]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CaptureDuringMouseDown
+[2026.12.01-03.21.18:560][436]LogBlueprintUserMessages: [GA_ChargeAttack_C_0] Activating Charge Attack
+[2026.12.01-03.21.18:884][475]LogGameplayEffects: Warning: GetGameplayEffectMagnitude called with invalid Handle: 198
+[2026.12.01-03.21.18:884][475]LogGameplayEffects: Warning: GetGameplayEffectMagnitude called with invalid Handle: 199
+[2026.12.01-03.21.19:243][518]LogTemp: Warning: Foresight crit: Source=BP_UndeadGoblin_C_1 Eligible=false Natural=7.0 Bonus=0.0 Final=7.0 Critical=false
+[2026.12.01-03.21.19:243][518]LogBlueprintUserMessages: [GA_ChargeAttack_C_0] CHARGE CANCELLED
+[2026.12.01-03.21.19:243][518]LogGameplayEffects: Warning: GetGameplayEffectMagnitude called with invalid Handle: 198
+[2026.12.01-03.21.19:243][518]LogGameplayEffects: Warning: GetGameplayEffectMagnitude called with invalid Handle: 199
+[2026.12.01-03.21.20:234][637]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.12.01-03.21.22:176][870]LogBlueprintUserMessages: [GA_SpinAttack_C_0] Spin Attack Activated
+[2026.12.01-03.21.22:176][870]LogTemp: Warning: Foresight crit: Source=BP_UndeadGoblin_C_1 Eligible=false Natural=7.0 Bonus=0.0 Final=7.0 Critical=false
+[2026.12.01-03.21.23:168][989]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.12.01-03.21.24:268][121]LogBlueprintUserMessages: [GA_SpinAttack_C_1] Spin Attack Activated
+[2026.12.01-03.21.24:268][121]LogTemp: Warning: Foresight crit: Source=BP_UndeadGoblin_C_1 Eligible=false Natural=7.0 Bonus=0.0 Final=7.0 Critical=false
+[2026.12.01-03.21.25:259][240]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.12.01-03.21.26:685][411]LogBlueprintUserMessages: [GA_SpinAttack_C_2] Spin Attack Activated
+[2026.12.01-03.21.26:685][411]LogTemp: Warning: Foresight crit: Source=BP_UndeadGoblin_C_1 Eligible=false Natural=7.0 Bonus=0.0 Final=7.0 Critical=false
+[2026.12.01-03.21.27:675][530]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.12.01-03.21.28:698][648]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.01-03.21.28:698][648]LogWorld: BeginTearingDown for /Game/Maps/UEDPIE_0_StartupMap
+[2026.12.01-03.21.28:699][648]LogWorld: UWorld::CleanupWorld for StartupMap, bSessionEnded=true, bCleanupResources=true
+[2026.12.01-03.21.28:701][648]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.01-03.21.28:703][648]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.01-03.21.28:704][648]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.21.28:704][648]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.21.28:704][648]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.21.28:704][648]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.21.28:704][648]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.21.28:704][648]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.21.28:704][648]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.21.28:704][648]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.21.28:704][648]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.21.28:704][648]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.21.28:704][648]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.21.28:704][648]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.21.28:704][648]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.21.28:704][648]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.21.28:704][648]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.21.28:705][648]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.21.28:705][648]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.21.28:705][648]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.21.28:705][648]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.21.28:705][648]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.21.28:713][648]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.01-03.21.28:729][648]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.01-03.21.28:730][648]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 27
+[2026.12.01-03.21.28:731][648]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=27
+[2026.12.01-03.21.28:732][648]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=27
+[2026.12.01-03.21.28:743][648]LogUObjectHash: Compacting FUObjectHashTables data took   0.87ms
+[2026.12.01-03.21.28:781][650]LogPlayLevel: Display: Destroying online subsystem :Context_50
+[2026.12.01-03.21.29:007][677]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.01-03.21.29:018][677]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.12.01-03.21.29:018][677]LogPlayLevel: Creating play world package: /Game/Maps/UEDPIE_0_StartupMap
+[2026.12.01-03.21.29:031][677]LogPlayLevel: PIE: StaticDuplicateObject took: (0.012307s)
+[2026.12.01-03.21.29:031][677]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Maps/StartupMap.StartupMap to /Game/Maps/UEDPIE_0_StartupMap.StartupMap (0.012449s)
+[2026.12.01-03.21.29:048][677]LogUObjectHash: Compacting FUObjectHashTables data took   0.81ms
+[2026.12.01-03.21.29:052][677]LogChaosDD: Creating Chaos Debug Draw Scene for world StartupMap
+[2026.12.01-03.21.29:053][677]LogPlayLevel: PIE: World Init took: (0.001213s)
+[2026.12.01-03.21.29:053][677]LogAudio: Display: Creating Audio Device:                 Id: 28, Scope: Unique, Realtime: True
+[2026.12.01-03.21.29:053][677]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.01-03.21.29:053][677]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.01-03.21.29:054][677]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.01-03.21.29:054][677]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.01-03.21.29:054][677]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.01-03.21.29:054][677]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.01-03.21.29:054][677]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.01-03.21.29:054][677]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.01-03.21.29:054][677]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.01-03.21.29:054][677]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.01-03.21.29:054][677]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.01-03.21.29:055][677]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.12.01-03.21.29:071][677]LogAudioMixer: Display: Using Audio Hardware Device Speakers (USB PnP Audio Device)
+[2026.12.01-03.21.29:071][677]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.01-03.21.29:071][677]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.01-03.21.29:071][677]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.01-03.21.29:071][677]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=28
+[2026.12.01-03.21.29:071][677]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=28
+[2026.12.01-03.21.29:074][677]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=28
+[2026.12.01-03.21.29:074][677]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=28
+[2026.12.01-03.21.29:074][677]LogInit: FAudioDevice initialized with ID 28.
+[2026.12.01-03.21.29:074][677]LogAudio: Display: Audio Device (ID: 28) registered with world 'StartupMap'.
+[2026.12.01-03.21.29:074][677]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 28
+[2026.12.01-03.21.29:075][677]LogLoad: Game class is 'BP_AuraGameMode_C'
+[2026.12.01-03.21.29:081][677]LogWorld: Bringing World /Game/Maps/UEDPIE_0_StartupMap.StartupMap up for play (max tick rate 0) at 2026.11.30-19.21.29
+[2026.12.01-03.21.29:087][677]LogWorld: Bringing up level for play took: 0.010882
+[2026.12.01-03.21.29:088][677]LogOnline: OSS: Created online subsystem instance for: :Context_51
+[2026.12.01-03.21.29:090][677]AnimBlueprintLog: Warning: SLOTNODE: 'DefaultSlot' in animation instance class ABP_BattleMage_C already exists. Remove duplicates from the animation graph for this class.
+[2026.12.01-03.21.29:095][677]LogTemp: Warning: BP_BattleMage_C_0 | ResonantBarrier: 0.00 | MaxResonantBarrier: 100.00
+[2026.12.01-03.21.29:097][677]LogBlueprintUserMessages: [BP_AuraGameMode_C_0] Starting game
+[2026.12.01-03.21.29:097][677]LogScript: Warning: Script Msg: No world was found for object (/Game/Blueprints/AbilitySystem/Data/ProgressionSelection/DA_ProgressionSelections.DA_ProgressionSelections) passed in to UEngine::GetWorldFromContextObject().
+[2026.12.01-03.21.29:097][677]LogScript: Warning: Script Msg called by: BP_AuraGameMode_C /Game/Maps/UEDPIE_0_StartupMap.StartupMap:PersistentLevel.BP_AuraGameMode_C_0
+[2026.12.01-03.21.29:098][677]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.01-03.21.29:098][677]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently_IncludingInitialMouseDown -> CaptureDuringMouseDown
+[2026.12.01-03.21.29:099][677]PIE: Server logged in
+[2026.12.01-03.21.29:100][677]PIE: Play in editor total start time 0.084 seconds.
+[2026.12.01-03.21.29:103][677]LogViewport: Display: Viewport MouseCaptureMode Changed, CaptureDuringMouseDown -> NoCapture
+[2026.12.01-03.21.30:151][797]LogTemp: Completed selection [Progression.Selection.StartingSpell] with reward [Abilities.Lightning.LightningBolt].
+[2026.12.01-03.21.30:151][797]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CaptureDuringMouseDown
+[2026.12.01-03.21.32:292][ 54]LogBlueprintUserMessages: [GA_ChargeAttack_C_0] Activating Charge Attack
+[2026.12.01-03.21.32:618][ 93]LogGameplayEffects: Warning: GetGameplayEffectMagnitude called with invalid Handle: 208
+[2026.12.01-03.21.32:618][ 93]LogGameplayEffects: Warning: GetGameplayEffectMagnitude called with invalid Handle: 209
+[2026.12.01-03.21.32:726][106]LogTemp: Warning: Foresight crit: Source=BP_UndeadGoblin_C_1 Eligible=false Natural=7.0 Bonus=0.0 Final=7.0 Critical=false
+[2026.12.01-03.21.32:726][106]LogBlueprintUserMessages: [GA_ChargeAttack_C_0] CHARGE CANCELLED
+[2026.12.01-03.21.32:726][106]LogGameplayEffects: Warning: GetGameplayEffectMagnitude called with invalid Handle: 208
+[2026.12.01-03.21.32:726][106]LogGameplayEffects: Warning: GetGameplayEffectMagnitude called with invalid Handle: 209
+[2026.12.01-03.21.33:717][225]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.12.01-03.21.35:826][478]LogBlueprintUserMessages: [GA_SpinAttack_C_0] Spin Attack Activated
+[2026.12.01-03.21.35:826][478]LogTemp: Warning: Foresight crit: Source=BP_UndeadGoblin_C_1 Eligible=false Natural=7.0 Bonus=0.0 Final=7.0 Critical=false
+[2026.12.01-03.21.36:817][597]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.12.01-03.21.38:692][822]LogBlueprintUserMessages: [GA_SpinAttack_C_1] Spin Attack Activated
+[2026.12.01-03.21.38:693][822]LogTemp: Warning: Foresight crit: Source=BP_UndeadGoblin_C_1 Eligible=false Natural=7.0 Bonus=0.0 Final=7.0 Critical=false
+[2026.12.01-03.21.39:684][941]LogScript: Warning: FLatentActionManager::ProcessLatentActions: CallbackTarget is None.
+[2026.12.01-03.21.41:331][138]LogBlueprintUserMessages: [GA_SpinAttack_C_2] Spin Attack Activated
+[2026.12.01-03.21.41:332][138]LogTemp: Warning: Foresight crit: Source=BP_UndeadGoblin_C_1 Eligible=false Natural=7.0 Bonus=0.0 Final=7.0 Critical=false
+[2026.12.01-03.21.42:388][260]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.01-03.21.42:388][260]LogWorld: BeginTearingDown for /Game/Maps/UEDPIE_0_StartupMap
+[2026.12.01-03.21.42:388][260]LogWorld: UWorld::CleanupWorld for StartupMap, bSessionEnded=true, bCleanupResources=true
+[2026.12.01-03.21.42:390][260]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.01-03.21.42:393][260]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.01-03.21.42:393][260]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.21.42:393][260]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.21.42:393][260]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.21.42:393][260]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.21.42:393][260]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.21.42:393][260]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.21.42:393][260]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.21.42:393][260]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.21.42:394][260]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.21.42:394][260]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.21.42:394][260]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.21.42:394][260]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.21.42:394][260]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.21.42:394][260]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.21.42:394][260]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.21.42:394][260]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.21.42:394][260]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.21.42:394][260]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.21.42:394][260]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.21.42:394][260]LogNiagaraEditor: onPieEnd
+[2026.12.01-03.21.42:401][260]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.01-03.21.42:418][260]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.01-03.21.42:419][260]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 28
+[2026.12.01-03.21.42:419][260]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=28
+[2026.12.01-03.21.42:421][260]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=28
+[2026.12.01-03.21.42:432][260]LogUObjectHash: Compacting FUObjectHashTables data took   0.86ms
+[2026.12.01-03.21.42:463][261]LogPlayLevel: Display: Destroying online subsystem :Context_51
