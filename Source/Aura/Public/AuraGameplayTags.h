@@ -157,6 +157,7 @@ public:
 	FGameplayTag Abilities_Summon;
 	FGameplayTag Abilities_Buff;
 	FGameplayTag Abilities_Physical_ChargeAttack;
+	FGameplayTag Abilities_Physical_SpinAttack;
 	
 	FGameplayTag Abilities_HitReact;
 

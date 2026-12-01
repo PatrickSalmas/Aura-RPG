@@ -243,6 +243,7 @@ void FAuraGameplayTags::InitializeNativeGameplayTags()
 	GameplayTags.Abilities_Summon = UGameplayTagsManager::Get().AddNativeGameplayTag(FName("Abilities.Summon"), FString("Summon Ability Tag"));
 	GameplayTags.Abilities_Buff = UGameplayTagsManager::Get().AddNativeGameplayTag(FName("Abilities.Buff"), FString("Buff Ability Tag"));
 	GameplayTags.Abilities_Physical_ChargeAttack = UGameplayTagsManager::Get().AddNativeGameplayTag(FName("Abilities.Physical.ChargeAttack"), FString("ChargeAttack Ability Tag"));
+	GameplayTags.Abilities_Physical_SpinAttack = UGameplayTagsManager::Get().AddNativeGameplayTag(FName("Abilities.Physical.SpinAttack"), FString("SpinAttack Ability Tag"));
 
 	/*
 	* Offensive
